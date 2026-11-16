@@ -1,0 +1,3106 @@
+{
+  "task": "P10-T11",
+  "phase": "B2_DUAL_MONTAGE_POSTHOC",
+  "director_approval": "APPROVED_WITH_MODIFICATION",
+  "approval_date": "2026-11-16",
+  "primary_variant": "main",
+  "sensitivity_variant": "F4",
+  "G1": {
+    "status": "PASS",
+    "n_epochs": 5111,
+    "n_psg": 5,
+    "S7": 494,
+    "S10": 146,
+    "delta_f_S7": 0.2090080971659919,
+    "delta_g_S7": -0.1931511470985155,
+    "pairwise_kappa_manual": 0.7650179730244839,
+    "pairwise_kappa_semi": 0.8152306907001335,
+    "majority_ties": 120,
+    "class_order": [
+      "W",
+      "N1",
+      "N2",
+      "N3",
+      "REM"
+    ]
+  },
+  "G6": "YASA_BOTH_MODES_5111_EPOCHS_PROBABILITY_PASS",
+  "E3b_main": {
+    "n_analytic_epochs": 5111,
+    "model": "M3_YASA",
+    "kappa_vs_manual_majority": 0.7840632068138615,
+    "mean_kappa_LOO_12": 0.7776157878640019,
+    "kappa_LOO_per_scorer": [
+      0.7806767510327755,
+      0.7733661307410509,
+      0.7803073263977758,
+      0.7838098164804486,
+      0.7751242530789317,
+      0.7727970872538505,
+      0.7775296761919606,
+      0.7777474162747712,
+      0.7697417701079146,
+      0.7805516357495705,
+      0.7791830620244831,
+      0.7805545290344891
+    ],
+    "human_LOO_reference_range": [
+      0.727,
+      0.877
+    ],
+    "competence": "inside",
+    "class_f1": {
+      "W": 0.9254302103250478,
+      "N1": 0.410828025477707,
+      "N2": 0.8638253638253638,
+      "N3": 0.8173455978975033,
+      "REM": 0.8356464572680788
+    },
+    "HB1": {
+      "baseline_auroc": 0.8153322497344913,
+      "extended_auroc": 0.8517971028556334,
+      "delta_auroc": 0.036464853121142116,
+      "entropy_only_auroc": 0.7243912169192368,
+      "bootstrap_block10": {
+        "ci95": [
+          0.005554437786299799,
+          0.06761971429107067
+        ],
+        "valid_replicates": 10000,
+        "requested_replicates": 10000,
+        "block": 10
+      },
+      "method": "Frozen T09 feature definition; 5-PSG LOPO; fixed OOF bootstrap",
+      "folds": [
+        {
+          "heldout_psg": "PSG_1",
+          "n_test": 898,
+          "no_overlap": true
+        },
+        {
+          "heldout_psg": "PSG_2",
+          "n_test": 726,
+          "no_overlap": true
+        },
+        {
+          "heldout_psg": "PSG_3",
+          "n_test": 1637,
+          "no_overlap": true
+        },
+        {
+          "heldout_psg": "PSG_4",
+          "n_test": 962,
+          "no_overlap": true
+        },
+        {
+          "heldout_psg": "PSG_5",
+          "n_test": 888,
+          "no_overlap": true
+        }
+      ]
+    },
+    "HB3": {
+      "per_psg": [
+        {
+          "psg": "PSG_1",
+          "rho": 0.2001415422680572,
+          "n": 898
+        },
+        {
+          "psg": "PSG_2",
+          "rho": 0.15874615535050213,
+          "n": 726
+        },
+        {
+          "psg": "PSG_3",
+          "rho": 0.2517844490803289,
+          "n": 1637
+        },
+        {
+          "psg": "PSG_4",
+          "rho": 0.2501545386587644,
+          "n": 962
+        },
+        {
+          "psg": "PSG_5",
+          "rho": 0.19694622149283245,
+          "n": 888
+        }
+      ],
+      "pooled": {
+        "rho_pooled": 0.21645510644822788,
+        "ci95": [
+          0.18194031499468982,
+          0.2504371851943885
+        ],
+        "p_raw": 3.893567904108534e-33,
+        "tau2": 0.0006660213722786147,
+        "Q": 6.649526073715746,
+        "method": "DerSimonian-Laird_Fisher_z",
+        "n_psg": 5,
+        "uncertainty_note": "Exploratory; 5 recordings limit random-effects inference.",
+        "I2_percent": 39.845337011141226
+      }
+    },
+    "S4": {
+      "per_psg": [
+        {
+          "psg": "PSG_1",
+          "rho": -0.05916461045983158,
+          "n": 898
+        },
+        {
+          "psg": "PSG_2",
+          "rho": 0.008894011528064578,
+          "n": 726
+        },
+        {
+          "psg": "PSG_3",
+          "rho": 0.09162356729683477,
+          "n": 1637
+        },
+        {
+          "psg": "PSG_4",
+          "rho": -0.0041733934086478795,
+          "n": 962
+        },
+        {
+          "psg": "PSG_5",
+          "rho": 0.001439060641203588,
+          "n": 888
+        }
+      ],
+      "pooled": {
+        "rho_pooled": 0.010169454468717486,
+        "ci95": [
+          -0.04389847188662858,
+          0.06417798244109894
+        ],
+        "p_raw": 0.7125244980130783,
+        "tau2": 0.0027690744964765854,
+        "Q": 15.015765234943332,
+        "method": "DerSimonian-Laird_Fisher_z",
+        "n_psg": 5,
+        "uncertainty_note": "Exploratory; 5 recordings limit random-effects inference.",
+        "I2_percent": 73.36133099169957,
+        "method_detail": "Pearson residualized ranks adjusting for H_man rank within each PSG"
+      }
+    },
+    "HB4": {
+      "n_S7": 494,
+      "estimate": 0.3643724696356275,
+      "p_argmax_manual": 0.6396761133603239,
+      "p_argmax_auto": 0.27530364372469635,
+      "p_neither": 0.08502024291497975,
+      "bootstrap_block10": {
+        "ci95": [
+          0.17964044133954313,
+          0.6276309432460851
+        ],
+        "valid_replicates": 10000,
+        "requested_replicates": 10000,
+        "block": 10
+      },
+      "method": "Frozen T09 HB4 contrast and two-stage bootstrap"
+    },
+    "rho_Hmodel_Hman": {
+      "per_psg": [
+        {
+          "psg": "PSG_1",
+          "rho": 0.46103281361945425,
+          "n": 898
+        },
+        {
+          "psg": "PSG_2",
+          "rho": 0.31165017902344305,
+          "n": 726
+        },
+        {
+          "psg": "PSG_3",
+          "rho": 0.3996742894879049,
+          "n": 1637
+        },
+        {
+          "psg": "PSG_4",
+          "rho": 0.5314836668236221,
+          "n": 962
+        },
+        {
+          "psg": "PSG_5",
+          "rho": 0.4601495462564472,
+          "n": 888
+        }
+      ],
+      "pooled": {
+        "rho_pooled": 0.4360198273978576,
+        "ci95": [
+          0.3669368192208488,
+          0.5003198986212138
+        ],
+        "p_raw": 1.0982423524820109e-28,
+        "tau2": 0.0077931539723869086,
+        "Q": 35.00225534156414,
+        "method": "DerSimonian-Laird_Fisher_z",
+        "n_psg": 5,
+        "uncertainty_note": "Exploratory; 5 recordings limit random-effects inference.",
+        "I2_percent": 88.57216496203854
+      }
+    },
+    "training_on_PSGIPA": "NOT_PERFORMED",
+    "YASA_training_PSGIPA_overlap": "UNVERIFIED; NSRR-trained reported by YASA, individual patient overlap not proven",
+    "per_psg_kappa": [
+      {
+        "psg": "PSG_1",
+        "n_untied": 881,
+        "kappa_vs_manual_majority": 0.8026480800409825,
+        "mean_kappa_LOO_12": 0.798850898191885
+      },
+      {
+        "psg": "PSG_2",
+        "n_untied": 699,
+        "kappa_vs_manual_majority": 0.6959573731367201,
+        "mean_kappa_LOO_12": 0.6825999832988784
+      },
+      {
+        "psg": "PSG_3",
+        "n_untied": 1589,
+        "kappa_vs_manual_majority": 0.7336352181445898,
+        "mean_kappa_LOO_12": 0.7289382778179875
+      },
+      {
+        "psg": "PSG_4",
+        "n_untied": 944,
+        "kappa_vs_manual_majority": 0.7882909309563084,
+        "mean_kappa_LOO_12": 0.7805535214411403
+      },
+      {
+        "psg": "PSG_5",
+        "n_untied": 878,
+        "kappa_vs_manual_majority": 0.7337066922469248,
+        "mean_kappa_LOO_12": 0.7280357784790691
+      }
+    ],
+    "PSG_1_kappa": {
+      "psg": "PSG_1",
+      "n_untied": 881,
+      "kappa_vs_manual_majority": 0.8026480800409825,
+      "mean_kappa_LOO_12": 0.798850898191885
+    },
+    "variant": "main",
+    "competence_gate": "human-level",
+    "YASA_metadata": null,
+    "age_supplied": false,
+    "sex_supplied": false
+  },
+  "E3b_F4": {
+    "n_analytic_epochs": 5111,
+    "model": "M3_YASA",
+    "kappa_vs_manual_majority": 0.7326631568436761,
+    "mean_kappa_LOO_12": 0.726674810717226,
+    "kappa_LOO_per_scorer": [
+      0.7302805897789157,
+      0.72219766379013,
+      0.7289618333132426,
+      0.7331769088886193,
+      0.7249939411567682,
+      0.7220137732161241,
+      0.7259519333011516,
+      0.7265324949057936,
+      0.7189435978953002,
+      0.7294790150435069,
+      0.7271844958982647,
+      0.730381481418897
+    ],
+    "human_LOO_reference_range": [
+      0.727,
+      0.877
+    ],
+    "competence": "below",
+    "class_f1": {
+      "W": 0.9263803680981595,
+      "N1": 0.3782894736842105,
+      "N2": 0.8211320754716981,
+      "N3": 0.7046263345195729,
+      "REM": 0.810966810966811
+    },
+    "HB1": {
+      "baseline_auroc": 0.8153322497344913,
+      "extended_auroc": 0.8517582873747257,
+      "delta_auroc": 0.03642603764023444,
+      "entropy_only_auroc": 0.7283910983163785,
+      "bootstrap_block10": {
+        "ci95": [
+          0.005973929106605985,
+          0.0664586163064353
+        ],
+        "valid_replicates": 10000,
+        "requested_replicates": 10000,
+        "block": 10
+      },
+      "method": "Frozen T09 feature definition; 5-PSG LOPO; fixed OOF bootstrap",
+      "folds": [
+        {
+          "heldout_psg": "PSG_1",
+          "n_test": 898,
+          "no_overlap": true
+        },
+        {
+          "heldout_psg": "PSG_2",
+          "n_test": 726,
+          "no_overlap": true
+        },
+        {
+          "heldout_psg": "PSG_3",
+          "n_test": 1637,
+          "no_overlap": true
+        },
+        {
+          "heldout_psg": "PSG_4",
+          "n_test": 962,
+          "no_overlap": true
+        },
+        {
+          "heldout_psg": "PSG_5",
+          "n_test": 888,
+          "no_overlap": true
+        }
+      ]
+    },
+    "HB3": {
+      "per_psg": [
+        {
+          "psg": "PSG_1",
+          "rho": 0.14813952634066174,
+          "n": 898
+        },
+        {
+          "psg": "PSG_2",
+          "rho": 0.20187517235987137,
+          "n": 726
+        },
+        {
+          "psg": "PSG_3",
+          "rho": 0.2443008906505943,
+          "n": 1637
+        },
+        {
+          "psg": "PSG_4",
+          "rho": 0.2351230125189601,
+          "n": 962
+        },
+        {
+          "psg": "PSG_5",
+          "rho": 0.1748435738646074,
+          "n": 888
+        }
+      ],
+      "pooled": {
+        "rho_pooled": 0.20412179328463245,
+        "ci95": [
+          0.16679746925779357,
+          0.24086195258775836
+        ],
+        "p_raw": 8.982159816966447e-26,
+        "tau2": 0.0009234378046884505,
+        "Q": 7.673564607403273,
+        "method": "DerSimonian-Laird_Fisher_z",
+        "n_psg": 5,
+        "uncertainty_note": "Exploratory; 5 recordings limit random-effects inference.",
+        "I2_percent": 47.872987266688355
+      }
+    },
+    "S4": {
+      "per_psg": [
+        {
+          "psg": "PSG_1",
+          "rho": -0.023999306216940564,
+          "n": 898
+        },
+        {
+          "psg": "PSG_2",
+          "rho": -0.015311412411917885,
+          "n": 726
+        },
+        {
+          "psg": "PSG_3",
+          "rho": 0.09106617461572852,
+          "n": 1637
+        },
+        {
+          "psg": "PSG_4",
+          "rho": -0.05949098426467507,
+          "n": 962
+        },
+        {
+          "psg": "PSG_5",
+          "rho": -0.014467688318816448,
+          "n": 888
+        }
+      ],
+      "pooled": {
+        "rho_pooled": -0.0020835453873093916,
+        "ci95": [
+          -0.060340192675822926,
+          0.05618724782334702
+        ],
+        "p_raw": 0.9441847584425447,
+        "tau2": 0.0033860512404871555,
+        "Q": 17.470184925019606,
+        "method": "DerSimonian-Laird_Fisher_z",
+        "n_psg": 5,
+        "uncertainty_note": "Exploratory; 5 recordings limit random-effects inference.",
+        "I2_percent": 77.1038485444337,
+        "method_detail": "Pearson residualized ranks adjusting for H_man rank within each PSG"
+      }
+    },
+    "HB4": {
+      "n_S7": 494,
+      "estimate": 0.3623481781376518,
+      "p_argmax_manual": 0.631578947368421,
+      "p_argmax_auto": 0.2692307692307692,
+      "p_neither": 0.09919028340080972,
+      "bootstrap_block10": {
+        "ci95": [
+          0.19703370140507845,
+          0.5753409677086553
+        ],
+        "valid_replicates": 10000,
+        "requested_replicates": 10000,
+        "block": 10
+      },
+      "method": "Frozen T09 HB4 contrast and two-stage bootstrap"
+    },
+    "rho_Hmodel_Hman": {
+      "per_psg": [
+        {
+          "psg": "PSG_1",
+          "rho": 0.31554806923700035,
+          "n": 898
+        },
+        {
+          "psg": "PSG_2",
+          "rho": 0.4404065166402613,
+          "n": 726
+        },
+        {
+          "psg": "PSG_3",
+          "rho": 0.38240070848338514,
+          "n": 1637
+        },
+        {
+          "psg": "PSG_4",
+          "rho": 0.5826228193382158,
+          "n": 962
+        },
+        {
+          "psg": "PSG_5",
+          "rho": 0.4385743765757128,
+          "n": 888
+        }
+      ],
+      "pooled": {
+        "rho_pooled": 0.43624230876520237,
+        "ci95": [
+          0.3431960528989877,
+          0.5208096695365604
+        ],
+        "p_raw": 7.3467815355133e-17,
+        "tau2": 0.014658357685323132,
+        "Q": 62.31299490021227,
+        "method": "DerSimonian-Laird_Fisher_z",
+        "n_psg": 5,
+        "uncertainty_note": "Exploratory; 5 recordings limit random-effects inference.",
+        "I2_percent": 93.58079320949734
+      }
+    },
+    "training_on_PSGIPA": "NOT_PERFORMED",
+    "YASA_training_PSGIPA_overlap": "UNVERIFIED; NSRR-trained reported by YASA, individual patient overlap not proven",
+    "per_psg_kappa": [
+      {
+        "psg": "PSG_1",
+        "n_untied": 881,
+        "kappa_vs_manual_majority": 0.5010733267773029,
+        "mean_kappa_LOO_12": 0.4976819512164096
+      },
+      {
+        "psg": "PSG_2",
+        "n_untied": 699,
+        "kappa_vs_manual_majority": 0.719053866669729,
+        "mean_kappa_LOO_12": 0.705109314219693
+      },
+      {
+        "psg": "PSG_3",
+        "n_untied": 1589,
+        "kappa_vs_manual_majority": 0.70545066185353,
+        "mean_kappa_LOO_12": 0.7011693963893544
+      },
+      {
+        "psg": "PSG_4",
+        "n_untied": 944,
+        "kappa_vs_manual_majority": 0.7959442434292775,
+        "mean_kappa_LOO_12": 0.7883050534545611
+      },
+      {
+        "psg": "PSG_5",
+        "n_untied": 878,
+        "kappa_vs_manual_majority": 0.7470958314159556,
+        "mean_kappa_LOO_12": 0.7409776059540417
+      }
+    ],
+    "PSG_1_kappa": {
+      "psg": "PSG_1",
+      "n_untied": 881,
+      "kappa_vs_manual_majority": 0.5010733267773029,
+      "mean_kappa_LOO_12": 0.4976819512164096
+    },
+    "variant": "F4",
+    "competence_gate": "below",
+    "YASA_metadata": null,
+    "age_supplied": false,
+    "sex_supplied": false
+  },
+  "E7_main": {
+    "M1": {
+      "Hman_positive": {
+        "per_psg": [
+          {
+            "psg": "PSG_1",
+            "n": 521,
+            "rho": -0.2903868738157992
+          },
+          {
+            "psg": "PSG_2",
+            "n": 449,
+            "rho": -0.1846645760922668
+          },
+          {
+            "psg": "PSG_3",
+            "n": 832,
+            "rho": -0.11016374158369782
+          },
+          {
+            "psg": "PSG_4",
+            "n": 449,
+            "rho": -0.051017263753807954
+          },
+          {
+            "psg": "PSG_5",
+            "n": 254,
+            "rho": -0.08806530181077475
+          }
+        ],
+        "pooled": {
+          "rho_pooled": -0.14795358446859977,
+          "ci95": [
+            -0.23195874311867054,
+            -0.06175784303150584
+          ],
+          "tau2": 0.007656558183939343,
+          "Q": 18.709515139609238,
+          "n_valid_cells": 5,
+          "status": "ESTIMABLE",
+          "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+        }
+      },
+      "deltaH_over_Hman": {
+        "per_psg": [
+          {
+            "psg": "PSG_1",
+            "n": 521,
+            "rho": -0.2979119906352935
+          },
+          {
+            "psg": "PSG_2",
+            "n": 449,
+            "rho": -0.1689794449513524
+          },
+          {
+            "psg": "PSG_3",
+            "n": 832,
+            "rho": -0.1042537131985324
+          },
+          {
+            "psg": "PSG_4",
+            "n": 449,
+            "rho": -0.06481982274192195
+          },
+          {
+            "psg": "PSG_5",
+            "n": 254,
+            "rho": -0.10781173394424107
+          }
+        ],
+        "pooled": {
+          "rho_pooled": -0.15118499126386414,
+          "ci95": [
+            -0.23431575709773275,
+            -0.06585928790022373
+          ],
+          "tau2": 0.00747426092661248,
+          "Q": 18.359291945043363,
+          "n_valid_cells": 5,
+          "status": "ESTIMABLE",
+          "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+        }
+      },
+      "quintiles": {
+        "cells": [
+          {
+            "psg": "PSG_1",
+            "quintile": 1,
+            "n": 377,
+            "rho": -0.1142661062483981
+          },
+          {
+            "psg": "PSG_1",
+            "quintile": 2,
+            "n": 0,
+            "rho": null
+          },
+          {
+            "psg": "PSG_1",
+            "quintile": 3,
+            "n": 196,
+            "rho": -0.3116993660005116
+          },
+          {
+            "psg": "PSG_1",
+            "quintile": 4,
+            "n": 172,
+            "rho": -0.3064760613540014
+          },
+          {
+            "psg": "PSG_1",
+            "quintile": 5,
+            "n": 153,
+            "rho": -0.1461213890971275
+          },
+          {
+            "psg": "PSG_2",
+            "quintile": 1,
+            "n": 277,
+            "rho": -0.22417914554827068
+          },
+          {
+            "psg": "PSG_2",
+            "quintile": 2,
+            "n": 106,
+            "rho": -0.14437302336160007
+          },
+          {
+            "psg": "PSG_2",
+            "quintile": 3,
+            "n": 71,
+            "rho": -0.09361588275263683
+          },
+          {
+            "psg": "PSG_2",
+            "quintile": 4,
+            "n": 152,
+            "rho": -0.17958897492196213
+          },
+          {
+            "psg": "PSG_2",
+            "quintile": 5,
+            "n": 120,
+            "rho": -0.1379420747587266
+          },
+          {
+            "psg": "PSG_3",
+            "quintile": 1,
+            "n": 805,
+            "rho": -0.2580001685460569
+          },
+          {
+            "psg": "PSG_3",
+            "quintile": 2,
+            "n": 0,
+            "rho": null
+          },
+          {
+            "psg": "PSG_3",
+            "quintile": 3,
+            "n": 255,
+            "rho": -0.08051637966196842
+          },
+          {
+            "psg": "PSG_3",
+            "quintile": 4,
+            "n": 291,
+            "rho": -0.1462823076386811
+          },
+          {
+            "psg": "PSG_3",
+            "quintile": 5,
+            "n": 286,
+            "rho": -0.07988311991062932
+          },
+          {
+            "psg": "PSG_4",
+            "quintile": 1,
+            "n": 513,
+            "rho": -0.09056598976783158
+          },
+          {
+            "psg": "PSG_4",
+            "quintile": 2,
+            "n": 0,
+            "rho": null
+          },
+          {
+            "psg": "PSG_4",
+            "quintile": 3,
+            "n": 127,
+            "rho": -0.18039013749926314
+          },
+          {
+            "psg": "PSG_4",
+            "quintile": 4,
+            "n": 154,
+            "rho": -0.040455645696045026
+          },
+          {
+            "psg": "PSG_4",
+            "quintile": 5,
+            "n": 168,
+            "rho": 0.07136934447155543
+          },
+          {
+            "psg": "PSG_5",
+            "quintile": 1,
+            "n": 634,
+            "rho": -0.09323451411140316
+          },
+          {
+            "psg": "PSG_5",
+            "quintile": 2,
+            "n": 0,
+            "rho": null
+          },
+          {
+            "psg": "PSG_5",
+            "quintile": 3,
+            "n": 0,
+            "rho": null
+          },
+          {
+            "psg": "PSG_5",
+            "quintile": 4,
+            "n": 106,
+            "rho": -0.1439023778037116
+          },
+          {
+            "psg": "PSG_5",
+            "quintile": 5,
+            "n": 148,
+            "rho": -0.06581634119683481
+          }
+        ],
+        "pooled_all_25_cells": {
+          "rho_pooled": -0.14196697144432807,
+          "ci95": [
+            -0.18380851037570792,
+            -0.0996118941495727
+          ],
+          "tau2": 0.004682528139178079,
+          "Q": 40.81642609172174,
+          "n_valid_cells": 20,
+          "status": "ESTIMABLE",
+          "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat",
+          "ci_warning": "Cells within PSG are dependent; this is a descriptive naive DL interval, NOT PSG-cluster-valid inference",
+          "n_independent_psg": 5
+        },
+        "pooled_by_quintile": {
+          "1": {
+            "rho_pooled": -0.15662848224516585,
+            "ci95": [
+              -0.23237504793928018,
+              -0.07899345307375134
+            ],
+            "tau2": 0.005937907422737206,
+            "Q": 15.909879320940089,
+            "n_valid_cells": 5,
+            "status": "ESTIMABLE",
+            "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+          },
+          "2": {
+            "rho_pooled": null,
+            "ci95": [
+              null,
+              null
+            ],
+            "n_valid_cells": "<10",
+            "status": "NOT_ESTIMABLE"
+          },
+          "3": {
+            "rho_pooled": -0.17381496513469483,
+            "ci95": [
+              -0.29013537814297974,
+              -0.052433406416216466
+            ],
+            "tau2": 0.008694476600051305,
+            "Q": 6.890211840879471,
+            "n_valid_cells": 4,
+            "status": "ESTIMABLE",
+            "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+          },
+          "4": {
+            "rho_pooled": -0.16606635977523138,
+            "ci95": [
+              -0.2485421252178438,
+              -0.08119992667582018
+            ],
+            "tau2": 0.003597845262244922,
+            "Q": 6.395010287338398,
+            "n_valid_cells": 5,
+            "status": "ESTIMABLE",
+            "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+          },
+          "5": {
+            "rho_pooled": -0.06846458550151832,
+            "ci95": [
+              -0.1413910296079521,
+              0.005200928888003029
+            ],
+            "tau2": 0.001165600828615992,
+            "Q": 4.7794237205975065,
+            "n_valid_cells": 5,
+            "status": "ESTIMABLE",
+            "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+          }
+        },
+        "tie_rule": "Identical Hman values assigned to lower quintile; empty bins remain empty"
+      },
+      "interpretation": "Post hoc sensitivity only; clusters not independent across quintiles"
+    },
+    "M2": {
+      "Hman_positive": {
+        "per_psg": [
+          {
+            "psg": "PSG_1",
+            "n": 521,
+            "rho": -0.052659322018330915
+          },
+          {
+            "psg": "PSG_2",
+            "n": 449,
+            "rho": -0.1602386958205599
+          },
+          {
+            "psg": "PSG_3",
+            "n": 832,
+            "rho": -0.07679078636704857
+          },
+          {
+            "psg": "PSG_4",
+            "n": 449,
+            "rho": 0.04232056343635875
+          },
+          {
+            "psg": "PSG_5",
+            "n": 254,
+            "rho": -0.04703265678992595
+          }
+        ],
+        "pooled": {
+          "rho_pooled": -0.06053454125302041,
+          "ci95": [
+            -0.12243835933849083,
+            0.0018384592068030083
+          ],
+          "tau2": 0.0028981737995937436,
+          "Q": 9.567871406210518,
+          "n_valid_cells": 5,
+          "status": "ESTIMABLE",
+          "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+        }
+      },
+      "deltaH_over_Hman": {
+        "per_psg": [
+          {
+            "psg": "PSG_1",
+            "n": 521,
+            "rho": -0.07022726860659795
+          },
+          {
+            "psg": "PSG_2",
+            "n": 449,
+            "rho": -0.17355433875184212
+          },
+          {
+            "psg": "PSG_3",
+            "n": 832,
+            "rho": -0.06536575989926538
+          },
+          {
+            "psg": "PSG_4",
+            "n": 449,
+            "rho": 0.025392912881874317
+          },
+          {
+            "psg": "PSG_5",
+            "n": 254,
+            "rho": -0.03535343279055099
+          }
+        ],
+        "pooled": {
+          "rho_pooled": -0.0657396255823976,
+          "ci95": [
+            -0.1267118435376451,
+            -0.004272512717166866
+          ],
+          "tau2": 0.002758973241557752,
+          "Q": 9.300444101841888,
+          "n_valid_cells": 5,
+          "status": "ESTIMABLE",
+          "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+        }
+      },
+      "quintiles": {
+        "cells": [
+          {
+            "psg": "PSG_1",
+            "quintile": 1,
+            "n": 377,
+            "rho": -0.18456462173712884
+          },
+          {
+            "psg": "PSG_1",
+            "quintile": 2,
+            "n": 0,
+            "rho": null
+          },
+          {
+            "psg": "PSG_1",
+            "quintile": 3,
+            "n": 196,
+            "rho": -0.046433404048134765
+          },
+          {
+            "psg": "PSG_1",
+            "quintile": 4,
+            "n": 172,
+            "rho": -0.08103488980251189
+          },
+          {
+            "psg": "PSG_1",
+            "quintile": 5,
+            "n": 153,
+            "rho": 0.000883247944648577
+          },
+          {
+            "psg": "PSG_2",
+            "quintile": 1,
+            "n": 277,
+            "rho": -0.2587720245078373
+          },
+          {
+            "psg": "PSG_2",
+            "quintile": 2,
+            "n": 106,
+            "rho": -0.2791245566830005
+          },
+          {
+            "psg": "PSG_2",
+            "quintile": 3,
+            "n": 71,
+            "rho": -0.09440360053944848
+          },
+          {
+            "psg": "PSG_2",
+            "quintile": 4,
+            "n": 152,
+            "rho": -0.23427885453751054
+          },
+          {
+            "psg": "PSG_2",
+            "quintile": 5,
+            "n": 120,
+            "rho": 0.03869979777194882
+          },
+          {
+            "psg": "PSG_3",
+            "quintile": 1,
+            "n": 805,
+            "rho": -0.2042195483166398
+          },
+          {
+            "psg": "PSG_3",
+            "quintile": 2,
+            "n": 0,
+            "rho": null
+          },
+          {
+            "psg": "PSG_3",
+            "quintile": 3,
+            "n": 255,
+            "rho": -0.05818613514938126
+          },
+          {
+            "psg": "PSG_3",
+            "quintile": 4,
+            "n": 291,
+            "rho": -0.052564828601016654
+          },
+          {
+            "psg": "PSG_3",
+            "quintile": 5,
+            "n": 286,
+            "rho": -0.07334350515562177
+          },
+          {
+            "psg": "PSG_4",
+            "quintile": 1,
+            "n": 513,
+            "rho": -0.14291278876952745
+          },
+          {
+            "psg": "PSG_4",
+            "quintile": 2,
+            "n": 0,
+            "rho": null
+          },
+          {
+            "psg": "PSG_4",
+            "quintile": 3,
+            "n": 127,
+            "rho": -0.14185584141370375
+          },
+          {
+            "psg": "PSG_4",
+            "quintile": 4,
+            "n": 154,
+            "rho": 0.11213368265591288
+          },
+          {
+            "psg": "PSG_4",
+            "quintile": 5,
+            "n": 168,
+            "rho": 0.16285739552630651
+          },
+          {
+            "psg": "PSG_5",
+            "quintile": 1,
+            "n": 634,
+            "rho": -0.1017294667361201
+          },
+          {
+            "psg": "PSG_5",
+            "quintile": 2,
+            "n": 0,
+            "rho": null
+          },
+          {
+            "psg": "PSG_5",
+            "quintile": 3,
+            "n": 0,
+            "rho": null
+          },
+          {
+            "psg": "PSG_5",
+            "quintile": 4,
+            "n": 106,
+            "rho": 0.00953130179928755
+          },
+          {
+            "psg": "PSG_5",
+            "quintile": 5,
+            "n": 148,
+            "rho": -0.04101264979758269
+          }
+        ],
+        "pooled_all_25_cells": {
+          "rho_pooled": -0.09166695029161377,
+          "ci95": [
+            -0.13948750206117816,
+            -0.04341982536689263
+          ],
+          "tau2": 0.007123141102788004,
+          "Q": 52.18751682657422,
+          "n_valid_cells": 20,
+          "status": "ESTIMABLE",
+          "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat",
+          "ci_warning": "Cells within PSG are dependent; this is a descriptive naive DL interval, NOT PSG-cluster-valid inference",
+          "n_independent_psg": 5
+        },
+        "pooled_by_quintile": {
+          "1": {
+            "rho_pooled": -0.17270820999822942,
+            "ci95": [
+              -0.22249932706494513,
+              -0.12201849372912442
+            ],
+            "tau2": 0.0014544110033837174,
+            "Q": 6.917165644418649,
+            "n_valid_cells": 5,
+            "status": "ESTIMABLE",
+            "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+          },
+          "2": {
+            "rho_pooled": null,
+            "ci95": [
+              null,
+              null
+            ],
+            "n_valid_cells": "<10",
+            "status": "NOT_ESTIMABLE"
+          },
+          "3": {
+            "rho_pooled": -0.07489209802688142,
+            "ci95": [
+              -0.15151494902117305,
+              0.0026254313869976047
+            ],
+            "tau2": 0.0,
+            "Q": 0.8244937337117212,
+            "n_valid_cells": 4,
+            "status": "ESTIMABLE",
+            "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+          },
+          "4": {
+            "rho_pooled": -0.05218323629030116,
+            "ci95": [
+              -0.1581108108105899,
+              0.05493175872728711
+            ],
+            "tau2": 0.008737780093030955,
+            "Q": 9.816557324161318,
+            "n_valid_cells": 5,
+            "status": "ESTIMABLE",
+            "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+          },
+          "5": {
+            "rho_pooled": 0.01166560482262205,
+            "ci95": [
+              -0.0740227801986375,
+              0.09718299903040976
+            ],
+            "tau2": 0.0035491405578189665,
+            "Q": 6.373269021937289,
+            "n_valid_cells": 5,
+            "status": "ESTIMABLE",
+            "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+          }
+        },
+        "tie_rule": "Identical Hman values assigned to lower quintile; empty bins remain empty"
+      },
+      "interpretation": "Post hoc sensitivity only; clusters not independent across quintiles"
+    },
+    "M3": {
+      "Hman_positive": {
+        "per_psg": [
+          {
+            "psg": "PSG_1",
+            "n": 521,
+            "rho": -0.10397242424641065
+          },
+          {
+            "psg": "PSG_2",
+            "n": 449,
+            "rho": 0.07124960401618666
+          },
+          {
+            "psg": "PSG_3",
+            "n": 832,
+            "rho": 0.20848932739711645
+          },
+          {
+            "psg": "PSG_4",
+            "n": 449,
+            "rho": 0.12184490357374517
+          },
+          {
+            "psg": "PSG_5",
+            "n": 254,
+            "rho": 0.20147274955591135
+          }
+        ],
+        "pooled": {
+          "rho_pooled": 0.09956436877382863,
+          "ci95": [
+            -0.019436880716562303,
+            0.21578403693514017
+          ],
+          "tau2": 0.01625717713468171,
+          "Q": 35.23272721828561,
+          "n_valid_cells": 5,
+          "status": "ESTIMABLE",
+          "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+        }
+      },
+      "deltaH_over_Hman": {
+        "per_psg": [
+          {
+            "psg": "PSG_1",
+            "n": 521,
+            "rho": -0.08616651909205134
+          },
+          {
+            "psg": "PSG_2",
+            "n": 449,
+            "rho": 0.07454283079081801
+          },
+          {
+            "psg": "PSG_3",
+            "n": 832,
+            "rho": 0.20617089597909147
+          },
+          {
+            "psg": "PSG_4",
+            "n": 449,
+            "rho": 0.11700818577995029
+          },
+          {
+            "psg": "PSG_5",
+            "n": 254,
+            "rho": 0.2063505050327296
+          }
+        ],
+        "pooled": {
+          "rho_pooled": 0.1031617255808152,
+          "ci95": [
+            -0.008771859311413695,
+            0.2125420513098635
+          ],
+          "tau2": 0.014142317991545864,
+          "Q": 31.169732875820856,
+          "n_valid_cells": 5,
+          "status": "ESTIMABLE",
+          "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+        }
+      },
+      "quintiles": {
+        "cells": [
+          {
+            "psg": "PSG_1",
+            "quintile": 1,
+            "n": 377,
+            "rho": -0.09341473806403876
+          },
+          {
+            "psg": "PSG_1",
+            "quintile": 2,
+            "n": 0,
+            "rho": null
+          },
+          {
+            "psg": "PSG_1",
+            "quintile": 3,
+            "n": 196,
+            "rho": 0.06716591895562694
+          },
+          {
+            "psg": "PSG_1",
+            "quintile": 4,
+            "n": 172,
+            "rho": -0.18481548138509202
+          },
+          {
+            "psg": "PSG_1",
+            "quintile": 5,
+            "n": 153,
+            "rho": -0.12054909850993965
+          },
+          {
+            "psg": "PSG_2",
+            "quintile": 1,
+            "n": 277,
+            "rho": -0.1058666762127406
+          },
+          {
+            "psg": "PSG_2",
+            "quintile": 2,
+            "n": 106,
+            "rho": 0.01962935986476544
+          },
+          {
+            "psg": "PSG_2",
+            "quintile": 3,
+            "n": 71,
+            "rho": 0.2542577967430909
+          },
+          {
+            "psg": "PSG_2",
+            "quintile": 4,
+            "n": 152,
+            "rho": -0.009925994459312483
+          },
+          {
+            "psg": "PSG_2",
+            "quintile": 5,
+            "n": 120,
+            "rho": 0.025535821314644384
+          },
+          {
+            "psg": "PSG_3",
+            "quintile": 1,
+            "n": 805,
+            "rho": -0.12191257313562483
+          },
+          {
+            "psg": "PSG_3",
+            "quintile": 2,
+            "n": 0,
+            "rho": null
+          },
+          {
+            "psg": "PSG_3",
+            "quintile": 3,
+            "n": 255,
+            "rho": 0.15050368152084365
+          },
+          {
+            "psg": "PSG_3",
+            "quintile": 4,
+            "n": 291,
+            "rho": 0.236516298211783
+          },
+          {
+            "psg": "PSG_3",
+            "quintile": 5,
+            "n": 286,
+            "rho": 0.2451851301501646
+          },
+          {
+            "psg": "PSG_4",
+            "quintile": 1,
+            "n": 513,
+            "rho": -0.20933895638662095
+          },
+          {
+            "psg": "PSG_4",
+            "quintile": 2,
+            "n": 0,
+            "rho": null
+          },
+          {
+            "psg": "PSG_4",
+            "quintile": 3,
+            "n": 127,
+            "rho": 0.16235428904390606
+          },
+          {
+            "psg": "PSG_4",
+            "quintile": 4,
+            "n": 154,
+            "rho": 0.1947087128907068
+          },
+          {
+            "psg": "PSG_4",
+            "quintile": 5,
+            "n": 168,
+            "rho": 0.10223272233284361
+          },
+          {
+            "psg": "PSG_5",
+            "quintile": 1,
+            "n": 634,
+            "rho": -0.07434298207629085
+          },
+          {
+            "psg": "PSG_5",
+            "quintile": 2,
+            "n": 0,
+            "rho": null
+          },
+          {
+            "psg": "PSG_5",
+            "quintile": 3,
+            "n": 0,
+            "rho": null
+          },
+          {
+            "psg": "PSG_5",
+            "quintile": 4,
+            "n": 106,
+            "rho": 0.1661343565294662
+          },
+          {
+            "psg": "PSG_5",
+            "quintile": 5,
+            "n": 148,
+            "rho": 0.2150592367114351
+          }
+        ],
+        "pooled_all_25_cells": {
+          "rho_pooled": 0.03897334609472425,
+          "ci95": [
+            -0.03305106513218151,
+            0.11059505673978978
+          ],
+          "tau2": 0.021542011216753604,
+          "Q": 119.36665698710337,
+          "n_valid_cells": 20,
+          "status": "ESTIMABLE",
+          "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat",
+          "ci_warning": "Cells within PSG are dependent; this is a descriptive naive DL interval, NOT PSG-cluster-valid inference",
+          "n_independent_psg": 5
+        },
+        "pooled_by_quintile": {
+          "1": {
+            "rho_pooled": -0.12218144172061297,
+            "ci95": [
+              -0.1691396652611525,
+              -0.07466976689581978
+            ],
+            "tau2": 0.0009805889012226392,
+            "Q": 5.966803226384982,
+            "n_valid_cells": 5,
+            "status": "ESTIMABLE",
+            "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+          },
+          "2": {
+            "rho_pooled": null,
+            "ci95": [
+              null,
+              null
+            ],
+            "n_valid_cells": "<10",
+            "status": "NOT_ESTIMABLE"
+          },
+          "3": {
+            "rho_pooled": 0.13910590717956953,
+            "ci95": [
+              0.0622750050573098,
+              0.2142978470227819
+            ],
+            "tau2": 0.0,
+            "Q": 2.104020054319487,
+            "n_valid_cells": 4,
+            "status": "ESTIMABLE",
+            "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+          },
+          "4": {
+            "rho_pooled": 0.08230883417973009,
+            "ci95": [
+              -0.0823072123962557,
+              0.24255285518461586
+            ],
+            "tau2": 0.029054776924281805,
+            "Q": 23.34115687525645,
+            "n_valid_cells": 5,
+            "status": "ESTIMABLE",
+            "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+          },
+          "5": {
+            "rho_pooled": 0.10003365486557286,
+            "ci95": [
+              -0.035999080232501146,
+              0.2324267970495983
+            ],
+            "tau2": 0.0179819688230501,
+            "Q": 16.024333459312867,
+            "n_valid_cells": 5,
+            "status": "ESTIMABLE",
+            "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+          }
+        },
+        "tie_rule": "Identical Hman values assigned to lower quintile; empty bins remain empty"
+      },
+      "interpretation": "Post hoc sensitivity only; clusters not independent across quintiles"
+    }
+  },
+  "E7_F4": {
+    "M1": {
+      "Hman_positive": {
+        "per_psg": [
+          {
+            "psg": "PSG_1",
+            "n": 521,
+            "rho": -0.2903868738157992
+          },
+          {
+            "psg": "PSG_2",
+            "n": 449,
+            "rho": -0.1846645760922668
+          },
+          {
+            "psg": "PSG_3",
+            "n": 832,
+            "rho": -0.11016374158369782
+          },
+          {
+            "psg": "PSG_4",
+            "n": 449,
+            "rho": -0.051017263753807954
+          },
+          {
+            "psg": "PSG_5",
+            "n": 254,
+            "rho": -0.08806530181077475
+          }
+        ],
+        "pooled": {
+          "rho_pooled": -0.14795358446859977,
+          "ci95": [
+            -0.23195874311867054,
+            -0.06175784303150584
+          ],
+          "tau2": 0.007656558183939343,
+          "Q": 18.709515139609238,
+          "n_valid_cells": 5,
+          "status": "ESTIMABLE",
+          "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+        }
+      },
+      "deltaH_over_Hman": {
+        "per_psg": [
+          {
+            "psg": "PSG_1",
+            "n": 521,
+            "rho": -0.2979119906352935
+          },
+          {
+            "psg": "PSG_2",
+            "n": 449,
+            "rho": -0.1689794449513524
+          },
+          {
+            "psg": "PSG_3",
+            "n": 832,
+            "rho": -0.1042537131985324
+          },
+          {
+            "psg": "PSG_4",
+            "n": 449,
+            "rho": -0.06481982274192195
+          },
+          {
+            "psg": "PSG_5",
+            "n": 254,
+            "rho": -0.10781173394424107
+          }
+        ],
+        "pooled": {
+          "rho_pooled": -0.15118499126386414,
+          "ci95": [
+            -0.23431575709773275,
+            -0.06585928790022373
+          ],
+          "tau2": 0.00747426092661248,
+          "Q": 18.359291945043363,
+          "n_valid_cells": 5,
+          "status": "ESTIMABLE",
+          "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+        }
+      },
+      "quintiles": {
+        "cells": [
+          {
+            "psg": "PSG_1",
+            "quintile": 1,
+            "n": 377,
+            "rho": -0.1142661062483981
+          },
+          {
+            "psg": "PSG_1",
+            "quintile": 2,
+            "n": 0,
+            "rho": null
+          },
+          {
+            "psg": "PSG_1",
+            "quintile": 3,
+            "n": 196,
+            "rho": -0.3116993660005116
+          },
+          {
+            "psg": "PSG_1",
+            "quintile": 4,
+            "n": 172,
+            "rho": -0.3064760613540014
+          },
+          {
+            "psg": "PSG_1",
+            "quintile": 5,
+            "n": 153,
+            "rho": -0.1461213890971275
+          },
+          {
+            "psg": "PSG_2",
+            "quintile": 1,
+            "n": 277,
+            "rho": -0.22417914554827068
+          },
+          {
+            "psg": "PSG_2",
+            "quintile": 2,
+            "n": 106,
+            "rho": -0.14437302336160007
+          },
+          {
+            "psg": "PSG_2",
+            "quintile": 3,
+            "n": 71,
+            "rho": -0.09361588275263683
+          },
+          {
+            "psg": "PSG_2",
+            "quintile": 4,
+            "n": 152,
+            "rho": -0.17958897492196213
+          },
+          {
+            "psg": "PSG_2",
+            "quintile": 5,
+            "n": 120,
+            "rho": -0.1379420747587266
+          },
+          {
+            "psg": "PSG_3",
+            "quintile": 1,
+            "n": 805,
+            "rho": -0.2580001685460569
+          },
+          {
+            "psg": "PSG_3",
+            "quintile": 2,
+            "n": 0,
+            "rho": null
+          },
+          {
+            "psg": "PSG_3",
+            "quintile": 3,
+            "n": 255,
+            "rho": -0.08051637966196842
+          },
+          {
+            "psg": "PSG_3",
+            "quintile": 4,
+            "n": 291,
+            "rho": -0.1462823076386811
+          },
+          {
+            "psg": "PSG_3",
+            "quintile": 5,
+            "n": 286,
+            "rho": -0.07988311991062932
+          },
+          {
+            "psg": "PSG_4",
+            "quintile": 1,
+            "n": 513,
+            "rho": -0.09056598976783158
+          },
+          {
+            "psg": "PSG_4",
+            "quintile": 2,
+            "n": 0,
+            "rho": null
+          },
+          {
+            "psg": "PSG_4",
+            "quintile": 3,
+            "n": 127,
+            "rho": -0.18039013749926314
+          },
+          {
+            "psg": "PSG_4",
+            "quintile": 4,
+            "n": 154,
+            "rho": -0.040455645696045026
+          },
+          {
+            "psg": "PSG_4",
+            "quintile": 5,
+            "n": 168,
+            "rho": 0.07136934447155543
+          },
+          {
+            "psg": "PSG_5",
+            "quintile": 1,
+            "n": 634,
+            "rho": -0.09323451411140316
+          },
+          {
+            "psg": "PSG_5",
+            "quintile": 2,
+            "n": 0,
+            "rho": null
+          },
+          {
+            "psg": "PSG_5",
+            "quintile": 3,
+            "n": 0,
+            "rho": null
+          },
+          {
+            "psg": "PSG_5",
+            "quintile": 4,
+            "n": 106,
+            "rho": -0.1439023778037116
+          },
+          {
+            "psg": "PSG_5",
+            "quintile": 5,
+            "n": 148,
+            "rho": -0.06581634119683481
+          }
+        ],
+        "pooled_all_25_cells": {
+          "rho_pooled": -0.14196697144432807,
+          "ci95": [
+            -0.18380851037570792,
+            -0.0996118941495727
+          ],
+          "tau2": 0.004682528139178079,
+          "Q": 40.81642609172174,
+          "n_valid_cells": 20,
+          "status": "ESTIMABLE",
+          "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat",
+          "ci_warning": "Cells within PSG are dependent; this is a descriptive naive DL interval, NOT PSG-cluster-valid inference",
+          "n_independent_psg": 5
+        },
+        "pooled_by_quintile": {
+          "1": {
+            "rho_pooled": -0.15662848224516585,
+            "ci95": [
+              -0.23237504793928018,
+              -0.07899345307375134
+            ],
+            "tau2": 0.005937907422737206,
+            "Q": 15.909879320940089,
+            "n_valid_cells": 5,
+            "status": "ESTIMABLE",
+            "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+          },
+          "2": {
+            "rho_pooled": null,
+            "ci95": [
+              null,
+              null
+            ],
+            "n_valid_cells": "<10",
+            "status": "NOT_ESTIMABLE"
+          },
+          "3": {
+            "rho_pooled": -0.17381496513469483,
+            "ci95": [
+              -0.29013537814297974,
+              -0.052433406416216466
+            ],
+            "tau2": 0.008694476600051305,
+            "Q": 6.890211840879471,
+            "n_valid_cells": 4,
+            "status": "ESTIMABLE",
+            "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+          },
+          "4": {
+            "rho_pooled": -0.16606635977523138,
+            "ci95": [
+              -0.2485421252178438,
+              -0.08119992667582018
+            ],
+            "tau2": 0.003597845262244922,
+            "Q": 6.395010287338398,
+            "n_valid_cells": 5,
+            "status": "ESTIMABLE",
+            "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+          },
+          "5": {
+            "rho_pooled": -0.06846458550151832,
+            "ci95": [
+              -0.1413910296079521,
+              0.005200928888003029
+            ],
+            "tau2": 0.001165600828615992,
+            "Q": 4.7794237205975065,
+            "n_valid_cells": 5,
+            "status": "ESTIMABLE",
+            "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+          }
+        },
+        "tie_rule": "Identical Hman values assigned to lower quintile; empty bins remain empty"
+      },
+      "interpretation": "Post hoc sensitivity only; clusters not independent across quintiles"
+    },
+    "M2": {
+      "Hman_positive": {
+        "per_psg": [
+          {
+            "psg": "PSG_1",
+            "n": 521,
+            "rho": -0.052659322018330915
+          },
+          {
+            "psg": "PSG_2",
+            "n": 449,
+            "rho": -0.1602386958205599
+          },
+          {
+            "psg": "PSG_3",
+            "n": 832,
+            "rho": -0.07679078636704857
+          },
+          {
+            "psg": "PSG_4",
+            "n": 449,
+            "rho": 0.04232056343635875
+          },
+          {
+            "psg": "PSG_5",
+            "n": 254,
+            "rho": -0.04703265678992595
+          }
+        ],
+        "pooled": {
+          "rho_pooled": -0.06053454125302041,
+          "ci95": [
+            -0.12243835933849083,
+            0.0018384592068030083
+          ],
+          "tau2": 0.0028981737995937436,
+          "Q": 9.567871406210518,
+          "n_valid_cells": 5,
+          "status": "ESTIMABLE",
+          "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+        }
+      },
+      "deltaH_over_Hman": {
+        "per_psg": [
+          {
+            "psg": "PSG_1",
+            "n": 521,
+            "rho": -0.07022726860659795
+          },
+          {
+            "psg": "PSG_2",
+            "n": 449,
+            "rho": -0.17355433875184212
+          },
+          {
+            "psg": "PSG_3",
+            "n": 832,
+            "rho": -0.06536575989926538
+          },
+          {
+            "psg": "PSG_4",
+            "n": 449,
+            "rho": 0.025392912881874317
+          },
+          {
+            "psg": "PSG_5",
+            "n": 254,
+            "rho": -0.03535343279055099
+          }
+        ],
+        "pooled": {
+          "rho_pooled": -0.0657396255823976,
+          "ci95": [
+            -0.1267118435376451,
+            -0.004272512717166866
+          ],
+          "tau2": 0.002758973241557752,
+          "Q": 9.300444101841888,
+          "n_valid_cells": 5,
+          "status": "ESTIMABLE",
+          "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+        }
+      },
+      "quintiles": {
+        "cells": [
+          {
+            "psg": "PSG_1",
+            "quintile": 1,
+            "n": 377,
+            "rho": -0.18456462173712884
+          },
+          {
+            "psg": "PSG_1",
+            "quintile": 2,
+            "n": 0,
+            "rho": null
+          },
+          {
+            "psg": "PSG_1",
+            "quintile": 3,
+            "n": 196,
+            "rho": -0.046433404048134765
+          },
+          {
+            "psg": "PSG_1",
+            "quintile": 4,
+            "n": 172,
+            "rho": -0.08103488980251189
+          },
+          {
+            "psg": "PSG_1",
+            "quintile": 5,
+            "n": 153,
+            "rho": 0.000883247944648577
+          },
+          {
+            "psg": "PSG_2",
+            "quintile": 1,
+            "n": 277,
+            "rho": -0.2587720245078373
+          },
+          {
+            "psg": "PSG_2",
+            "quintile": 2,
+            "n": 106,
+            "rho": -0.2791245566830005
+          },
+          {
+            "psg": "PSG_2",
+            "quintile": 3,
+            "n": 71,
+            "rho": -0.09440360053944848
+          },
+          {
+            "psg": "PSG_2",
+            "quintile": 4,
+            "n": 152,
+            "rho": -0.23427885453751054
+          },
+          {
+            "psg": "PSG_2",
+            "quintile": 5,
+            "n": 120,
+            "rho": 0.03869979777194882
+          },
+          {
+            "psg": "PSG_3",
+            "quintile": 1,
+            "n": 805,
+            "rho": -0.2042195483166398
+          },
+          {
+            "psg": "PSG_3",
+            "quintile": 2,
+            "n": 0,
+            "rho": null
+          },
+          {
+            "psg": "PSG_3",
+            "quintile": 3,
+            "n": 255,
+            "rho": -0.05818613514938126
+          },
+          {
+            "psg": "PSG_3",
+            "quintile": 4,
+            "n": 291,
+            "rho": -0.052564828601016654
+          },
+          {
+            "psg": "PSG_3",
+            "quintile": 5,
+            "n": 286,
+            "rho": -0.07334350515562177
+          },
+          {
+            "psg": "PSG_4",
+            "quintile": 1,
+            "n": 513,
+            "rho": -0.14291278876952745
+          },
+          {
+            "psg": "PSG_4",
+            "quintile": 2,
+            "n": 0,
+            "rho": null
+          },
+          {
+            "psg": "PSG_4",
+            "quintile": 3,
+            "n": 127,
+            "rho": -0.14185584141370375
+          },
+          {
+            "psg": "PSG_4",
+            "quintile": 4,
+            "n": 154,
+            "rho": 0.11213368265591288
+          },
+          {
+            "psg": "PSG_4",
+            "quintile": 5,
+            "n": 168,
+            "rho": 0.16285739552630651
+          },
+          {
+            "psg": "PSG_5",
+            "quintile": 1,
+            "n": 634,
+            "rho": -0.1017294667361201
+          },
+          {
+            "psg": "PSG_5",
+            "quintile": 2,
+            "n": 0,
+            "rho": null
+          },
+          {
+            "psg": "PSG_5",
+            "quintile": 3,
+            "n": 0,
+            "rho": null
+          },
+          {
+            "psg": "PSG_5",
+            "quintile": 4,
+            "n": 106,
+            "rho": 0.00953130179928755
+          },
+          {
+            "psg": "PSG_5",
+            "quintile": 5,
+            "n": 148,
+            "rho": -0.04101264979758269
+          }
+        ],
+        "pooled_all_25_cells": {
+          "rho_pooled": -0.09166695029161377,
+          "ci95": [
+            -0.13948750206117816,
+            -0.04341982536689263
+          ],
+          "tau2": 0.007123141102788004,
+          "Q": 52.18751682657422,
+          "n_valid_cells": 20,
+          "status": "ESTIMABLE",
+          "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat",
+          "ci_warning": "Cells within PSG are dependent; this is a descriptive naive DL interval, NOT PSG-cluster-valid inference",
+          "n_independent_psg": 5
+        },
+        "pooled_by_quintile": {
+          "1": {
+            "rho_pooled": -0.17270820999822942,
+            "ci95": [
+              -0.22249932706494513,
+              -0.12201849372912442
+            ],
+            "tau2": 0.0014544110033837174,
+            "Q": 6.917165644418649,
+            "n_valid_cells": 5,
+            "status": "ESTIMABLE",
+            "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+          },
+          "2": {
+            "rho_pooled": null,
+            "ci95": [
+              null,
+              null
+            ],
+            "n_valid_cells": "<10",
+            "status": "NOT_ESTIMABLE"
+          },
+          "3": {
+            "rho_pooled": -0.07489209802688142,
+            "ci95": [
+              -0.15151494902117305,
+              0.0026254313869976047
+            ],
+            "tau2": 0.0,
+            "Q": 0.8244937337117212,
+            "n_valid_cells": 4,
+            "status": "ESTIMABLE",
+            "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+          },
+          "4": {
+            "rho_pooled": -0.05218323629030116,
+            "ci95": [
+              -0.1581108108105899,
+              0.05493175872728711
+            ],
+            "tau2": 0.008737780093030955,
+            "Q": 9.816557324161318,
+            "n_valid_cells": 5,
+            "status": "ESTIMABLE",
+            "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+          },
+          "5": {
+            "rho_pooled": 0.01166560482262205,
+            "ci95": [
+              -0.0740227801986375,
+              0.09718299903040976
+            ],
+            "tau2": 0.0035491405578189665,
+            "Q": 6.373269021937289,
+            "n_valid_cells": 5,
+            "status": "ESTIMABLE",
+            "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+          }
+        },
+        "tie_rule": "Identical Hman values assigned to lower quintile; empty bins remain empty"
+      },
+      "interpretation": "Post hoc sensitivity only; clusters not independent across quintiles"
+    },
+    "M3": {
+      "Hman_positive": {
+        "per_psg": [
+          {
+            "psg": "PSG_1",
+            "n": 521,
+            "rho": -0.053798383163289935
+          },
+          {
+            "psg": "PSG_2",
+            "n": 449,
+            "rho": 0.02337560865074481
+          },
+          {
+            "psg": "PSG_3",
+            "n": 832,
+            "rho": 0.21790728816084304
+          },
+          {
+            "psg": "PSG_4",
+            "n": 449,
+            "rho": 0.04161621130330498
+          },
+          {
+            "psg": "PSG_5",
+            "n": 254,
+            "rho": 0.1720113131418994
+          }
+        ],
+        "pooled": {
+          "rho_pooled": 0.08068298692629101,
+          "ci95": [
+            -0.028999341015733003,
+            0.188445528790619
+          ],
+          "tau2": 0.01344002989078568,
+          "Q": 29.82052123237399,
+          "n_valid_cells": 5,
+          "status": "ESTIMABLE",
+          "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+        }
+      },
+      "deltaH_over_Hman": {
+        "per_psg": [
+          {
+            "psg": "PSG_1",
+            "n": 521,
+            "rho": -0.03327705500531665
+          },
+          {
+            "psg": "PSG_2",
+            "n": 449,
+            "rho": 0.02883448986211106
+          },
+          {
+            "psg": "PSG_3",
+            "n": 832,
+            "rho": 0.21420231056836928
+          },
+          {
+            "psg": "PSG_4",
+            "n": 449,
+            "rho": 0.026753264444718653
+          },
+          {
+            "psg": "PSG_5",
+            "n": 254,
+            "rho": 0.16240443935794194
+          }
+        ],
+        "pooled": {
+          "rho_pooled": 0.08040487471098823,
+          "ci95": [
+            -0.022413230341073762,
+            0.1815399165268893
+          ],
+          "tau2": 0.011543219229961939,
+          "Q": 26.176434103135495,
+          "n_valid_cells": 5,
+          "status": "ESTIMABLE",
+          "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+        }
+      },
+      "quintiles": {
+        "cells": [
+          {
+            "psg": "PSG_1",
+            "quintile": 1,
+            "n": 377,
+            "rho": 0.06207121093453444
+          },
+          {
+            "psg": "PSG_1",
+            "quintile": 2,
+            "n": 0,
+            "rho": null
+          },
+          {
+            "psg": "PSG_1",
+            "quintile": 3,
+            "n": 196,
+            "rho": 0.13096642553959126
+          },
+          {
+            "psg": "PSG_1",
+            "quintile": 4,
+            "n": 172,
+            "rho": -0.17208986043287927
+          },
+          {
+            "psg": "PSG_1",
+            "quintile": 5,
+            "n": 153,
+            "rho": -0.02505273297268867
+          },
+          {
+            "psg": "PSG_2",
+            "quintile": 1,
+            "n": 277,
+            "rho": -0.18190598021168644
+          },
+          {
+            "psg": "PSG_2",
+            "quintile": 2,
+            "n": 106,
+            "rho": -0.019604023485462738
+          },
+          {
+            "psg": "PSG_2",
+            "quintile": 3,
+            "n": 71,
+            "rho": 0.22288912398828062
+          },
+          {
+            "psg": "PSG_2",
+            "quintile": 4,
+            "n": 152,
+            "rho": -0.055604093378605855
+          },
+          {
+            "psg": "PSG_2",
+            "quintile": 5,
+            "n": 120,
+            "rho": 0.011117636490729528
+          },
+          {
+            "psg": "PSG_3",
+            "quintile": 1,
+            "n": 805,
+            "rho": -0.1278540055544052
+          },
+          {
+            "psg": "PSG_3",
+            "quintile": 2,
+            "n": 0,
+            "rho": null
+          },
+          {
+            "psg": "PSG_3",
+            "quintile": 3,
+            "n": 255,
+            "rho": 0.1528324550457424
+          },
+          {
+            "psg": "PSG_3",
+            "quintile": 4,
+            "n": 291,
+            "rho": 0.2501597575946787
+          },
+          {
+            "psg": "PSG_3",
+            "quintile": 5,
+            "n": 286,
+            "rho": 0.2481001791443528
+          },
+          {
+            "psg": "PSG_4",
+            "quintile": 1,
+            "n": 513,
+            "rho": -0.227096473158279
+          },
+          {
+            "psg": "PSG_4",
+            "quintile": 2,
+            "n": 0,
+            "rho": null
+          },
+          {
+            "psg": "PSG_4",
+            "quintile": 3,
+            "n": 127,
+            "rho": -0.011024720984557528
+          },
+          {
+            "psg": "PSG_4",
+            "quintile": 4,
+            "n": 154,
+            "rho": 0.109476000429049
+          },
+          {
+            "psg": "PSG_4",
+            "quintile": 5,
+            "n": 168,
+            "rho": 0.12414516323928605
+          },
+          {
+            "psg": "PSG_5",
+            "quintile": 1,
+            "n": 634,
+            "rho": -0.08190890143647611
+          },
+          {
+            "psg": "PSG_5",
+            "quintile": 2,
+            "n": 0,
+            "rho": null
+          },
+          {
+            "psg": "PSG_5",
+            "quintile": 3,
+            "n": 0,
+            "rho": null
+          },
+          {
+            "psg": "PSG_5",
+            "quintile": 4,
+            "n": 106,
+            "rho": 0.10304814741661342
+          },
+          {
+            "psg": "PSG_5",
+            "quintile": 5,
+            "n": 148,
+            "rho": 0.18970690589698508
+          }
+        ],
+        "pooled_all_25_cells": {
+          "rho_pooled": 0.030420604800731818,
+          "ci95": [
+            -0.04221165631965162,
+            0.102733018869017
+          ],
+          "tau2": 0.021996477182947546,
+          "Q": 121.48406511962841,
+          "n_valid_cells": 20,
+          "status": "ESTIMABLE",
+          "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat",
+          "ci_warning": "Cells within PSG are dependent; this is a descriptive naive DL interval, NOT PSG-cluster-valid inference",
+          "n_independent_psg": 5
+        },
+        "pooled_by_quintile": {
+          "1": {
+            "rho_pooled": -0.1125031065658555,
+            "ci95": [
+              -0.20008879348172895,
+              -0.023133608409691635
+            ],
+            "tau2": 0.008349293362249205,
+            "Q": 20.746484793404807,
+            "n_valid_cells": 5,
+            "status": "ESTIMABLE",
+            "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+          },
+          "2": {
+            "rho_pooled": null,
+            "ci95": [
+              null,
+              null
+            ],
+            "n_valid_cells": "<10",
+            "status": "NOT_ESTIMABLE"
+          },
+          "3": {
+            "rho_pooled": 0.12181035134919968,
+            "ci95": [
+              0.0412928637893578,
+              0.20075594033915667
+            ],
+            "tau2": 0.00048278883479949006,
+            "Q": 3.2160165502970353,
+            "n_valid_cells": 4,
+            "status": "ESTIMABLE",
+            "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+          },
+          "4": {
+            "rho_pooled": 0.05020424494918009,
+            "ci95": [
+              -0.11187823696521203,
+              0.20968471055006072
+            ],
+            "tau2": 0.02803723460336711,
+            "Q": 22.66380024962095,
+            "n_valid_cells": 5,
+            "status": "ESTIMABLE",
+            "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+          },
+          "5": {
+            "rho_pooled": 0.11944258546514581,
+            "ci95": [
+              0.01171560705944616,
+              0.22442870883012042
+            ],
+            "tau2": 0.009108410991685507,
+            "Q": 10.09068851838438,
+            "n_valid_cells": 5,
+            "status": "ESTIMABLE",
+            "method": "DerSimonian-Laird_Fisher_z; 5-PSG inference caveat"
+          }
+        },
+        "tie_rule": "Identical Hman values assigned to lower quintile; empty bins remain empty"
+      },
+      "interpretation": "Post hoc sensitivity only; clusters not independent across quintiles"
+    }
+  },
+  "E8_main": {
+    "model": "M3",
+    "n_S7": 494,
+    "groups": {
+      "manual_majority": {
+        "n": 316,
+        "delta_f": 0.23734177215189872,
+        "delta_g": -0.22600210970464132,
+        "ci_delta_f": {
+          "ci95": [
+            0.19735753223118002,
+            0.28372419370487245
+          ],
+          "valid_replicates": 10000,
+          "B": 10000,
+          "block": 10,
+          "two_stage_PSG_circular": true
+        },
+        "ci_delta_g": {
+          "ci95": [
+            -0.2802085321246819,
+            -0.17683516623112658
+          ],
+          "valid_replicates": 10000,
+          "B": 10000,
+          "block": 10,
+          "two_stage_PSG_circular": true
+        }
+      },
+      "auto": {
+        "n": 136,
+        "delta_f": 0.15441176470588236,
+        "delta_g": -0.13541666666666669,
+        "ci_delta_f": {
+          "ci95": [
+            0.11076588175171005,
+            0.21651785714285715
+          ],
+          "valid_replicates": 10000,
+          "B": 10000,
+          "block": 10,
+          "two_stage_PSG_circular": true
+        },
+        "ci_delta_g": {
+          "ci95": [
+            -0.19569323856542958,
+            -0.0939922480620155
+          ],
+          "valid_replicates": 10000,
+          "B": 10000,
+          "block": 10,
+          "two_stage_PSG_circular": true
+        }
+      },
+      "neither": {
+        "n": 42,
+        "delta_f": 0.17261904761904762,
+        "delta_g": -0.13293650793650794,
+        "ci_delta_f": {
+          "ci95": [
+            0.1111111111111111,
+            0.22530864197530867
+          ],
+          "valid_replicates": 10000,
+          "B": 10000,
+          "block": 10,
+          "two_stage_PSG_circular": true
+        },
+        "ci_delta_g": {
+          "ci95": [
+            -0.22637018710793855,
+            -0.05034722222222221
+          ],
+          "valid_replicates": 10000,
+          "B": 10000,
+          "block": 10,
+          "two_stage_PSG_circular": true
+        }
+      }
+    },
+    "small_cell_suppression": "1-9 shown as <10",
+    "variant": "main"
+  },
+  "E8_F4": {
+    "model": "M3",
+    "n_S7": 494,
+    "groups": {
+      "manual_majority": {
+        "n": 312,
+        "delta_f": 0.23530982905982903,
+        "delta_g": -0.2224893162393162,
+        "ci_delta_f": {
+          "ci95": [
+            0.19421601986777307,
+            0.28322712418300655
+          ],
+          "valid_replicates": 10000,
+          "B": 10000,
+          "block": 10,
+          "two_stage_PSG_circular": true
+        },
+        "ci_delta_g": {
+          "ci95": [
+            -0.28014991837910513,
+            -0.1699914217769969
+          ],
+          "valid_replicates": 10000,
+          "B": 10000,
+          "block": 10,
+          "two_stage_PSG_circular": true
+        }
+      },
+      "auto": {
+        "n": 133,
+        "delta_f": 0.15664160401002508,
+        "delta_g": -0.14097744360902256,
+        "ci_delta_f": {
+          "ci95": [
+            0.11374938725490197,
+            0.2263382163257785
+          ],
+          "valid_replicates": 10000,
+          "B": 10000,
+          "block": 10,
+          "two_stage_PSG_circular": true
+        },
+        "ci_delta_g": {
+          "ci95": [
+            -0.21333333333333335,
+            -0.09823002289198071
+          ],
+          "valid_replicates": 10000,
+          "B": 10000,
+          "block": 10,
+          "two_stage_PSG_circular": true
+        }
+      },
+      "neither": {
+        "n": 49,
+        "delta_f": 0.1836734693877551,
+        "delta_g": -0.14795918367346936,
+        "ci_delta_f": {
+          "ci95": [
+            0.12096584885658034,
+            0.2361111111111111
+          ],
+          "valid_replicates": 10000,
+          "B": 10000,
+          "block": 10,
+          "two_stage_PSG_circular": true
+        },
+        "ci_delta_g": {
+          "ci95": [
+            -0.22916666666666669,
+            -0.08333333333333333
+          ],
+          "valid_replicates": 10000,
+          "B": 10000,
+          "block": 10,
+          "two_stage_PSG_circular": true
+        }
+      }
+    },
+    "small_cell_suppression": "1-9 shown as <10",
+    "variant": "F4"
+  },
+  "S4_montage_comparison": {
+    "status": "OPPOSITE_SIGN",
+    "S4_main_rho": 0.010169454468717486,
+    "S4_F4_rho": -0.0020835453873093916,
+    "primary_selected_in_advance": "main",
+    "interpretation_rule": "If same sign, channel-choice sign robust; if opposite sign, report both without choosing by result",
+    "do_not_claim_causality": true
+  },
+  "channel_metadata": [
+    {
+      "psg": "PSG_1",
+      "n_original_epochs": 901,
+      "n_analytic_epochs": 898,
+      "modes": {
+        "main": {
+          "channels": {
+            "eeg": "EEG Cz-M1",
+            "eog": "EOG E1-M2",
+            "emg": "EMG chin",
+            "eeg_montage": "Cz-M1",
+            "mode": "main"
+          },
+          "epoch_alignment_error_s": 0.0,
+          "original_analytic_indices_preserved": true,
+          "metadata_argument": null,
+          "age_passed": false,
+          "sex_passed": false,
+          "additional_filtering": false,
+          "rereferencing": false,
+          "preprocessing": "YASA default only; MNE EDF physical scaling"
+        },
+        "F4": {
+          "channels": {
+            "eeg": "EEG F4-M1",
+            "eog": "EOG E1-M2",
+            "emg": "EMG chin",
+            "eeg_montage": "F4-M1",
+            "mode": "F4"
+          },
+          "epoch_alignment_error_s": 0.0,
+          "original_analytic_indices_preserved": true,
+          "metadata_argument": null,
+          "age_passed": false,
+          "sex_passed": false,
+          "additional_filtering": false,
+          "rereferencing": false,
+          "preprocessing": "YASA default only; MNE EDF physical scaling"
+        }
+      }
+    },
+    {
+      "psg": "PSG_2",
+      "n_original_epochs": 730,
+      "n_analytic_epochs": 726,
+      "modes": {
+        "main": {
+          "channels": {
+            "eeg": "EEG C4-M1",
+            "eog": "EOG E1-M2",
+            "emg": "EMG chin",
+            "eeg_montage": "C4-M1",
+            "mode": "main"
+          },
+          "epoch_alignment_error_s": 0.0,
+          "original_analytic_indices_preserved": true,
+          "metadata_argument": null,
+          "age_passed": false,
+          "sex_passed": false,
+          "additional_filtering": false,
+          "rereferencing": false,
+          "preprocessing": "YASA default only; MNE EDF physical scaling"
+        },
+        "F4": {
+          "channels": {
+            "eeg": "EEG F4-M1",
+            "eog": "EOG E1-M2",
+            "emg": "EMG chin",
+            "eeg_montage": "F4-M1",
+            "mode": "F4"
+          },
+          "epoch_alignment_error_s": 0.0,
+          "original_analytic_indices_preserved": true,
+          "metadata_argument": null,
+          "age_passed": false,
+          "sex_passed": false,
+          "additional_filtering": false,
+          "rereferencing": false,
+          "preprocessing": "YASA default only; MNE EDF physical scaling"
+        }
+      }
+    },
+    {
+      "psg": "PSG_3",
+      "n_original_epochs": 1640,
+      "n_analytic_epochs": 1637,
+      "modes": {
+        "main": {
+          "channels": {
+            "eeg": "EEG C4-M1",
+            "eog": "EOG E1-M2",
+            "emg": "EMG chin",
+            "eeg_montage": "C4-M1",
+            "mode": "main"
+          },
+          "epoch_alignment_error_s": 0.0,
+          "original_analytic_indices_preserved": true,
+          "metadata_argument": null,
+          "age_passed": false,
+          "sex_passed": false,
+          "additional_filtering": false,
+          "rereferencing": false,
+          "preprocessing": "YASA default only; MNE EDF physical scaling"
+        },
+        "F4": {
+          "channels": {
+            "eeg": "EEG F4-M1",
+            "eog": "EOG E1-M2",
+            "emg": "EMG chin",
+            "eeg_montage": "F4-M1",
+            "mode": "F4"
+          },
+          "epoch_alignment_error_s": 0.0,
+          "original_analytic_indices_preserved": true,
+          "metadata_argument": null,
+          "age_passed": false,
+          "sex_passed": false,
+          "additional_filtering": false,
+          "rereferencing": false,
+          "preprocessing": "YASA default only; MNE EDF physical scaling"
+        }
+      }
+    },
+    {
+      "psg": "PSG_4",
+      "n_original_epochs": 965,
+      "n_analytic_epochs": 962,
+      "modes": {
+        "main": {
+          "channels": {
+            "eeg": "EEG C4-M1",
+            "eog": "EOG E1-M2",
+            "emg": "EMG chin",
+            "eeg_montage": "C4-M1",
+            "mode": "main"
+          },
+          "epoch_alignment_error_s": 0.0,
+          "original_analytic_indices_preserved": true,
+          "metadata_argument": null,
+          "age_passed": false,
+          "sex_passed": false,
+          "additional_filtering": false,
+          "rereferencing": false,
+          "preprocessing": "YASA default only; MNE EDF physical scaling"
+        },
+        "F4": {
+          "channels": {
+            "eeg": "EEG F4-M1",
+            "eog": "EOG E1-M2",
+            "emg": "EMG chin",
+            "eeg_montage": "F4-M1",
+            "mode": "F4"
+          },
+          "epoch_alignment_error_s": 0.0,
+          "original_analytic_indices_preserved": true,
+          "metadata_argument": null,
+          "age_passed": false,
+          "sex_passed": false,
+          "additional_filtering": false,
+          "rereferencing": false,
+          "preprocessing": "YASA default only; MNE EDF physical scaling"
+        }
+      }
+    },
+    {
+      "psg": "PSG_5",
+      "n_original_epochs": 890,
+      "n_analytic_epochs": 888,
+      "modes": {
+        "main": {
+          "channels": {
+            "eeg": "EEG C4-M1",
+            "eog": "EOG E1-M2",
+            "emg": "EMG chin",
+            "eeg_montage": "C4-M1",
+            "mode": "main"
+          },
+          "epoch_alignment_error_s": 0.0,
+          "original_analytic_indices_preserved": true,
+          "metadata_argument": null,
+          "age_passed": false,
+          "sex_passed": false,
+          "additional_filtering": false,
+          "rereferencing": false,
+          "preprocessing": "YASA default only; MNE EDF physical scaling"
+        },
+        "F4": {
+          "channels": {
+            "eeg": "EEG F4-M1",
+            "eog": "EOG E1-M2",
+            "emg": "EMG chin",
+            "eeg_montage": "F4-M1",
+            "mode": "F4"
+          },
+          "epoch_alignment_error_s": 0.0,
+          "original_analytic_indices_preserved": true,
+          "metadata_argument": null,
+          "age_passed": false,
+          "sex_passed": false,
+          "additional_filtering": false,
+          "rereferencing": false,
+          "preprocessing": "YASA default only; MNE EDF physical scaling"
+        }
+      }
+    }
+  ],
+  "preflight_channel_audit": [
+    {
+      "psg": "PSG_1",
+      "n_original_epochs": 901,
+      "main": {
+        "channels": {
+          "eeg": "EEG Cz-M1",
+          "eog": "EOG E1-M2",
+          "emg": "EMG chin",
+          "eeg_montage": "Cz-M1",
+          "mode": "main"
+        },
+        "fs_hz": {
+          "eeg": 256.0,
+          "eog": 256.0,
+          "emg": 256.0
+        },
+        "edf_units": {
+          "eeg": "uV",
+          "eog": "uV",
+          "emg": "uV"
+        }
+      },
+      "F4": {
+        "channels": {
+          "eeg": "EEG F4-M1",
+          "eog": "EOG E1-M2",
+          "emg": "EMG chin",
+          "eeg_montage": "F4-M1",
+          "mode": "F4"
+        },
+        "fs_hz": {
+          "eeg": 256.0,
+          "eog": 256.0,
+          "emg": 256.0
+        },
+        "edf_units": {
+          "eeg": "uV",
+          "eog": "uV",
+          "emg": "uV"
+        }
+      }
+    },
+    {
+      "psg": "PSG_2",
+      "n_original_epochs": 730,
+      "main": {
+        "channels": {
+          "eeg": "EEG C4-M1",
+          "eog": "EOG E1-M2",
+          "emg": "EMG chin",
+          "eeg_montage": "C4-M1",
+          "mode": "main"
+        },
+        "fs_hz": {
+          "eeg": 256.0,
+          "eog": 256.0,
+          "emg": 256.0
+        },
+        "edf_units": {
+          "eeg": "uV",
+          "eog": "uV",
+          "emg": "uV"
+        }
+      },
+      "F4": {
+        "channels": {
+          "eeg": "EEG F4-M1",
+          "eog": "EOG E1-M2",
+          "emg": "EMG chin",
+          "eeg_montage": "F4-M1",
+          "mode": "F4"
+        },
+        "fs_hz": {
+          "eeg": 256.0,
+          "eog": 256.0,
+          "emg": 256.0
+        },
+        "edf_units": {
+          "eeg": "uV",
+          "eog": "uV",
+          "emg": "uV"
+        }
+      }
+    },
+    {
+      "psg": "PSG_3",
+      "n_original_epochs": 1640,
+      "main": {
+        "channels": {
+          "eeg": "EEG C4-M1",
+          "eog": "EOG E1-M2",
+          "emg": "EMG chin",
+          "eeg_montage": "C4-M1",
+          "mode": "main"
+        },
+        "fs_hz": {
+          "eeg": 256.0,
+          "eog": 256.0,
+          "emg": 256.0
+        },
+        "edf_units": {
+          "eeg": "uV",
+          "eog": "uV",
+          "emg": "uV"
+        }
+      },
+      "F4": {
+        "channels": {
+          "eeg": "EEG F4-M1",
+          "eog": "EOG E1-M2",
+          "emg": "EMG chin",
+          "eeg_montage": "F4-M1",
+          "mode": "F4"
+        },
+        "fs_hz": {
+          "eeg": 256.0,
+          "eog": 256.0,
+          "emg": 256.0
+        },
+        "edf_units": {
+          "eeg": "uV",
+          "eog": "uV",
+          "emg": "uV"
+        }
+      }
+    },
+    {
+      "psg": "PSG_4",
+      "n_original_epochs": 965,
+      "main": {
+        "channels": {
+          "eeg": "EEG C4-M1",
+          "eog": "EOG E1-M2",
+          "emg": "EMG chin",
+          "eeg_montage": "C4-M1",
+          "mode": "main"
+        },
+        "fs_hz": {
+          "eeg": 256.0,
+          "eog": 256.0,
+          "emg": 256.0
+        },
+        "edf_units": {
+          "eeg": "uV",
+          "eog": "uV",
+          "emg": "uV"
+        }
+      },
+      "F4": {
+        "channels": {
+          "eeg": "EEG F4-M1",
+          "eog": "EOG E1-M2",
+          "emg": "EMG chin",
+          "eeg_montage": "F4-M1",
+          "mode": "F4"
+        },
+        "fs_hz": {
+          "eeg": 256.0,
+          "eog": 256.0,
+          "emg": 256.0
+        },
+        "edf_units": {
+          "eeg": "uV",
+          "eog": "uV",
+          "emg": "uV"
+        }
+      }
+    },
+    {
+      "psg": "PSG_5",
+      "n_original_epochs": 890,
+      "main": {
+        "channels": {
+          "eeg": "EEG C4-M1",
+          "eog": "EOG E1-M2",
+          "emg": "EMG chin",
+          "eeg_montage": "C4-M1",
+          "mode": "main"
+        },
+        "fs_hz": {
+          "eeg": 256.0,
+          "eog": 256.0,
+          "emg": 256.0
+        },
+        "edf_units": {
+          "eeg": "uV",
+          "eog": "uV",
+          "emg": "uV"
+        }
+      },
+      "F4": {
+        "channels": {
+          "eeg": "EEG F4-M1",
+          "eog": "EOG E1-M2",
+          "emg": "EMG chin",
+          "eeg_montage": "F4-M1",
+          "mode": "F4"
+        },
+        "fs_hz": {
+          "eeg": 256.0,
+          "eog": 256.0,
+          "emg": 256.0
+        },
+        "edf_units": {
+          "eeg": "uV",
+          "eog": "uV",
+          "emg": "uV"
+        }
+      }
+    }
+  ],
+  "metadata_argument": null,
+  "age_provided": false,
+  "sex_provided": false,
+  "preprocessing": "YASA default; no user filtering or rereferencing",
+  "inference_only": true,
+  "YASA_training_on_PSGIPA": false,
+  "HB1_LoPO_logistic": "Existing frozen T09 ambiguity-analysis method (distinct from YASA training)",
+  "YASA_training_subject_overlap": "UNVERIFIED",
+  "versions": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "torch": "2.15.0+cpu",
+    "lightgbm": "4.7.0",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.1.1",
+    "mne": "1.13.2",
+    "yasa": "0.8.1",
+    "antropy": "0.2.3"
+  },
+  "bootstrap_seed": 42,
+  "bootstrap_B": 10000,
+  "bootstrap_block": 10,
+  "limitations": [
+    "Two approved EEG montages, including per-recording central montage in main analysis.",
+    "F4 sensitivity is not selected based on result; report both S4 signs.",
+    "YASA training cohort overlap with PSG-IPA cannot be verified by channel audit.",
+    "Only five independent PSG recordings; scorer-level and quintile estimates are clustered.",
+    "All T11 work is post hoc and must not replace preregistered T01-T10 results.",
+    "The five-PSG default-metadata YASA runs do not pass age or sex."
+  ],
+  "frozen_sha256": {
+    "cache/t07_partA.json": "ee57b3d8969b207676ed05f6ab0484792eaaaf6d2ce1ddaeadb105c069d7db83",
+    "cache/t08_metrics.json": "e4c2b46defefd26fd4265106f998f6312aecb125116d93c3538f76019327f297",
+    "cache/t09_partB.json": "33c911a8a622306f5d8b50c67235f13e525cd691ba4d95d98cca9d8263a4a1d6",
+    "cache/t10b_recovered.json": "e9329b57f2a07d8248850206897fe5f38b54dcd99e0e58537b2e0d50c44514d2",
+    "cache/t07_votes.npz": "f66610b12ce0ef4613baccbac1c4161918b4de5f65910be3675b65fd694d0be4",
+    "cache/t08_pred_psgipa.npz": "f82ed8e020b3fa8a3c590e39403e31ef664bdf80522c424d9d186d573b79dc69",
+    "cache/t09_hb1_oof.npz": "e50aa051ef98f01a8921dfdde403aeed6cde03c8575b806f1682161d8ed2bc94",
+    "cache/t10_registry.json": "684f7f6836d648d9337b3fd483fa8ead62e4aaf9fade1f914bfeb7e9adf213a3",
+    "cache/t10_registry.md": "3478b593e15f06afa4f70f56e5aa1deb816e036264569e8fbd6547ac302a2697",
+    "src/audit_t06.py": "fab9eea545db831d32bd320cf7e2963e14f345ab15eef0a13e3810848b38a3cf",
+    "src/partA_t07.py": "453c34dcc3abfb994d9cc2d95cf4d136094d1593f8fd41f6a19f9cad6081bda4",
+    "src/partB_t09.py": "15d8f91a1d09ae2071f96466e238a2ed286d9e9f1709a643d1f35c4f7a833a6a",
+    "cache/t06_pred_psgipa.npz": "0adc93ac426f865150b178d042c72f905b4e92793c63c916fdff87a94f16ef51",
+    "cache/t08_val_logits.npz": "2f64dbfc3bc018e49dc642241119582b79f0df747155f9f1ed299d0c427e6648",
+    "cache/t11/t11_phaseA.json": "649cd7d5945b4ddfe0e55dc500e8ac06dee809dc215709d2583bcddce42fbab6",
+    "paper/tables/t11/t11_E4_matrix.csv": "de7e3733ce0c1af59a74d126eb3fed48b6d764401b420848cadfabc2dcc2cf30",
+    "paper/tables/t11/t11_E2_scorers.csv": "ada667c67f817ec988fa8e3f403bdcab85dbce965d960f2bb5386594dd0bd314",
+    "paper/tables/t11/t11_E9_pairs.csv": "f65a39515633146d9e6fc751bec0c8c598179e3176078cdb22fc07acf5c0382d",
+    "cache/t11/t11_phaseB1.json": "eb600c728903a7b66e43c10d72c79a64198d8bf77469771dbd3f7e4012eeab1b",
+    "paper/tables/t11/TableE6_hypnogram.csv": "2a9855da36475c5f39cae7d72f7486b78193f50ad22cc07e348746d679e5e71c",
+    "paper/tables/t11/TableE10_jackknife.csv": "1980eb6ce8a7412f4df8011c1e826250b3d56ec479efb9263dc3258b9a35074b",
+    "paper/tables/t11/FigE11_data.csv": "def967c43e2de59797ebe7b263fffa194ed276753c4e97074eff1bd961b76303"
+  },
+  "script_sha256": {
+    "src/analysis_t11_b2_dual.py": "c8406ac95acad1fe3fcf6d1b0d45c8be825f46a98fb12b26f4c3e4616a8f7dd4",
+    "directives/run_t11_phaseB2_dual.py": "d5ce376c596cdb7440926866a9a77b0ad4e9bfad20a5e940c1bfd7bde53150fe",
+    "directives/test_t11_b2_dual_synthetic.py": "a2fc91678197586c34334d5648b58aff90f08b868bde3f13bad6c832f2840849"
+  },
+  "preexisting_t11_sha256": {
+    "cache/t11/t11_phaseA.json": "649cd7d5945b4ddfe0e55dc500e8ac06dee809dc215709d2583bcddce42fbab6",
+    "paper/tables/t11/t11_E4_matrix.csv": "de7e3733ce0c1af59a74d126eb3fed48b6d764401b420848cadfabc2dcc2cf30",
+    "paper/tables/t11/t11_E2_scorers.csv": "ada667c67f817ec988fa8e3f403bdcab85dbce965d960f2bb5386594dd0bd314",
+    "paper/tables/t11/t11_E9_pairs.csv": "f65a39515633146d9e6fc751bec0c8c598179e3176078cdb22fc07acf5c0382d",
+    "cache/t11/t11_phaseB1.json": "eb600c728903a7b66e43c10d72c79a64198d8bf77469771dbd3f7e4012eeab1b",
+    "paper/tables/t11/TableE6_hypnogram.csv": "2a9855da36475c5f39cae7d72f7486b78193f50ad22cc07e348746d679e5e71c",
+    "paper/tables/t11/TableE10_jackknife.csv": "1980eb6ce8a7412f4df8011c1e826250b3d56ec479efb9263dc3258b9a35074b",
+    "paper/tables/t11/FigE11_data.csv": "def967c43e2de59797ebe7b263fffa194ed276753c4e97074eff1bd961b76303"
+  }
+}

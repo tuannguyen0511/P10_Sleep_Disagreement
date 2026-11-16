@@ -1,0 +1,2 @@
+T11 canonical manifest: directives/t11_registry_final_hf1.sha256 (Director approved 2026-11-16).
+Legacy directives/t11_manifest.sha256: superseded by t11_registry_final_hf1.sha256; preserve unchanged for provenance.

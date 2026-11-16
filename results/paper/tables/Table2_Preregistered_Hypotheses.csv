@@ -1,0 +1,13 @@
+﻿Analysis,Definition,Estimate,95% CI,p (raw),p (Holm),PSGs same direction,Interpretation
+HA1,Mean Hsemi - Hmanual,-0.085255,"[-0.12684, -0.0491529]",0,MISSING,MISSING,Exploratory or descriptive
+HA2,Δf high - low tertile,0.164476,"[0.15132, 0.178542]",0,0.0003,MISSING,Exploratory or descriptive
+HA3,Mean Δf on S7,0.209008,"[0.181318, 0.253107]",0,0.0003,MISSING,Exploratory or descriptive
+HA4,"Scorer-level paired κ contrast, Hodges–Lehmann",0.0442443,"[0.0154837, 0.080291]",0.00244141,0.00244141,MISSING,Exploratory or descriptive
+HB1,M2 LOPO ΔAUROC,0.0415685,"[0.0232364, 0.0681626]",Not prespecified,MISSING,MISSING,Exploratory or descriptive
+HB2,M2 LOPO - raw soft NLL (primary),0.00331854,"[-0.0946127, 0.150063]",Not prespecified,MISSING,MISSING,Exploratory or descriptive
+HB3,"M2 pooled Spearman(ΔH,Hmodel)",0.145955,"[0.0965903, 0.194603]",8.94123e-09,3.57649e-08,MISSING,Exploratory or descriptive
+HB4,"M2 P(argmax=manual) - P(argmax=auto), S7",0.133603,"[-0.0667875, 0.372558]",Not prespecified,MISSING,MISSING,Exploratory or descriptive
+S1,"Tertile subgroup contrast, auto agreement",0.138405,"[0.119027, 0.155124]",0,MISSING,MISSING,Exploratory or descriptive
+S2,Δg on S7,-0.193151,"[-0.247657, -0.158984]",0,MISSING,MISSING,Exploratory or descriptive
+S3,"Fisher-z pooled Spearman(Δf,Hmanual)",0.625483,"[0.582482, 0.664992]",4.67645e-100,MISSING,MISSING,Exploratory or descriptive
+S4,"M2 partial Spearman(ΔH,Hmodel | Hmanual)",-0.0769606,"[-0.10419, -0.0496161]",3.69549e-08,MISSING,MISSING,Exploratory or descriptive

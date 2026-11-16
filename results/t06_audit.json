@@ -1,0 +1,2216 @@
+{
+  "task": "P10-T06",
+  "training_executed": false,
+  "psgipa_used_for_training": false,
+  "PREREG_LOCK": true,
+  "A": {
+    "max_abs_diff": 0.0,
+    "tolerance": 1e-06,
+    "t04_reproduced_all_frozen_fields": true,
+    "n_fields": 8
+  },
+  "B": {
+    "psgipa_epochs": 5126,
+    "edfx_test_epochs": 37447,
+    "local_prediction_npz_only": true
+  },
+  "C": {
+    "manual_majority_ties_excluded": 120,
+    "epochs_after_tie_exclusion": 5006,
+    "models": {
+      "hard": {
+        "overall": {
+          "n_epochs": 5006,
+          "accuracy": 0.4898122253296045,
+          "kappa": 0.36872701016099096,
+          "macro_f1": 0.46234345308334374,
+          "per_class_f1": {
+            "W": 0.29218106995884774,
+            "N1": 0.19694868238557559,
+            "N2": 0.6007182500816193,
+            "N3": 0.7222595830531271,
+            "REM": 0.4996096799375488
+          },
+          "confusion_matrix": [
+            [
+              213,
+              750,
+              20,
+              10,
+              236
+            ],
+            [
+              "<10",
+              142,
+              "<10",
+              "<10",
+              196
+            ],
+            [
+              "<10",
+              133,
+              920,
+              40,
+              706
+            ],
+            [
+              0,
+              "<10",
+              301,
+              537,
+              51
+            ],
+            [
+              11,
+              62,
+              16,
+              "<10",
+              640
+            ]
+          ],
+          "confusion_matrix_order": [
+            "W",
+            "N1",
+            "N2",
+            "N3",
+            "REM"
+          ]
+        },
+        "per_psg": {
+          "SN1_SleepStages": {
+            "n_epochs": 884,
+            "kappa": 0.5981130542557402
+          },
+          "SN2_SleepStages": {
+            "n_epochs": 703,
+            "kappa": 0.32999947360109483
+          },
+          "SN3_SleepStages": {
+            "n_epochs": 1592,
+            "kappa": 0.3479073654126291
+          },
+          "SN4_SleepStages": {
+            "n_epochs": 947,
+            "kappa": 0.2513612459204897
+          },
+          "SN5_SleepStages": {
+            "n_epochs": 880,
+            "kappa": 0.18530192983809635
+          }
+        }
+      },
+      "soft": {
+        "overall": {
+          "n_epochs": 5006,
+          "accuracy": 0.4310827007590891,
+          "kappa": 0.3050852414410542,
+          "macro_f1": 0.40098991581527,
+          "per_class_f1": {
+            "W": 0.1537313432835821,
+            "N1": 0.15746971736204576,
+            "N2": 0.53125,
+            "N3": 0.7079530638852672,
+            "REM": 0.45454545454545453
+          },
+          "confusion_matrix": [
+            [
+              103,
+              772,
+              26,
+              18,
+              310
+            ],
+            [
+              "<10",
+              117,
+              "<10",
+              "<10",
+              217
+            ],
+            [
+              "<10",
+              149,
+              765,
+              68,
+              817
+            ],
+            [
+              0,
+              15,
+              272,
+              543,
+              65
+            ],
+            [
+              "<10",
+              84,
+              "<10",
+              "<10",
+              630
+            ]
+          ],
+          "confusion_matrix_order": [
+            "W",
+            "N1",
+            "N2",
+            "N3",
+            "REM"
+          ]
+        },
+        "per_psg": {
+          "SN1_SleepStages": {
+            "n_epochs": 884,
+            "kappa": 0.4659794302887138
+          },
+          "SN2_SleepStages": {
+            "n_epochs": 703,
+            "kappa": 0.3221555603171202
+          },
+          "SN3_SleepStages": {
+            "n_epochs": 1592,
+            "kappa": 0.32622498709085435
+          },
+          "SN4_SleepStages": {
+            "n_epochs": 947,
+            "kappa": 0.19352117981346362
+          },
+          "SN5_SleepStages": {
+            "n_epochs": 880,
+            "kappa": 0.1177501989834745
+          }
+        }
+      }
+    }
+  },
+  "D": {
+    "n_paired_scorers": 12,
+    "scorer_loo": [
+      {
+        "scorer": 1,
+        "n_usable_epochs": 5073,
+        "n_ties_excluded": 42,
+        "kappa_scorer_vs_other_11": 0.8074351264963371
+      },
+      {
+        "scorer": 2,
+        "n_usable_epochs": 5062,
+        "n_ties_excluded": 50,
+        "kappa_scorer_vs_other_11": 0.8728996660800341
+      },
+      {
+        "scorer": 3,
+        "n_usable_epochs": 5061,
+        "n_ties_excluded": 52,
+        "kappa_scorer_vs_other_11": 0.8685686399477148
+      },
+      {
+        "scorer": 4,
+        "n_usable_epochs": 5060,
+        "n_ties_excluded": 57,
+        "kappa_scorer_vs_other_11": 0.8129682524170752
+      },
+      {
+        "scorer": 5,
+        "n_usable_epochs": 5076,
+        "n_ties_excluded": 39,
+        "kappa_scorer_vs_other_11": 0.8418371894340738
+      },
+      {
+        "scorer": 6,
+        "n_usable_epochs": 5063,
+        "n_ties_excluded": 48,
+        "kappa_scorer_vs_other_11": 0.845776865868938
+      },
+      {
+        "scorer": 7,
+        "n_usable_epochs": 5063,
+        "n_ties_excluded": 48,
+        "kappa_scorer_vs_other_11": 0.8096164690231122
+      },
+      {
+        "scorer": 8,
+        "n_usable_epochs": 5082,
+        "n_ties_excluded": 40,
+        "kappa_scorer_vs_other_11": 0.8620810409283144
+      },
+      {
+        "scorer": 9,
+        "n_usable_epochs": 5066,
+        "n_ties_excluded": 44,
+        "kappa_scorer_vs_other_11": 0.727472942525982
+      },
+      {
+        "scorer": 10,
+        "n_usable_epochs": 5076,
+        "n_ties_excluded": 50,
+        "kappa_scorer_vs_other_11": 0.8114775778813723
+      },
+      {
+        "scorer": 11,
+        "n_usable_epochs": 5054,
+        "n_ties_excluded": 63,
+        "kappa_scorer_vs_other_11": 0.8771237583116042
+      },
+      {
+        "scorer": 12,
+        "n_usable_epochs": 5067,
+        "n_ties_excluded": 53,
+        "kappa_scorer_vs_other_11": 0.83603655491947
+      }
+    ],
+    "human_loo_min": 0.727472942525982,
+    "human_loo_median": 0.8389368721767719,
+    "human_loo_max": 0.8771237583116042,
+    "mean_pairwise_human_kappa": 0.7650661116861069,
+    "n_pairwise_pairs": 66,
+    "per_psg": {
+      "SN1_SleepStages": {
+        "human_loo_kappa_mean": 0.8101888036217102,
+        "n_scorers_evaluable": 12
+      },
+      "SN2_SleepStages": {
+        "human_loo_kappa_mean": 0.7410428097847533,
+        "n_scorers_evaluable": 12
+      },
+      "SN3_SleepStages": {
+        "human_loo_kappa_mean": 0.8081225115155798,
+        "n_scorers_evaluable": 12
+      },
+      "SN4_SleepStages": {
+        "human_loo_kappa_mean": 0.834105706696966,
+        "n_scorers_evaluable": 12
+      },
+      "SN5_SleepStages": {
+        "human_loo_kappa_mean": 0.8530380725567565,
+        "n_scorers_evaluable": 12
+      }
+    },
+    "models_vs_loo": {
+      "hard": {
+        "mean_kappa_vs_11_human_consensus": 0.36578945257808426,
+        "position_vs_human_range": "below",
+        "per_scorer_kappa": [
+          0.3650277195396777,
+          0.3650064397247038,
+          0.3669737874967466,
+          0.3699020189697563,
+          0.36369249661682646,
+          0.36270975979882103,
+          0.3653272195647943,
+          0.3650204937161985,
+          0.3652966025960602,
+          0.367361108371946,
+          0.36502770545996566,
+          0.36812807908151557
+        ]
+      },
+      "soft": {
+        "mean_kappa_vs_11_human_consensus": 0.3030075149167299,
+        "position_vs_human_range": "below",
+        "per_scorer_kappa": [
+          0.3024465304575171,
+          0.3029244135516064,
+          0.3029271861723264,
+          0.3069138579724313,
+          0.3026509668965832,
+          0.29969789047028317,
+          0.3035624754678481,
+          0.30131224878325324,
+          0.3023644000332829,
+          0.30347307199748685,
+          0.3021351991871267,
+          0.30568193801101307
+        ]
+      }
+    }
+  },
+  "E_F": {
+    "PREREG_LOCK": true,
+    "n_psg": 5,
+    "file_counts": {
+      "manual": 60,
+      "semiauto": 60,
+      "auto": 5
+    },
+    "total_annotation_files_scanned": 125,
+    "misaligned_grid_files": 0,
+    "max_grid_error_s": 0.0,
+    "unknown_stage_terms": [],
+    "mapped_counts": {
+      "manual": {
+        "N1": 5527,
+        "N2": 21338,
+        "N3": 11318,
+        "OTHER": 243,
+        "REM": 8566,
+        "W": 14640
+      },
+      "semiauto": {
+        "N1": 5135,
+        "N2": 20672,
+        "N3": 12512,
+        "OTHER": 120,
+        "REM": 8995,
+        "W": 14198
+      },
+      "auto": {
+        "N1": 326,
+        "N2": 1866,
+        "N3": 959,
+        "OTHER": 10,
+        "REM": 840,
+        "W": 1135
+      }
+    },
+    "raw_label_vocabulary": {
+      "manual": [
+        {
+          "raw_label": "Lights off@@EEG F4-M1",
+          "mapped_to": "OTHER",
+          "occurrences": 12
+        },
+        {
+          "raw_label": "Lights off@@EEG Fpz-Cz",
+          "mapped_to": "OTHER",
+          "occurrences": 12
+        },
+        {
+          "raw_label": "Lights off@@EMG RAT",
+          "mapped_to": "OTHER",
+          "occurrences": 24
+        },
+        {
+          "raw_label": "Lights off@@Resp abdomen",
+          "mapped_to": "OTHER",
+          "occurrences": 12
+        },
+        {
+          "raw_label": "Lights on@@ECG",
+          "mapped_to": "OTHER",
+          "occurrences": 12
+        },
+        {
+          "raw_label": "Lights on@@EMG chin+-chin-",
+          "mapped_to": "OTHER",
+          "occurrences": 12
+        },
+        {
+          "raw_label": "Lights on@@Resp abdomen",
+          "mapped_to": "OTHER",
+          "occurrences": 12
+        },
+        {
+          "raw_label": "Lights on@@Resp chest",
+          "mapped_to": "OTHER",
+          "occurrences": 12
+        },
+        {
+          "raw_label": "Lights on@@Resp nasal",
+          "mapped_to": "OTHER",
+          "occurrences": 12
+        },
+        {
+          "raw_label": "Sleep stage ?",
+          "mapped_to": "OTHER",
+          "occurrences": 123
+        },
+        {
+          "raw_label": "Sleep stage N1",
+          "mapped_to": "N1",
+          "occurrences": 5527
+        },
+        {
+          "raw_label": "Sleep stage N2",
+          "mapped_to": "N2",
+          "occurrences": 21338
+        },
+        {
+          "raw_label": "Sleep stage N3",
+          "mapped_to": "N3",
+          "occurrences": 11318
+        },
+        {
+          "raw_label": "Sleep stage R",
+          "mapped_to": "REM",
+          "occurrences": 8566
+        },
+        {
+          "raw_label": "Sleep stage W",
+          "mapped_to": "W",
+          "occurrences": 14640
+        }
+      ],
+      "semiauto": [
+        {
+          "raw_label": "Lights off@@EEG F4-M1",
+          "mapped_to": "OTHER",
+          "occurrences": 12
+        },
+        {
+          "raw_label": "Lights off@@EEG Fpz-Cz",
+          "mapped_to": "OTHER",
+          "occurrences": 12
+        },
+        {
+          "raw_label": "Lights off@@EMG RAT",
+          "mapped_to": "OTHER",
+          "occurrences": 24
+        },
+        {
+          "raw_label": "Lights off@@Resp abdomen",
+          "mapped_to": "OTHER",
+          "occurrences": 12
+        },
+        {
+          "raw_label": "Lights on@@ECG",
+          "mapped_to": "OTHER",
+          "occurrences": 12
+        },
+        {
+          "raw_label": "Lights on@@EMG chin+-chin-",
+          "mapped_to": "OTHER",
+          "occurrences": 12
+        },
+        {
+          "raw_label": "Lights on@@Resp abdomen",
+          "mapped_to": "OTHER",
+          "occurrences": 12
+        },
+        {
+          "raw_label": "Lights on@@Resp chest",
+          "mapped_to": "OTHER",
+          "occurrences": 12
+        },
+        {
+          "raw_label": "Lights on@@Resp nasal",
+          "mapped_to": "OTHER",
+          "occurrences": 12
+        },
+        {
+          "raw_label": "Sleep stage N1",
+          "mapped_to": "N1",
+          "occurrences": 5135
+        },
+        {
+          "raw_label": "Sleep stage N2",
+          "mapped_to": "N2",
+          "occurrences": 20672
+        },
+        {
+          "raw_label": "Sleep stage N3",
+          "mapped_to": "N3",
+          "occurrences": 12512
+        },
+        {
+          "raw_label": "Sleep stage R",
+          "mapped_to": "REM",
+          "occurrences": 8995
+        },
+        {
+          "raw_label": "Sleep stage W",
+          "mapped_to": "W",
+          "occurrences": 14198
+        }
+      ],
+      "auto": [
+        {
+          "raw_label": "Lights off@@EEG F4-M1",
+          "mapped_to": "OTHER",
+          "occurrences": "<10"
+        },
+        {
+          "raw_label": "Lights off@@EEG Fpz-Cz",
+          "mapped_to": "OTHER",
+          "occurrences": "<10"
+        },
+        {
+          "raw_label": "Lights off@@EMG RAT",
+          "mapped_to": "OTHER",
+          "occurrences": "<10"
+        },
+        {
+          "raw_label": "Lights off@@Resp abdomen",
+          "mapped_to": "OTHER",
+          "occurrences": "<10"
+        },
+        {
+          "raw_label": "Lights on@@ECG",
+          "mapped_to": "OTHER",
+          "occurrences": "<10"
+        },
+        {
+          "raw_label": "Lights on@@EMG chin+-chin-",
+          "mapped_to": "OTHER",
+          "occurrences": "<10"
+        },
+        {
+          "raw_label": "Lights on@@Resp abdomen",
+          "mapped_to": "OTHER",
+          "occurrences": "<10"
+        },
+        {
+          "raw_label": "Lights on@@Resp chest",
+          "mapped_to": "OTHER",
+          "occurrences": "<10"
+        },
+        {
+          "raw_label": "Lights on@@Resp nasal",
+          "mapped_to": "OTHER",
+          "occurrences": "<10"
+        },
+        {
+          "raw_label": "Sleep stage N1",
+          "mapped_to": "N1",
+          "occurrences": 326
+        },
+        {
+          "raw_label": "Sleep stage N2",
+          "mapped_to": "N2",
+          "occurrences": 1866
+        },
+        {
+          "raw_label": "Sleep stage N3",
+          "mapped_to": "N3",
+          "occurrences": 959
+        },
+        {
+          "raw_label": "Sleep stage R",
+          "mapped_to": "REM",
+          "occurrences": 840
+        },
+        {
+          "raw_label": "Sleep stage W",
+          "mapped_to": "W",
+          "occurrences": 1135
+        }
+      ]
+    },
+    "per_psg": {
+      "SN1_SleepStages": {
+        "psg_epochs": 901,
+        "eeg_channel": "EEG F4-M1",
+        "eeg_fs_hz": 256.0,
+        "sources": {
+          "manual": {
+            "files": 12,
+            "file_summary": [
+              {
+                "file": "SN1_SleepStages_manual_scorer1.edf",
+                "epoch_coverage_nominal": 901,
+                "n_stage_events": 901,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN1_SleepStages_manual_scorer2.edf",
+                "epoch_coverage_nominal": 901,
+                "n_stage_events": 901,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN1_SleepStages_manual_scorer3.edf",
+                "epoch_coverage_nominal": 901,
+                "n_stage_events": 901,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN1_SleepStages_manual_scorer4.edf",
+                "epoch_coverage_nominal": 901,
+                "n_stage_events": 901,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN1_SleepStages_manual_scorer5.edf",
+                "epoch_coverage_nominal": 901,
+                "n_stage_events": 901,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN1_SleepStages_manual_scorer6.edf",
+                "epoch_coverage_nominal": 901,
+                "n_stage_events": 901,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN1_SleepStages_manual_scorer7.edf",
+                "epoch_coverage_nominal": 901,
+                "n_stage_events": 901,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN1_SleepStages_manual_scorer8.edf",
+                "epoch_coverage_nominal": 901,
+                "n_stage_events": 901,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN1_SleepStages_manual_scorer9.edf",
+                "epoch_coverage_nominal": 901,
+                "n_stage_events": 901,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN1_SleepStages_manual_scorer10.edf",
+                "epoch_coverage_nominal": 901,
+                "n_stage_events": 901,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN1_SleepStages_manual_scorer11.edf",
+                "epoch_coverage_nominal": 901,
+                "n_stage_events": 901,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN1_SleepStages_manual_scorer12.edf",
+                "epoch_coverage_nominal": 901,
+                "n_stage_events": 901,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              }
+            ],
+            "min_nominal_covered_epochs": 901,
+            "max_nominal_covered_epochs": 901
+          },
+          "semiauto": {
+            "files": 12,
+            "file_summary": [
+              {
+                "file": "SN1_SleepStages_semiauto_scorer1.edf",
+                "epoch_coverage_nominal": 901,
+                "n_stage_events": 901,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN1_SleepStages_semiauto_scorer10.edf",
+                "epoch_coverage_nominal": 901,
+                "n_stage_events": 901,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN1_SleepStages_semiauto_scorer11.edf",
+                "epoch_coverage_nominal": 901,
+                "n_stage_events": 901,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN1_SleepStages_semiauto_scorer12.edf",
+                "epoch_coverage_nominal": 901,
+                "n_stage_events": 901,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN1_SleepStages_semiauto_scorer2.edf",
+                "epoch_coverage_nominal": 901,
+                "n_stage_events": 901,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN1_SleepStages_semiauto_scorer3.edf",
+                "epoch_coverage_nominal": 901,
+                "n_stage_events": 901,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN1_SleepStages_semiauto_scorer4.edf",
+                "epoch_coverage_nominal": 901,
+                "n_stage_events": 901,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN1_SleepStages_semiauto_scorer5.edf",
+                "epoch_coverage_nominal": 901,
+                "n_stage_events": 901,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN1_SleepStages_semiauto_scorer6.edf",
+                "epoch_coverage_nominal": 901,
+                "n_stage_events": 901,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN1_SleepStages_semiauto_scorer7.edf",
+                "epoch_coverage_nominal": 901,
+                "n_stage_events": 901,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN1_SleepStages_semiauto_scorer8.edf",
+                "epoch_coverage_nominal": 901,
+                "n_stage_events": 901,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN1_SleepStages_semiauto_scorer9.edf",
+                "epoch_coverage_nominal": 901,
+                "n_stage_events": 901,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              }
+            ],
+            "min_nominal_covered_epochs": 901,
+            "max_nominal_covered_epochs": 901
+          },
+          "auto": {
+            "files": 1,
+            "file_summary": [
+              {
+                "file": "SN1_SleepStages_auto.edf",
+                "epoch_coverage_nominal": 901,
+                "n_stage_events": 901,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              }
+            ],
+            "min_nominal_covered_epochs": 901,
+            "max_nominal_covered_epochs": 901
+          }
+        }
+      },
+      "SN2_SleepStages": {
+        "psg_epochs": 730,
+        "eeg_channel": "EEG F4-M1",
+        "eeg_fs_hz": 256.0,
+        "sources": {
+          "manual": {
+            "files": 12,
+            "file_summary": [
+              {
+                "file": "SN2_SleepStages_manual_scorer1.edf",
+                "epoch_coverage_nominal": 730,
+                "n_stage_events": 730,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN2_SleepStages_manual_scorer2.edf",
+                "epoch_coverage_nominal": 730,
+                "n_stage_events": 730,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN2_SleepStages_manual_scorer3.edf",
+                "epoch_coverage_nominal": 730,
+                "n_stage_events": 730,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN2_SleepStages_manual_scorer4.edf",
+                "epoch_coverage_nominal": 730,
+                "n_stage_events": 730,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN2_SleepStages_manual_scorer5.edf",
+                "epoch_coverage_nominal": 730,
+                "n_stage_events": 730,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN2_SleepStages_manual_scorer6.edf",
+                "epoch_coverage_nominal": 730,
+                "n_stage_events": 730,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN2_SleepStages_manual_scorer7.edf",
+                "epoch_coverage_nominal": 730,
+                "n_stage_events": 730,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN2_SleepStages_manual_scorer8.edf",
+                "epoch_coverage_nominal": 730,
+                "n_stage_events": 730,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN2_SleepStages_manual_scorer9.edf",
+                "epoch_coverage_nominal": 730,
+                "n_stage_events": 730,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN2_SleepStages_manual_scorer10.edf",
+                "epoch_coverage_nominal": 730,
+                "n_stage_events": 730,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN2_SleepStages_manual_scorer11.edf",
+                "epoch_coverage_nominal": 730,
+                "n_stage_events": 730,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN2_SleepStages_manual_scorer12.edf",
+                "epoch_coverage_nominal": 730,
+                "n_stage_events": 730,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              }
+            ],
+            "min_nominal_covered_epochs": 730,
+            "max_nominal_covered_epochs": 730
+          },
+          "semiauto": {
+            "files": 12,
+            "file_summary": [
+              {
+                "file": "SN2_SleepStages_semiauto_scorer1.edf",
+                "epoch_coverage_nominal": 730,
+                "n_stage_events": 730,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN2_SleepStages_semiauto_scorer10.edf",
+                "epoch_coverage_nominal": 730,
+                "n_stage_events": 730,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN2_SleepStages_semiauto_scorer11.edf",
+                "epoch_coverage_nominal": 730,
+                "n_stage_events": 730,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN2_SleepStages_semiauto_scorer12.edf",
+                "epoch_coverage_nominal": 730,
+                "n_stage_events": 730,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN2_SleepStages_semiauto_scorer2.edf",
+                "epoch_coverage_nominal": 730,
+                "n_stage_events": 730,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN2_SleepStages_semiauto_scorer3.edf",
+                "epoch_coverage_nominal": 730,
+                "n_stage_events": 730,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN2_SleepStages_semiauto_scorer4.edf",
+                "epoch_coverage_nominal": 730,
+                "n_stage_events": 730,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN2_SleepStages_semiauto_scorer5.edf",
+                "epoch_coverage_nominal": 730,
+                "n_stage_events": 730,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN2_SleepStages_semiauto_scorer6.edf",
+                "epoch_coverage_nominal": 730,
+                "n_stage_events": 730,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN2_SleepStages_semiauto_scorer7.edf",
+                "epoch_coverage_nominal": 730,
+                "n_stage_events": 730,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN2_SleepStages_semiauto_scorer8.edf",
+                "epoch_coverage_nominal": 730,
+                "n_stage_events": 730,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN2_SleepStages_semiauto_scorer9.edf",
+                "epoch_coverage_nominal": 730,
+                "n_stage_events": 730,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              }
+            ],
+            "min_nominal_covered_epochs": 730,
+            "max_nominal_covered_epochs": 730
+          },
+          "auto": {
+            "files": 1,
+            "file_summary": [
+              {
+                "file": "SN2_SleepStages_auto.edf",
+                "epoch_coverage_nominal": 730,
+                "n_stage_events": 730,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              }
+            ],
+            "min_nominal_covered_epochs": 730,
+            "max_nominal_covered_epochs": 730
+          }
+        }
+      },
+      "SN3_SleepStages": {
+        "psg_epochs": 1640,
+        "eeg_channel": "EEG F4-M1",
+        "eeg_fs_hz": 256.0,
+        "sources": {
+          "manual": {
+            "files": 12,
+            "file_summary": [
+              {
+                "file": "SN3_SleepStages_manual_scorer1.edf",
+                "epoch_coverage_nominal": 1640,
+                "n_stage_events": 1640,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN3_SleepStages_manual_scorer2.edf",
+                "epoch_coverage_nominal": 1640,
+                "n_stage_events": 1640,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN3_SleepStages_manual_scorer3.edf",
+                "epoch_coverage_nominal": 1640,
+                "n_stage_events": 1640,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN3_SleepStages_manual_scorer4.edf",
+                "epoch_coverage_nominal": 1640,
+                "n_stage_events": 1640,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN3_SleepStages_manual_scorer5.edf",
+                "epoch_coverage_nominal": 1640,
+                "n_stage_events": 1640,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN3_SleepStages_manual_scorer6.edf",
+                "epoch_coverage_nominal": 1640,
+                "n_stage_events": 1640,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN3_SleepStages_manual_scorer7.edf",
+                "epoch_coverage_nominal": 1640,
+                "n_stage_events": 1640,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN3_SleepStages_manual_scorer8.edf",
+                "epoch_coverage_nominal": 1640,
+                "n_stage_events": 1640,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN3_SleepStages_manual_scorer9.edf",
+                "epoch_coverage_nominal": 1640,
+                "n_stage_events": 1640,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN3_SleepStages_manual_scorer10.edf",
+                "epoch_coverage_nominal": 1640,
+                "n_stage_events": 1640,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN3_SleepStages_manual_scorer11.edf",
+                "epoch_coverage_nominal": 1640,
+                "n_stage_events": 1640,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN3_SleepStages_manual_scorer12.edf",
+                "epoch_coverage_nominal": 1640,
+                "n_stage_events": 1640,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              }
+            ],
+            "min_nominal_covered_epochs": 1640,
+            "max_nominal_covered_epochs": 1640
+          },
+          "semiauto": {
+            "files": 12,
+            "file_summary": [
+              {
+                "file": "SN3_SleepStages_semiauto_scorer1.edf",
+                "epoch_coverage_nominal": 1640,
+                "n_stage_events": 1640,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN3_SleepStages_semiauto_scorer10.edf",
+                "epoch_coverage_nominal": 1640,
+                "n_stage_events": 1640,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN3_SleepStages_semiauto_scorer11.edf",
+                "epoch_coverage_nominal": 1640,
+                "n_stage_events": 1640,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN3_SleepStages_semiauto_scorer12.edf",
+                "epoch_coverage_nominal": 1640,
+                "n_stage_events": 1640,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN3_SleepStages_semiauto_scorer2.edf",
+                "epoch_coverage_nominal": 1640,
+                "n_stage_events": 1640,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN3_SleepStages_semiauto_scorer3.edf",
+                "epoch_coverage_nominal": 1640,
+                "n_stage_events": 1640,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN3_SleepStages_semiauto_scorer4.edf",
+                "epoch_coverage_nominal": 1640,
+                "n_stage_events": 1640,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN3_SleepStages_semiauto_scorer5.edf",
+                "epoch_coverage_nominal": 1640,
+                "n_stage_events": 1640,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN3_SleepStages_semiauto_scorer6.edf",
+                "epoch_coverage_nominal": 1640,
+                "n_stage_events": 1640,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN3_SleepStages_semiauto_scorer7.edf",
+                "epoch_coverage_nominal": 1640,
+                "n_stage_events": 1640,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN3_SleepStages_semiauto_scorer8.edf",
+                "epoch_coverage_nominal": 1640,
+                "n_stage_events": 1640,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN3_SleepStages_semiauto_scorer9.edf",
+                "epoch_coverage_nominal": 1640,
+                "n_stage_events": 1640,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              }
+            ],
+            "min_nominal_covered_epochs": 1640,
+            "max_nominal_covered_epochs": 1640
+          },
+          "auto": {
+            "files": 1,
+            "file_summary": [
+              {
+                "file": "SN3_SleepStages_auto.edf",
+                "epoch_coverage_nominal": 1640,
+                "n_stage_events": 1640,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              }
+            ],
+            "min_nominal_covered_epochs": 1640,
+            "max_nominal_covered_epochs": 1640
+          }
+        }
+      },
+      "SN4_SleepStages": {
+        "psg_epochs": 965,
+        "eeg_channel": "EEG F4-M1",
+        "eeg_fs_hz": 256.0,
+        "sources": {
+          "manual": {
+            "files": 12,
+            "file_summary": [
+              {
+                "file": "SN4_SleepStages_manual_scorer1.edf",
+                "epoch_coverage_nominal": 965,
+                "n_stage_events": 965,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN4_SleepStages_manual_scorer2.edf",
+                "epoch_coverage_nominal": 965,
+                "n_stage_events": 965,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN4_SleepStages_manual_scorer3.edf",
+                "epoch_coverage_nominal": 965,
+                "n_stage_events": 965,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN4_SleepStages_manual_scorer4.edf",
+                "epoch_coverage_nominal": 965,
+                "n_stage_events": 965,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN4_SleepStages_manual_scorer5.edf",
+                "epoch_coverage_nominal": 965,
+                "n_stage_events": 965,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN4_SleepStages_manual_scorer6.edf",
+                "epoch_coverage_nominal": 965,
+                "n_stage_events": 965,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN4_SleepStages_manual_scorer7.edf",
+                "epoch_coverage_nominal": 965,
+                "n_stage_events": 965,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN4_SleepStages_manual_scorer8.edf",
+                "epoch_coverage_nominal": 965,
+                "n_stage_events": 965,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN4_SleepStages_manual_scorer9.edf",
+                "epoch_coverage_nominal": 965,
+                "n_stage_events": 965,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN4_SleepStages_manual_scorer10.edf",
+                "epoch_coverage_nominal": 965,
+                "n_stage_events": 965,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN4_SleepStages_manual_scorer11.edf",
+                "epoch_coverage_nominal": 965,
+                "n_stage_events": 965,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN4_SleepStages_manual_scorer12.edf",
+                "epoch_coverage_nominal": 965,
+                "n_stage_events": 965,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              }
+            ],
+            "min_nominal_covered_epochs": 965,
+            "max_nominal_covered_epochs": 965
+          },
+          "semiauto": {
+            "files": 12,
+            "file_summary": [
+              {
+                "file": "SN4_SleepStages_semiauto_scorer1.edf",
+                "epoch_coverage_nominal": 965,
+                "n_stage_events": 965,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN4_SleepStages_semiauto_scorer10.edf",
+                "epoch_coverage_nominal": 965,
+                "n_stage_events": 965,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN4_SleepStages_semiauto_scorer11.edf",
+                "epoch_coverage_nominal": 965,
+                "n_stage_events": 965,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN4_SleepStages_semiauto_scorer12.edf",
+                "epoch_coverage_nominal": 965,
+                "n_stage_events": 965,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN4_SleepStages_semiauto_scorer2.edf",
+                "epoch_coverage_nominal": 965,
+                "n_stage_events": 965,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN4_SleepStages_semiauto_scorer3.edf",
+                "epoch_coverage_nominal": 965,
+                "n_stage_events": 965,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN4_SleepStages_semiauto_scorer4.edf",
+                "epoch_coverage_nominal": 965,
+                "n_stage_events": 965,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN4_SleepStages_semiauto_scorer5.edf",
+                "epoch_coverage_nominal": 965,
+                "n_stage_events": 965,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN4_SleepStages_semiauto_scorer6.edf",
+                "epoch_coverage_nominal": 965,
+                "n_stage_events": 965,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN4_SleepStages_semiauto_scorer7.edf",
+                "epoch_coverage_nominal": 965,
+                "n_stage_events": 965,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN4_SleepStages_semiauto_scorer8.edf",
+                "epoch_coverage_nominal": 965,
+                "n_stage_events": 965,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN4_SleepStages_semiauto_scorer9.edf",
+                "epoch_coverage_nominal": 965,
+                "n_stage_events": 965,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              }
+            ],
+            "min_nominal_covered_epochs": 965,
+            "max_nominal_covered_epochs": 965
+          },
+          "auto": {
+            "files": 1,
+            "file_summary": [
+              {
+                "file": "SN4_SleepStages_auto.edf",
+                "epoch_coverage_nominal": 965,
+                "n_stage_events": 965,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              }
+            ],
+            "min_nominal_covered_epochs": 965,
+            "max_nominal_covered_epochs": 965
+          }
+        }
+      },
+      "SN5_SleepStages": {
+        "psg_epochs": 890,
+        "eeg_channel": "EEG F4-M1",
+        "eeg_fs_hz": 256.0,
+        "sources": {
+          "manual": {
+            "files": 12,
+            "file_summary": [
+              {
+                "file": "SN5_SleepStages_manual_scorer1.edf",
+                "epoch_coverage_nominal": 890,
+                "n_stage_events": 890,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN5_SleepStages_manual_scorer2.edf",
+                "epoch_coverage_nominal": 890,
+                "n_stage_events": 890,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN5_SleepStages_manual_scorer3.edf",
+                "epoch_coverage_nominal": 890,
+                "n_stage_events": 890,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN5_SleepStages_manual_scorer4.edf",
+                "epoch_coverage_nominal": 890,
+                "n_stage_events": 890,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN5_SleepStages_manual_scorer5.edf",
+                "epoch_coverage_nominal": 890,
+                "n_stage_events": 890,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN5_SleepStages_manual_scorer6.edf",
+                "epoch_coverage_nominal": 890,
+                "n_stage_events": 890,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN5_SleepStages_manual_scorer7.edf",
+                "epoch_coverage_nominal": 890,
+                "n_stage_events": 890,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN5_SleepStages_manual_scorer8.edf",
+                "epoch_coverage_nominal": 890,
+                "n_stage_events": 890,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN5_SleepStages_manual_scorer9.edf",
+                "epoch_coverage_nominal": 890,
+                "n_stage_events": 890,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN5_SleepStages_manual_scorer10.edf",
+                "epoch_coverage_nominal": 890,
+                "n_stage_events": 890,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN5_SleepStages_manual_scorer11.edf",
+                "epoch_coverage_nominal": 890,
+                "n_stage_events": 890,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN5_SleepStages_manual_scorer12.edf",
+                "epoch_coverage_nominal": 890,
+                "n_stage_events": 890,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              }
+            ],
+            "min_nominal_covered_epochs": 890,
+            "max_nominal_covered_epochs": 890
+          },
+          "semiauto": {
+            "files": 12,
+            "file_summary": [
+              {
+                "file": "SN5_SleepStages_semiauto_scorer1.edf",
+                "epoch_coverage_nominal": 890,
+                "n_stage_events": 890,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN5_SleepStages_semiauto_scorer10.edf",
+                "epoch_coverage_nominal": 890,
+                "n_stage_events": 890,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN5_SleepStages_semiauto_scorer11.edf",
+                "epoch_coverage_nominal": 890,
+                "n_stage_events": 890,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN5_SleepStages_semiauto_scorer12.edf",
+                "epoch_coverage_nominal": 890,
+                "n_stage_events": 890,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN5_SleepStages_semiauto_scorer2.edf",
+                "epoch_coverage_nominal": 890,
+                "n_stage_events": 890,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN5_SleepStages_semiauto_scorer3.edf",
+                "epoch_coverage_nominal": 890,
+                "n_stage_events": 890,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN5_SleepStages_semiauto_scorer4.edf",
+                "epoch_coverage_nominal": 890,
+                "n_stage_events": 890,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN5_SleepStages_semiauto_scorer5.edf",
+                "epoch_coverage_nominal": 890,
+                "n_stage_events": 890,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN5_SleepStages_semiauto_scorer6.edf",
+                "epoch_coverage_nominal": 890,
+                "n_stage_events": 890,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN5_SleepStages_semiauto_scorer7.edf",
+                "epoch_coverage_nominal": 890,
+                "n_stage_events": 890,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN5_SleepStages_semiauto_scorer8.edf",
+                "epoch_coverage_nominal": 890,
+                "n_stage_events": 890,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              },
+              {
+                "file": "SN5_SleepStages_semiauto_scorer9.edf",
+                "epoch_coverage_nominal": 890,
+                "n_stage_events": 890,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              }
+            ],
+            "min_nominal_covered_epochs": 890,
+            "max_nominal_covered_epochs": 890
+          },
+          "auto": {
+            "files": 1,
+            "file_summary": [
+              {
+                "file": "SN5_SleepStages_auto.edf",
+                "epoch_coverage_nominal": 890,
+                "n_stage_events": 890,
+                "max_grid_error_s": 0.0,
+                "header_offset_s": 0.0,
+                "out_of_range_intervals": 0
+              }
+            ],
+            "min_nominal_covered_epochs": 890,
+            "max_nominal_covered_epochs": 890
+          }
+        }
+      }
+    },
+    "structural_issues": []
+  },
+  "G": {
+    "hard_cnn_without_wake_trim": {
+      "n_epochs": 37447,
+      "accuracy": 0.8316554063075814,
+      "kappa": 0.7327885298338184,
+      "macro_f1": 0.6986366529774788,
+      "per_class_f1": {
+        "W": 0.95068084492133,
+        "N1": 0.40812657317511686,
+        "N2": 0.789665071770335,
+        "N3": 0.675548268087723,
+        "REM": 0.6691625069328896
+      },
+      "wake_pct": 56.93112932945229
+    },
+    "hard_cnn_with_30_min_wake_trim": {
+      "n_epochs": 21584,
+      "accuracy": 0.7233135656041513,
+      "kappa": 0.6360077254450903,
+      "macro_f1": 0.6802589939223852,
+      "per_class_f1": {
+        "W": 0.831104994101455,
+        "N1": 0.4184331797235023,
+        "N2": 0.7919385796545105,
+        "N3": 0.6784685055578428,
+        "REM": 0.6813497105746152
+      },
+      "wake_pct": 25.277983691623422
+    },
+    "per_recording": {
+      "SC4141E0-PSG": {
+        "before": 2756,
+        "after": 1004,
+        "wake_before_pct": 70.355587808418,
+        "wake_after_pct": 18.625498007968126,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "SC4142E0-PSG": {
+        "before": 2774,
+        "after": 952,
+        "wake_before_pct": 72.20620043258832,
+        "wake_after_pct": 19.012605042016805,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "SC4201E0-PSG": {
+        "before": 2803,
+        "after": 1022,
+        "wake_before_pct": 72.92186942561541,
+        "wake_after_pct": 25.73385518590998,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "SC4202E0-PSG": {
+        "before": 2670,
+        "after": 1021,
+        "wake_before_pct": 69.812734082397,
+        "wake_after_pct": 21.057786483839372,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "SC4522E0-PSG": {
+        "before": 2774,
+        "after": 997,
+        "wake_before_pct": 74.26099495313626,
+        "wake_after_pct": 28.385155466399198,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "SC4611E0-PSG": {
+        "before": 2644,
+        "after": 1652,
+        "wake_before_pct": 64.56127080181543,
+        "wake_after_pct": 43.28087167070218,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "SC4612E0-PSG": {
+        "before": 2730,
+        "after": 1062,
+        "wake_before_pct": 68.71794871794872,
+        "wake_after_pct": 19.58568738229755,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "SC4741E0-PSG": {
+        "before": 2689,
+        "after": 2210,
+        "wake_before_pct": 63.51803644477501,
+        "wake_after_pct": 55.61085972850679,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "SC4742E0-PSG": {
+        "before": 2650,
+        "after": 1063,
+        "wake_before_pct": 71.50943396226414,
+        "wake_after_pct": 28.974600188146756,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "SC4771G0-PSG": {
+        "before": 2756,
+        "after": 1325,
+        "wake_before_pct": 66.50943396226415,
+        "wake_after_pct": 30.339622641509433,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "SC4772G0-PSG": {
+        "before": 2242,
+        "after": 1324,
+        "wake_before_pct": 74.53166815343444,
+        "wake_after_pct": 56.87311178247734,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "ST7061J0-PSG": {
+        "before": 1008,
+        "after": 1008,
+        "wake_before_pct": 4.861111111111112,
+        "wake_after_pct": 4.861111111111112,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "ST7062J0-PSG": {
+        "before": 952,
+        "after": 952,
+        "wake_before_pct": 5.46218487394958,
+        "wake_after_pct": 5.46218487394958,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "ST7101J0-PSG": {
+        "before": 1042,
+        "after": 1042,
+        "wake_before_pct": 12.571976967370441,
+        "wake_after_pct": 12.571976967370441,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "ST7102J0-PSG": {
+        "before": 980,
+        "after": 980,
+        "wake_before_pct": 5.612244897959184,
+        "wake_after_pct": 5.612244897959184,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "ST7151J0-PSG": {
+        "before": 891,
+        "after": 891,
+        "wake_before_pct": 10.998877665544333,
+        "wake_after_pct": 10.998877665544333,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "ST7152J0-PSG": {
+        "before": 1041,
+        "after": 1041,
+        "wake_before_pct": 4.99519692603266,
+        "wake_after_pct": 4.99519692603266,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "ST7161J0-PSG": {
+        "before": 1057,
+        "after": 1050,
+        "wake_before_pct": 11.731315042573321,
+        "wake_after_pct": 11.142857142857142,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "ST7162J0-PSG": {
+        "before": 988,
+        "after": 988,
+        "wake_before_pct": 15.991902834008098,
+        "wake_after_pct": 15.991902834008098,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      }
+    },
+    "frozen_t03_agreement": {
+      "max_metric_difference": 0.0,
+      "matches_frozen_t03": true,
+      "differences": {
+        "accuracy": 0.0,
+        "kappa": 0.0,
+        "macro_f1": 0.0,
+        "f1_W": 0.0,
+        "f1_N1": 0.0,
+        "f1_N2": 0.0,
+        "f1_N3": 0.0,
+        "f1_REM": 0.0
+      }
+    }
+  },
+  "H": {
+    "hard": {
+      "overall": {
+        "soft_nll": 1.5187348482312173,
+        "soft_brier": 0.568682283729993,
+        "kl_q_parallel_p": 1.254903525442133,
+        "n_epochs": 5126
+      },
+      "per_psg": {
+        "SN1_SleepStages": {
+          "soft_nll": 0.9373118825868689,
+          "soft_brier": 0.30041480069481535,
+          "kl_q_parallel_p": 0.6378034572610992,
+          "n_epochs": 901
+        },
+        "SN2_SleepStages": {
+          "soft_nll": 1.4417109845043252,
+          "soft_brier": 0.4762329740579468,
+          "kl_q_parallel_p": 1.0868357000850135,
+          "n_epochs": 730
+        },
+        "SN3_SleepStages": {
+          "soft_nll": 1.757407794533217,
+          "soft_brier": 0.6086789585901021,
+          "kl_q_parallel_p": 1.4701801979950349,
+          "n_epochs": 1640
+        },
+        "SN4_SleepStages": {
+          "soft_nll": 1.987292064763239,
+          "soft_brier": 0.7018889027337204,
+          "kl_q_parallel_p": 1.743089766685874,
+          "n_epochs": 965
+        },
+        "SN5_SleepStages": {
+          "soft_nll": 1.2226766085430238,
+          "soft_brier": 0.6979610075121423,
+          "kl_q_parallel_p": 1.091468927863301,
+          "n_epochs": 890
+        }
+      }
+    },
+    "soft": {
+      "overall": {
+        "soft_nll": 1.6371599625224311,
+        "soft_brier": 0.6333009058138288,
+        "kl_q_parallel_p": 1.3733286397333473,
+        "n_epochs": 5126
+      },
+      "per_psg": {
+        "SN1_SleepStages": {
+          "soft_nll": 1.132918198698911,
+          "soft_brier": 0.39901292867083155,
+          "kl_q_parallel_p": 0.833409773373141,
+          "n_epochs": 901
+        },
+        "SN2_SleepStages": {
+          "soft_nll": 1.3515075706826964,
+          "soft_brier": 0.4760246370224875,
+          "kl_q_parallel_p": 0.9966322862633846,
+          "n_epochs": 730
+        },
+        "SN3_SleepStages": {
+          "soft_nll": 1.8028300039421956,
+          "soft_brier": 0.6319315654998582,
+          "kl_q_parallel_p": 1.5156024074040138,
+          "n_epochs": 1640
+        },
+        "SN4_SleepStages": {
+          "soft_nll": 1.9911766250402758,
+          "soft_brier": 0.7558569407777059,
+          "kl_q_parallel_p": 1.7469743269629108,
+          "n_epochs": 965
+        },
+        "SN5_SleepStages": {
+          "soft_nll": 1.692803926555987,
+          "soft_brier": 0.8691259485085369,
+          "kl_q_parallel_p": 1.5615962458762644,
+          "n_epochs": 890
+        }
+      }
+    }
+  },
+  "I": {
+    "psgipa_per_recording": {
+      "SN1_SleepStages": {
+        "channel": "EEG F4-M1",
+        "fs_original_hz": 256.0,
+        "fs_input_cnn_hz": 100.0
+      },
+      "SN2_SleepStages": {
+        "channel": "EEG F4-M1",
+        "fs_original_hz": 256.0,
+        "fs_input_cnn_hz": 100.0
+      },
+      "SN3_SleepStages": {
+        "channel": "EEG F4-M1",
+        "fs_original_hz": 256.0,
+        "fs_input_cnn_hz": 100.0
+      },
+      "SN4_SleepStages": {
+        "channel": "EEG F4-M1",
+        "fs_original_hz": 256.0,
+        "fs_input_cnn_hz": 100.0
+      },
+      "SN5_SleepStages": {
+        "channel": "EEG F4-M1",
+        "fs_original_hz": 256.0,
+        "fs_input_cnn_hz": 100.0
+      }
+    },
+    "edfx_test_per_recording": {
+      "SC4141E0-PSG": {
+        "before": 2756,
+        "after": 1004,
+        "wake_before_pct": 70.355587808418,
+        "wake_after_pct": 18.625498007968126,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "SC4142E0-PSG": {
+        "before": 2774,
+        "after": 952,
+        "wake_before_pct": 72.20620043258832,
+        "wake_after_pct": 19.012605042016805,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "SC4201E0-PSG": {
+        "before": 2803,
+        "after": 1022,
+        "wake_before_pct": 72.92186942561541,
+        "wake_after_pct": 25.73385518590998,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "SC4202E0-PSG": {
+        "before": 2670,
+        "after": 1021,
+        "wake_before_pct": 69.812734082397,
+        "wake_after_pct": 21.057786483839372,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "SC4522E0-PSG": {
+        "before": 2774,
+        "after": 997,
+        "wake_before_pct": 74.26099495313626,
+        "wake_after_pct": 28.385155466399198,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "SC4611E0-PSG": {
+        "before": 2644,
+        "after": 1652,
+        "wake_before_pct": 64.56127080181543,
+        "wake_after_pct": 43.28087167070218,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "SC4612E0-PSG": {
+        "before": 2730,
+        "after": 1062,
+        "wake_before_pct": 68.71794871794872,
+        "wake_after_pct": 19.58568738229755,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "SC4741E0-PSG": {
+        "before": 2689,
+        "after": 2210,
+        "wake_before_pct": 63.51803644477501,
+        "wake_after_pct": 55.61085972850679,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "SC4742E0-PSG": {
+        "before": 2650,
+        "after": 1063,
+        "wake_before_pct": 71.50943396226414,
+        "wake_after_pct": 28.974600188146756,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "SC4771G0-PSG": {
+        "before": 2756,
+        "after": 1325,
+        "wake_before_pct": 66.50943396226415,
+        "wake_after_pct": 30.339622641509433,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "SC4772G0-PSG": {
+        "before": 2242,
+        "after": 1324,
+        "wake_before_pct": 74.53166815343444,
+        "wake_after_pct": 56.87311178247734,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "ST7061J0-PSG": {
+        "before": 1008,
+        "after": 1008,
+        "wake_before_pct": 4.861111111111112,
+        "wake_after_pct": 4.861111111111112,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "ST7062J0-PSG": {
+        "before": 952,
+        "after": 952,
+        "wake_before_pct": 5.46218487394958,
+        "wake_after_pct": 5.46218487394958,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "ST7101J0-PSG": {
+        "before": 1042,
+        "after": 1042,
+        "wake_before_pct": 12.571976967370441,
+        "wake_after_pct": 12.571976967370441,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "ST7102J0-PSG": {
+        "before": 980,
+        "after": 980,
+        "wake_before_pct": 5.612244897959184,
+        "wake_after_pct": 5.612244897959184,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "ST7151J0-PSG": {
+        "before": 891,
+        "after": 891,
+        "wake_before_pct": 10.998877665544333,
+        "wake_after_pct": 10.998877665544333,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "ST7152J0-PSG": {
+        "before": 1041,
+        "after": 1041,
+        "wake_before_pct": 4.99519692603266,
+        "wake_after_pct": 4.99519692603266,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "ST7161J0-PSG": {
+        "before": 1057,
+        "after": 1050,
+        "wake_before_pct": 11.731315042573321,
+        "wake_after_pct": 11.142857142857142,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      },
+      "ST7162J0-PSG": {
+        "before": 988,
+        "after": 988,
+        "wake_before_pct": 15.991902834008098,
+        "wake_after_pct": 15.991902834008098,
+        "channel": "EEG Fpz-Cz",
+        "fs_hz": 100.0
+      }
+    }
+  },
+  "provenance": {
+    "source_t04_sha256": "881d47944c1d773ac1d03f6f51b6523045b43bfe77d49847335c92b0e11b72ca",
+    "hard_model_sha256": "4834ffa8ed3906a01867a410791d67797f1ae543269f1fb2159ce4e2034a3fcc",
+    "soft_model_sha256": "b0cc7051de674c1b7d9a010508d70a5f22f7fd4d6745636a773cc1aff17a01b0",
+    "split_sha256": "1322f0ed274769b799dd0bee1c03cca104878377cc33c285b4a3d6934b94fd96",
+    "test_subjects": 10,
+    "train_subjects": 80,
+    "val_subjects": 10
+  },
+  "G4": {
+    "A_pass": true,
+    "E_label_mapping_pass": true,
+    "F_epoch_grid_pass": true,
+    "overall": "PASS"
+  },
+  "limitations": [
+    "Only five PSG recordings support cross-subject assessment.",
+    "T04 reproduction uses frozen epoch-bootstrap definitions; inferential claims need cluster-aware analysis.",
+    "Manual vs semi-auto/auto disagreement was NOT calculated in T06.",
+    "M0 Fpz-Cz vs PSG-IPA F4-M1 are not montage matched."
+  ]
+}

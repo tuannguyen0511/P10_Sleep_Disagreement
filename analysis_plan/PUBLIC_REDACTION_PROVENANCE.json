@@ -1,0 +1,47 @@
+{
+  "policy": "Public analysis-plan copies only; originals unchanged; no science text amended.",
+  "original_hashes_recorded_in": "analysis_plan/preregistration_hashes.txt",
+  "modified_release_copies": [
+    {
+      "release_file": "analysis_plan/P10-T06_DIRECTIVE.md",
+      "original_source_sha256": "92825423d488b4c69906b7262609042cab32eee3a641284699deb7a7856dfbe3",
+      "public_copy_sha256": "290a03c84d74839c82d521733c89d3c4f229fc83e3ae476f165c648f717f547d",
+      "redaction_rules": {
+        "data_root_windows": 1,
+        "workspace_root_gitbash": 1
+      }
+    },
+    {
+      "release_file": "analysis_plan/P10-T07_DIRECTIVE.md",
+      "original_source_sha256": "dc2e77f2d0ff201c4c870b1b66f24d68efd4cc37f8f6afade81db4cfecab619b",
+      "public_copy_sha256": "984a069128987678ef170149560566da1326d7b9a216ebb284db165a9f222521",
+      "redaction_rules": {
+        "workspace_root_gitbash": 1
+      }
+    },
+    {
+      "release_file": "analysis_plan/P10-T08_DIRECTIVE.md",
+      "original_source_sha256": "f6eff5fb8ff8f86c83afbc25695639e9d85c1f9fb8df56164e1f37058b5b1df2",
+      "public_copy_sha256": "cadeb7c2ea677b26b9e1524c0c2291194255b034a1a37ac99990dfcb58318793",
+      "redaction_rules": {
+        "workspace_root_gitbash": 1
+      }
+    },
+    {
+      "release_file": "analysis_plan/P10-T09_DIRECTIVE.md",
+      "original_source_sha256": "1fecd4346e13ac6cf1e5de4061ea934f65d56f7a626cd97a3e57ecede8a8ccc6",
+      "public_copy_sha256": "26fc75aa966adafce45c08e67046feaa67bc36a6e9c294638edb845d3cc99576",
+      "redaction_rules": {
+        "workspace_root_gitbash": 1
+      }
+    },
+    {
+      "release_file": "analysis_plan/P10-T10_DIRECTIVE.md",
+      "original_source_sha256": "73ce65c042044f866b1e3209986a9765fa92772fa69ace98f261d93b18dd3130",
+      "public_copy_sha256": "6868bd9a96aa57ccdc9ed6f7811fd6cf1f62ba6ec5edbef2787c8939de3eb9b7",
+      "redaction_rules": {
+        "workspace_root_gitbash": 1
+      }
+    }
+  ]
+}

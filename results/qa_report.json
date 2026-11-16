@@ -1,0 +1,116 @@
+{
+ "script_sha8": "aa77e1a3",
+ "sources": {
+  "t10_registry.json": "684f7f6836d648d9337b3fd483fa8ead62e4aaf9fade1f914bfeb7e9adf213a3",
+  "t10b_recovered.json": "e9329b57f2a07d8248850206897fe5f38b54dcd99e0e58537b2e0d50c44514d2"
+ },
+ "font_used": [
+  "Arial",
+  "Helvetica",
+  "Liberation Sans",
+  "DejaVu Sans"
+ ],
+ "figures": [
+  {
+   "width_ok": true,
+   "min_font_ok": true,
+   "text_text_overlaps": [],
+   "text_data_overlaps": [],
+   "outside_figure": [],
+   "ci_outside_axes": [],
+   "PASS": true,
+   "name": "Fig1_StudyDesign",
+   "registry_keys": [
+    "T09.HB1.n_epochs"
+   ]
+  },
+  {
+   "width_ok": true,
+   "min_font_ok": true,
+   "text_text_overlaps": [],
+   "text_data_overlaps": [],
+   "outside_figure": [],
+   "ci_outside_axes": [],
+   "PASS": true,
+   "name": "Fig2_PartA",
+   "registry_keys": [
+    "VIS.median_psg_id",
+    "VIS.hypnodensity.*",
+    "T07.HA1.*",
+    "VIS.S7_rates_by_psg",
+    "T07.HA4.scorers"
+   ]
+  },
+  {
+   "width_ok": true,
+   "min_font_ok": true,
+   "text_text_overlaps": [],
+   "text_data_overlaps": [],
+   "outside_figure": [],
+   "ci_outside_axes": [],
+   "PASS": true,
+   "name": "Fig3_S1_Control",
+   "registry_keys": [
+    "T07.HA2.thresholds",
+    "T07.HA2.tertile.*",
+    "t10b:T07.S1.*"
+   ]
+  },
+  {
+   "width_ok": true,
+   "min_font_ok": true,
+   "text_text_overlaps": [],
+   "text_data_overlaps": [],
+   "outside_figure": [],
+   "ci_outside_axes": [],
+   "PASS": true,
+   "name": "Fig4_PartB",
+   "registry_keys": [
+    "T09.HB3.*",
+    "T09.S4.*",
+    "T09.HB1.*"
+   ]
+  },
+  {
+   "width_ok": true,
+   "min_font_ok": true,
+   "text_text_overlaps": [],
+   "text_data_overlaps": [],
+   "outside_figure": [],
+   "ci_outside_axes": [],
+   "PASS": true,
+   "name": "FigS1_Confusion",
+   "registry_keys": [
+    "T06.C.models.hard.overall.confusion_matrix",
+    "T08.psgipa.M1.overall.confusion_matrix",
+    "T08.psgipa.M2.overall.confusion_matrix"
+   ]
+  },
+  {
+   "width_ok": true,
+   "min_font_ok": true,
+   "text_text_overlaps": [],
+   "text_data_overlaps": [],
+   "outside_figure": [],
+   "ci_outside_axes": [],
+   "PASS": true,
+   "name": "FigS2_Reliability_M2",
+   "registry_keys": [
+    "VIS.reliability_M2"
+   ]
+  },
+  {
+   "width_ok": true,
+   "min_font_ok": true,
+   "text_text_overlaps": [],
+   "text_data_overlaps": [],
+   "outside_figure": [],
+   "ci_outside_axes": [],
+   "PASS": true,
+   "name": "FigS3_Entropy_By_Stage",
+   "registry_keys": [
+    "VIS.entropy_by_stage"
+   ]
+  }
+ ]
+}

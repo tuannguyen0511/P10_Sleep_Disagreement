@@ -1,0 +1,787 @@
+{
+  "methodology": {
+    "seed": 42,
+    "bootstrap_draws": 1000,
+    "bootstrap_primary_unit": "epoch",
+    "cluster_sensitivity_unit": "PSG recording, n=5",
+    "soft_ece_definition": "mean of five one-vs-rest class-binned ECE values, 10 bins",
+    "hard_ece_definition": "top-confidence / majority-vote accuracy, 10 bins",
+    "evaluation_only_psgipa": true,
+    "warning_inference": "Epoch bootstrap/asymptotic Spearman p-values ignore within-PSG dependence; n=5 cluster sensitivity exploratory.",
+    "warning_h3": "H3 subtracts source Hard-ECE from target class-averaged Soft-ECE: different estimands. Descriptive only, not valid calibration-transfer hypothesis test.",
+    "cross_dataset_montage": "Sleep-EDFx Fpz-Cz versus PSG-IPA F4-M1/C4-M1; not montage-equivalent."
+  },
+  "h1": {
+    "rho_hard": 0.06595524305296101,
+    "ci_hard": [
+      0.03881644443733432,
+      0.09274737433392011
+    ],
+    "p_hard": 2.28836671257118e-06,
+    "rho_soft": -0.021724891981189372,
+    "ci_soft": [
+      -0.04934515878514684,
+      0.004919355196673989
+    ],
+    "p_soft": 0.11989332543550907,
+    "pass_epoch_definition": true,
+    "cluster_ci_hard_exploratory": [
+      0.006230456693075428,
+      0.1443347339502258
+    ],
+    "cluster_ci_soft_exploratory": [
+      -0.10924707441817104,
+      0.06027724029366483
+    ],
+    "per_psg": [
+      {
+        "recording": "SN1_SleepStages",
+        "n_epochs": 901,
+        "rho_hard": 0.1512199263923295,
+        "p_epoch_asymptotic": 5.138357456494773e-06,
+        "soft_ece_hard_model": 0.06865377271987169,
+        "soft_ece_soft_model": 0.09286834170517137,
+        "annotator_entropy_mean": 0.4320993423461914,
+        "mean_n_scorers": 11.970033296337403
+      },
+      {
+        "recording": "SN2_SleepStages",
+        "n_epochs": 730,
+        "rho_hard": 0.1904358555210222,
+        "p_epoch_asymptotic": 2.1718978415963354e-07,
+        "soft_ece_hard_model": 0.13881911254918977,
+        "soft_ece_soft_model": 0.13344275413860313,
+        "annotator_entropy_mean": 0.5119768381118774,
+        "mean_n_scorers": 11.954794520547946
+      },
+      {
+        "recording": "SN3_SleepStages",
+        "n_epochs": 1640,
+        "rho_hard": 0.06344170638892015,
+        "p_epoch_asymptotic": 0.010175038730537942,
+        "soft_ece_hard_model": 0.1635191468687819,
+        "soft_ece_soft_model": 0.16679909118585606,
+        "annotator_entropy_mean": 0.41438183188438416,
+        "mean_n_scorers": 11.985365853658537
+      },
+      {
+        "recording": "SN4_SleepStages",
+        "n_epochs": 965,
+        "rho_hard": -0.010024421454449454,
+        "p_epoch_asymptotic": 0.7557950477733422,
+        "soft_ece_hard_model": 0.17747376076049878,
+        "soft_ece_soft_model": 0.1842330413634426,
+        "annotator_entropy_mean": 0.3523094654083252,
+        "mean_n_scorers": 11.97720207253886
+      },
+      {
+        "recording": "SN5_SleepStages",
+        "n_epochs": 890,
+        "rho_hard": 0.03398746214696756,
+        "p_epoch_asymptotic": 0.3111504082420048,
+        "soft_ece_hard_model": 0.21182921017772588,
+        "soft_ece_soft_model": 0.2535888946874053,
+        "annotator_entropy_mean": 0.18929268419742584,
+        "mean_n_scorers": 11.980898876404494
+      }
+    ]
+  },
+  "h2": {
+    "ece_hard": 0.146785641668757,
+    "ece_soft": 0.15529382486292528,
+    "delta": -0.008508183194168295,
+    "ci": [
+      -0.011456295250145226,
+      -0.0062507524404319705
+    ],
+    "pass_epoch_definition": false,
+    "pass": false,
+    "cluster_ci_exploratory": [
+      -0.030017449967914417,
+      -0.002143849806780035
+    ]
+  },
+  "h3": {
+    "hard_ece_edfx": 0.023856483197522253,
+    "soft_ece_edfx": 0.22529401051756834,
+    "soft_ece_psgipa_hard": 0.146785641668757,
+    "soft_ece_psgipa_soft": 0.15529382486292528,
+    "delta_hard": 0.12292915847123473,
+    "delta_soft": -0.07000018565464305,
+    "pass": true,
+    "status": "DESCRIPTIVE_NONCOMPARABLE_ESTIMANDS",
+    "same_definition_hard_ece_shift_hard": 0.19457066619754043,
+    "same_definition_hard_ece_shift_soft": 0.009861761570273575,
+    "same_definition_hard_ece_better_soft": true
+  },
+  "psgipa_summary": {
+    "n_epochs": 5126,
+    "n_psg": 5,
+    "avg_ann_entropy": 0.38062816858291626,
+    "mean_n_scorers": 11.976004682013265,
+    "epochs_all_12_scorers": 5108,
+    "per_psg_epoch_counts": {
+      "SN1_SleepStages": 901,
+      "SN2_SleepStages": 730,
+      "SN3_SleepStages": 1640,
+      "SN4_SleepStages": 965,
+      "SN5_SleepStages": 890
+    },
+    "hard_ece_hard_model": 0.2184271493950627,
+    "hard_ece_soft_model": 0.2351557720878419
+  },
+  "edfx_test_summary": {
+    "n_epochs": 37447,
+    "hard_ece_hard_model": 0.023856483197522253,
+    "hard_ece_soft_model": 0.22529401051756834
+  },
+  "reliability_soft_hard_model": {
+    "classes": [
+      "W",
+      "N1",
+      "N2",
+      "N3",
+      "REM"
+    ],
+    "bins_by_class": [
+      [
+        {
+          "bin": 0,
+          "count": 4217,
+          "mean_prediction": 0.007195532125407905,
+          "mean_expert_fraction": 0.10625642264040551
+        },
+        {
+          "bin": 1,
+          "count": 259,
+          "mean_prediction": 0.1493087666950631,
+          "mean_expert_fraction": 0.7487129995088779
+        },
+        {
+          "bin": 2,
+          "count": 207,
+          "mean_prediction": 0.24977819074467184,
+          "mean_expert_fraction": 0.8808373608378972
+        },
+        {
+          "bin": 3,
+          "count": 152,
+          "mean_prediction": 0.3482093122836791,
+          "mean_expert_fraction": 0.9057017558401352
+        },
+        {
+          "bin": 4,
+          "count": 110,
+          "mean_prediction": 0.4443161723288623,
+          "mean_expert_fraction": 0.8946969709613106
+        },
+        {
+          "bin": 5,
+          "count": 75,
+          "mean_prediction": 0.5462868944803874,
+          "mean_expert_fraction": 0.9033333334326744
+        },
+        {
+          "bin": 6,
+          "count": 50,
+          "mean_prediction": 0.6453921854496002,
+          "mean_expert_fraction": 0.9933333337306977
+        },
+        {
+          "bin": 7,
+          "count": 31,
+          "mean_prediction": 0.7418606012098251,
+          "mean_expert_fraction": 0.9247311815138786
+        },
+        {
+          "bin": 8,
+          "count": 19,
+          "mean_prediction": 0.8346022932152999,
+          "mean_expert_fraction": 0.9298245624492043
+        },
+        {
+          "bin": 9,
+          "count": 6,
+          "mean_prediction": 0.9413424928983053,
+          "mean_expert_fraction": 1.0
+        }
+      ],
+      [
+        {
+          "bin": 0,
+          "count": 2573,
+          "mean_prediction": 0.03490952433099536,
+          "mean_expert_fraction": 0.054443581076827535
+        },
+        {
+          "bin": 1,
+          "count": 645,
+          "mean_prediction": 0.145353493926137,
+          "mean_expert_fraction": 0.10284237799256347
+        },
+        {
+          "bin": 2,
+          "count": 435,
+          "mean_prediction": 0.24809407787076357,
+          "mean_expert_fraction": 0.10996168620627501
+        },
+        {
+          "bin": 3,
+          "count": 327,
+          "mean_prediction": 0.3510034667607112,
+          "mean_expert_fraction": 0.1393985735303765
+        },
+        {
+          "bin": 4,
+          "count": 289,
+          "mean_prediction": 0.4489446408195892,
+          "mean_expert_fraction": 0.1213956178781483
+        },
+        {
+          "bin": 5,
+          "count": 268,
+          "mean_prediction": 0.5504861796524987,
+          "mean_expert_fraction": 0.16013681591113113
+        },
+        {
+          "bin": 6,
+          "count": 274,
+          "mean_prediction": 0.6499973185306048,
+          "mean_expert_fraction": 0.1414233584527987
+        },
+        {
+          "bin": 7,
+          "count": 181,
+          "mean_prediction": 0.7438138947302465,
+          "mean_expert_fraction": 0.12845303883868686
+        },
+        {
+          "bin": 8,
+          "count": 115,
+          "mean_prediction": 0.8466181117555369,
+          "mean_expert_fraction": 0.13405797144641046
+        },
+        {
+          "bin": 9,
+          "count": 19,
+          "mean_prediction": 0.9356052812777067,
+          "mean_expert_fraction": 0.28508772034394114
+        }
+      ],
+      [
+        {
+          "bin": 0,
+          "count": 2513,
+          "mean_prediction": 0.02759861973554547,
+          "mean_expert_fraction": 0.11629526518134069
+        },
+        {
+          "bin": 1,
+          "count": 569,
+          "mean_prediction": 0.14450891816134193,
+          "mean_expert_fraction": 0.33435852427578977
+        },
+        {
+          "bin": 2,
+          "count": 394,
+          "mean_prediction": 0.24813051132229985,
+          "mean_expert_fraction": 0.49344331803282504
+        },
+        {
+          "bin": 3,
+          "count": 289,
+          "mean_prediction": 0.3500718608447012,
+          "mean_expert_fraction": 0.5902537505519432
+        },
+        {
+          "bin": 4,
+          "count": 280,
+          "mean_prediction": 0.45149287538869043,
+          "mean_expert_fraction": 0.648809524785195
+        },
+        {
+          "bin": 5,
+          "count": 277,
+          "mean_prediction": 0.5520717245577045,
+          "mean_expert_fraction": 0.6438026492238476
+        },
+        {
+          "bin": 6,
+          "count": 263,
+          "mean_prediction": 0.6505712327395102,
+          "mean_expert_fraction": 0.7262357424080599
+        },
+        {
+          "bin": 7,
+          "count": 256,
+          "mean_prediction": 0.7485710631590337,
+          "mean_expert_fraction": 0.718750001193257
+        },
+        {
+          "bin": 8,
+          "count": 201,
+          "mean_prediction": 0.8473694460902048,
+          "mean_expert_fraction": 0.6762023235286646
+        },
+        {
+          "bin": 9,
+          "count": 84,
+          "mean_prediction": 0.9313446439447857,
+          "mean_expert_fraction": 0.711309526825235
+        }
+      ],
+      [
+        {
+          "bin": 0,
+          "count": 4134,
+          "mean_prediction": 0.008085866229034518,
+          "mean_expert_fraction": 0.06236897306953817
+        },
+        {
+          "bin": 1,
+          "count": 195,
+          "mean_prediction": 0.14029456327358883,
+          "mean_expert_fraction": 0.31239316230401015
+        },
+        {
+          "bin": 2,
+          "count": 115,
+          "mean_prediction": 0.24475820479185684,
+          "mean_expert_fraction": 0.3978260868917341
+        },
+        {
+          "bin": 3,
+          "count": 73,
+          "mean_prediction": 0.35114279797632403,
+          "mean_expert_fraction": 0.529680366385473
+        },
+        {
+          "bin": 4,
+          "count": 70,
+          "mean_prediction": 0.4462462148496083,
+          "mean_expert_fraction": 0.6821428601230893
+        },
+        {
+          "bin": 5,
+          "count": 60,
+          "mean_prediction": 0.5479006499052048,
+          "mean_expert_fraction": 0.6819444456448157
+        },
+        {
+          "bin": 6,
+          "count": 67,
+          "mean_prediction": 0.6521726624289556,
+          "mean_expert_fraction": 0.8134328386009629
+        },
+        {
+          "bin": 7,
+          "count": 50,
+          "mean_prediction": 0.7524597573280335,
+          "mean_expert_fraction": 0.943333334326744
+        },
+        {
+          "bin": 8,
+          "count": 93,
+          "mean_prediction": 0.8577457531805961,
+          "mean_expert_fraction": 0.9551971350466052
+        },
+        {
+          "bin": 9,
+          "count": 269,
+          "mean_prediction": 0.9667231956822279,
+          "mean_expert_fraction": 0.9696406461436953
+        }
+      ],
+      [
+        {
+          "bin": 0,
+          "count": 1852,
+          "mean_prediction": 0.029793246258670303,
+          "mean_expert_fraction": 0.00616450687029578
+        },
+        {
+          "bin": 1,
+          "count": 606,
+          "mean_prediction": 0.14758364197247886,
+          "mean_expert_fraction": 0.04551705177074218
+        },
+        {
+          "bin": 2,
+          "count": 393,
+          "mean_prediction": 0.24719872676385873,
+          "mean_expert_fraction": 0.04686174733189833
+        },
+        {
+          "bin": 3,
+          "count": 325,
+          "mean_prediction": 0.3490253823537093,
+          "mean_expert_fraction": 0.09615384599337211
+        },
+        {
+          "bin": 4,
+          "count": 262,
+          "mean_prediction": 0.4512904963193049,
+          "mean_expert_fraction": 0.1650763362475479
+        },
+        {
+          "bin": 5,
+          "count": 222,
+          "mean_prediction": 0.5534141517437257,
+          "mean_expert_fraction": 0.17980480526347417
+        },
+        {
+          "bin": 6,
+          "count": 242,
+          "mean_prediction": 0.6526927980017071,
+          "mean_expert_fraction": 0.23037190128825913
+        },
+        {
+          "bin": 7,
+          "count": 257,
+          "mean_prediction": 0.7495314198245334,
+          "mean_expert_fraction": 0.2720492878486674
+        },
+        {
+          "bin": 8,
+          "count": 345,
+          "mean_prediction": 0.8538926202317942,
+          "mean_expert_fraction": 0.31062802072020546
+        },
+        {
+          "bin": 9,
+          "count": 622,
+          "mean_prediction": 0.9515965335622094,
+          "mean_expert_fraction": 0.4970525198187859
+        }
+      ]
+    ]
+  },
+  "reliability_soft_soft_model": {
+    "classes": [
+      "W",
+      "N1",
+      "N2",
+      "N3",
+      "REM"
+    ],
+    "bins_by_class": [
+      [
+        {
+          "bin": 0,
+          "count": 4393,
+          "mean_prediction": 0.010568012900497937,
+          "mean_expert_fraction": 0.1305486002914487
+        },
+        {
+          "bin": 1,
+          "count": 356,
+          "mean_prediction": 0.1437674502768878,
+          "mean_expert_fraction": 0.8621254699786057
+        },
+        {
+          "bin": 2,
+          "count": 215,
+          "mean_prediction": 0.24485643831796425,
+          "mean_expert_fraction": 0.9329457371387371
+        },
+        {
+          "bin": 3,
+          "count": 101,
+          "mean_prediction": 0.3463691012694104,
+          "mean_expert_fraction": 0.9018151814689731
+        },
+        {
+          "bin": 4,
+          "count": 46,
+          "mean_prediction": 0.4469127357006073,
+          "mean_expert_fraction": 0.9402173917902552
+        },
+        {
+          "bin": 5,
+          "count": 15,
+          "mean_prediction": 0.5273646990458171,
+          "mean_expert_fraction": 0.9888888875643412
+        },
+        {
+          "bin": 6,
+          "count": 0,
+          "mean_prediction": null,
+          "mean_expert_fraction": null
+        },
+        {
+          "bin": 7,
+          "count": 0,
+          "mean_prediction": null,
+          "mean_expert_fraction": null
+        },
+        {
+          "bin": 8,
+          "count": 0,
+          "mean_prediction": null,
+          "mean_expert_fraction": null
+        },
+        {
+          "bin": 9,
+          "count": 0,
+          "mean_prediction": null,
+          "mean_expert_fraction": null
+        }
+      ],
+      [
+        {
+          "bin": 0,
+          "count": 2630,
+          "mean_prediction": 0.03391426000934095,
+          "mean_expert_fraction": 0.07582382798874786
+        },
+        {
+          "bin": 1,
+          "count": 720,
+          "mean_prediction": 0.14513132000962894,
+          "mean_expert_fraction": 0.07453703737507264
+        },
+        {
+          "bin": 2,
+          "count": 446,
+          "mean_prediction": 0.24570653928368616,
+          "mean_expert_fraction": 0.101644246066365
+        },
+        {
+          "bin": 3,
+          "count": 308,
+          "mean_prediction": 0.34775870457872166,
+          "mean_expert_fraction": 0.11417748994351208
+        },
+        {
+          "bin": 4,
+          "count": 256,
+          "mean_prediction": 0.4466463183052838,
+          "mean_expert_fraction": 0.11328125075669959
+        },
+        {
+          "bin": 5,
+          "count": 243,
+          "mean_prediction": 0.5457686104892213,
+          "mean_expert_fraction": 0.12277091877082738
+        },
+        {
+          "bin": 6,
+          "count": 193,
+          "mean_prediction": 0.6474426963168722,
+          "mean_expert_fraction": 0.11010362694300518
+        },
+        {
+          "bin": 7,
+          "count": 174,
+          "mean_prediction": 0.7491191536530681,
+          "mean_expert_fraction": 0.17624521139880706
+        },
+        {
+          "bin": 8,
+          "count": 108,
+          "mean_prediction": 0.8425113696742941,
+          "mean_expert_fraction": 0.10570987734805655
+        },
+        {
+          "bin": 9,
+          "count": 48,
+          "mean_prediction": 0.9369942930837473,
+          "mean_expert_fraction": 0.10243055581425627
+        }
+      ],
+      [
+        {
+          "bin": 0,
+          "count": 2601,
+          "mean_prediction": 0.0322643393906476,
+          "mean_expert_fraction": 0.14023452573833628
+        },
+        {
+          "bin": 1,
+          "count": 644,
+          "mean_prediction": 0.14493350300544539,
+          "mean_expert_fraction": 0.3786231895434375
+        },
+        {
+          "bin": 2,
+          "count": 438,
+          "mean_prediction": 0.24788282427205344,
+          "mean_expert_fraction": 0.5374809765006037
+        },
+        {
+          "bin": 3,
+          "count": 377,
+          "mean_prediction": 0.3488191220741373,
+          "mean_expert_fraction": 0.5937223711720512
+        },
+        {
+          "bin": 4,
+          "count": 323,
+          "mean_prediction": 0.4482258627473754,
+          "mean_expert_fraction": 0.6073271431743914
+        },
+        {
+          "bin": 5,
+          "count": 304,
+          "mean_prediction": 0.5497355125844479,
+          "mean_expert_fraction": 0.6992872803422966
+        },
+        {
+          "bin": 6,
+          "count": 259,
+          "mean_prediction": 0.6464827969727829,
+          "mean_expert_fraction": 0.6685971698533154
+        },
+        {
+          "bin": 7,
+          "count": 132,
+          "mean_prediction": 0.7422045049342242,
+          "mean_expert_fraction": 0.7354797987323819
+        },
+        {
+          "bin": 8,
+          "count": 42,
+          "mean_prediction": 0.834443306639081,
+          "mean_expert_fraction": 0.6607142901491552
+        },
+        {
+          "bin": 9,
+          "count": 6,
+          "mean_prediction": 0.9215681652228037,
+          "mean_expert_fraction": 0.597222218910853
+        }
+      ],
+      [
+        {
+          "bin": 0,
+          "count": 3117,
+          "mean_prediction": 0.04671236940996074,
+          "mean_expert_fraction": 0.042081061018021934
+        },
+        {
+          "bin": 1,
+          "count": 1019,
+          "mean_prediction": 0.13757184860721539,
+          "mean_expert_fraction": 0.1398429840700783
+        },
+        {
+          "bin": 2,
+          "count": 254,
+          "mean_prediction": 0.24238211057317538,
+          "mean_expert_fraction": 0.3244750655190213
+        },
+        {
+          "bin": 3,
+          "count": 131,
+          "mean_prediction": 0.34427604556993674,
+          "mean_expert_fraction": 0.4535623417442082
+        },
+        {
+          "bin": 4,
+          "count": 83,
+          "mean_prediction": 0.4505071090646537,
+          "mean_expert_fraction": 0.6696787166846804
+        },
+        {
+          "bin": 5,
+          "count": 76,
+          "mean_prediction": 0.5433889196107262,
+          "mean_expert_fraction": 0.7258771951065252
+        },
+        {
+          "bin": 6,
+          "count": 73,
+          "mean_prediction": 0.6531503665937136,
+          "mean_expert_fraction": 0.8424657558741635
+        },
+        {
+          "bin": 7,
+          "count": 73,
+          "mean_prediction": 0.7479252162044996,
+          "mean_expert_fraction": 0.906392696887663
+        },
+        {
+          "bin": 8,
+          "count": 112,
+          "mean_prediction": 0.8518717022878783,
+          "mean_expert_fraction": 0.9471726213980999
+        },
+        {
+          "bin": 9,
+          "count": 188,
+          "mean_prediction": 0.9491892260439853,
+          "mean_expert_fraction": 0.9742907816346021
+        }
+      ],
+      [
+        {
+          "bin": 0,
+          "count": 1410,
+          "mean_prediction": 0.04824723275504773,
+          "mean_expert_fraction": 0.007860520133312713
+        },
+        {
+          "bin": 1,
+          "count": 851,
+          "mean_prediction": 0.14476675101578865,
+          "mean_expert_fraction": 0.03525264398331648
+        },
+        {
+          "bin": 2,
+          "count": 510,
+          "mean_prediction": 0.24647300348562354,
+          "mean_expert_fraction": 0.05620915051184448
+        },
+        {
+          "bin": 3,
+          "count": 329,
+          "mean_prediction": 0.34805243038841294,
+          "mean_expert_fraction": 0.10359675788227185
+        },
+        {
+          "bin": 4,
+          "count": 250,
+          "mean_prediction": 0.4455218312740326,
+          "mean_expert_fraction": 0.15300000047683715
+        },
+        {
+          "bin": 5,
+          "count": 259,
+          "mean_prediction": 0.550086124523266,
+          "mean_expert_fraction": 0.13159588169177067
+        },
+        {
+          "bin": 6,
+          "count": 234,
+          "mean_prediction": 0.6498039581327357,
+          "mean_expert_fraction": 0.1745014246712383
+        },
+        {
+          "bin": 7,
+          "count": 262,
+          "mean_prediction": 0.7520352763529042,
+          "mean_expert_fraction": 0.2131043258514113
+        },
+        {
+          "bin": 8,
+          "count": 310,
+          "mean_prediction": 0.8546679167978225,
+          "mean_expert_fraction": 0.292204302333055
+        },
+        {
+          "bin": 9,
+          "count": 711,
+          "mean_prediction": 0.9590183912282587,
+          "mean_expert_fraction": 0.4928504468456602
+        }
+      ]
+    ]
+  },
+  "provenance": {
+    "hard_model_sha256": "4834ffa8ed3906a01867a410791d67797f1ae543269f1fb2159ce4e2034a3fcc",
+    "soft_model_sha256": "b0cc7051de674c1b7d9a010508d70a5f22f7fd4d6745636a773cc1aff17a01b0",
+    "split_sha256": "1322f0ed274769b799dd0bee1c03cca104878377cc33c285b4a3d6934b94fd96",
+    "pipeline_version": "P10-T04-v1",
+    "psgipa_h5_rows": 5126
+  }
+}

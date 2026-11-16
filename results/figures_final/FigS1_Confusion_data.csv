@@ -1,0 +1,76 @@
+model,manual_majority,predicted,count,row_prop_colour
+M0 (Sleep-EDF),W,W,213,0.1733
+M0 (Sleep-EDF),W,N1,750,0.6103
+M0 (Sleep-EDF),W,N2,20,0.0163
+M0 (Sleep-EDF),W,N3,10,0.0081
+M0 (Sleep-EDF),W,REM,236,0.192
+M0 (Sleep-EDF),N1,W,<10,0.0142
+M0 (Sleep-EDF),N1,N1,142,0.4023
+M0 (Sleep-EDF),N1,N2,<10,0.0142
+M0 (Sleep-EDF),N1,N3,<10,0.0142
+M0 (Sleep-EDF),N1,REM,196,0.5552
+M0 (Sleep-EDF),N2,W,<10,0.0028
+M0 (Sleep-EDF),N2,N1,133,0.0737
+M0 (Sleep-EDF),N2,N2,920,0.51
+M0 (Sleep-EDF),N2,N3,40,0.0222
+M0 (Sleep-EDF),N2,REM,706,0.3914
+M0 (Sleep-EDF),N3,W,0,0.0
+M0 (Sleep-EDF),N3,N1,<10,0.0056
+M0 (Sleep-EDF),N3,N2,301,0.3367
+M0 (Sleep-EDF),N3,N3,537,0.6007
+M0 (Sleep-EDF),N3,REM,51,0.057
+M0 (Sleep-EDF),REM,W,11,0.015
+M0 (Sleep-EDF),REM,N1,62,0.0845
+M0 (Sleep-EDF),REM,N2,16,0.0218
+M0 (Sleep-EDF),REM,N3,<10,0.0068
+M0 (Sleep-EDF),REM,REM,640,0.8719
+"M1 (HMC, F4-M1)",W,W,982,0.7964
+"M1 (HMC, F4-M1)",W,N1,102,0.0827
+"M1 (HMC, F4-M1)",W,N2,42,0.0341
+"M1 (HMC, F4-M1)",W,N3,<10,0.0041
+"M1 (HMC, F4-M1)",W,REM,102,0.0827
+"M1 (HMC, F4-M1)",N1,W,35,0.1006
+"M1 (HMC, F4-M1)",N1,N1,94,0.2701
+"M1 (HMC, F4-M1)",N1,N2,73,0.2098
+"M1 (HMC, F4-M1)",N1,N3,<10,0.0144
+"M1 (HMC, F4-M1)",N1,REM,141,0.4052
+"M1 (HMC, F4-M1)",N2,W,<10,0.0028
+"M1 (HMC, F4-M1)",N2,N1,15,0.0083
+"M1 (HMC, F4-M1)",N2,N2,1491,0.827
+"M1 (HMC, F4-M1)",N2,N3,115,0.0638
+"M1 (HMC, F4-M1)",N2,REM,177,0.0982
+"M1 (HMC, F4-M1)",N3,W,0,0.0
+"M1 (HMC, F4-M1)",N3,N1,0,0.0
+"M1 (HMC, F4-M1)",N3,N2,87,0.0975
+"M1 (HMC, F4-M1)",N3,N3,800,0.8969
+"M1 (HMC, F4-M1)",N3,REM,<10,0.0056
+"M1 (HMC, F4-M1)",REM,W,42,0.0575
+"M1 (HMC, F4-M1)",REM,N1,27,0.037
+"M1 (HMC, F4-M1)",REM,N2,99,0.1356
+"M1 (HMC, F4-M1)",REM,N3,<10,0.0068
+"M1 (HMC, F4-M1)",REM,REM,557,0.763
+"M2 (HMC, 3 channels)",W,W,1006,0.8159
+"M2 (HMC, 3 channels)",W,N1,85,0.0689
+"M2 (HMC, 3 channels)",W,N2,24,0.0195
+"M2 (HMC, 3 channels)",W,N3,<10,0.0041
+"M2 (HMC, 3 channels)",W,REM,113,0.0916
+"M2 (HMC, 3 channels)",N1,W,50,0.142
+"M2 (HMC, 3 channels)",N1,N1,128,0.3636
+"M2 (HMC, 3 channels)",N1,N2,49,0.1392
+"M2 (HMC, 3 channels)",N1,N3,<10,0.0142
+"M2 (HMC, 3 channels)",N1,REM,120,0.3409
+"M2 (HMC, 3 channels)",N2,W,29,0.0161
+"M2 (HMC, 3 channels)",N2,N1,102,0.0567
+"M2 (HMC, 3 channels)",N2,N2,1421,0.7894
+"M2 (HMC, 3 channels)",N2,N3,59,0.0328
+"M2 (HMC, 3 channels)",N2,REM,189,0.105
+"M2 (HMC, 3 channels)",N3,W,<10,0.0056
+"M2 (HMC, 3 channels)",N3,N1,0,0.0
+"M2 (HMC, 3 channels)",N3,N2,153,0.1704
+"M2 (HMC, 3 channels)",N3,N3,735,0.8185
+"M2 (HMC, 3 channels)",N3,REM,<10,0.0056
+"M2 (HMC, 3 channels)",REM,W,24,0.0326
+"M2 (HMC, 3 channels)",REM,N1,29,0.0393
+"M2 (HMC, 3 channels)",REM,N2,56,0.076
+"M2 (HMC, 3 channels)",REM,N3,<10,0.0068
+"M2 (HMC, 3 channels)",REM,REM,623,0.8453

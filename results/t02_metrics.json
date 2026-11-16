@@ -1,0 +1,47 @@
+{
+  "accuracy": 0.7156247496461666,
+  "kappa": 0.5688387260924248,
+  "macro_f1": 0.5775991758671201,
+  "per_class_f1": {
+    "W": 0.8934424166142227,
+    "N1": 0.26224918338777414,
+    "N2": 0.6061981419757464,
+    "N3": 0.6650891882053149,
+    "REM": 0.4610169491525424
+  },
+  "seed": 42,
+  "source_dataset": "Sleep-EDFx 1.0.0 ONLY",
+  "subject_id_rule": "first 5 chars SC4ss/ST7ss (true person, not night)",
+  "split_subject_counts": {
+    "train": 80,
+    "val": 10,
+    "test": 10
+  },
+  "split_group_counts": {
+    "train": 158,
+    "val": 20,
+    "test": 19
+  },
+  "split_epoch_counts_after_psd_filter": {
+    "train": 372086,
+    "val": 48044,
+    "test": 37447
+  },
+  "split_epoch_counts_before_psd_filter": {
+    "train": 372112,
+    "val": 48044,
+    "test": 37448
+  },
+  "psd_threshold": -15.0,
+  "psd_filtered_counts": {
+    "train": 26,
+    "val": 0,
+    "test": 1
+  },
+  "train_wall_s": 20.076232999999775,
+  "best_iteration": 500,
+  "lgbm_version": "4.7.0",
+  "G1_kappa_pass": false,
+  "G1_macro_f1_expected": false,
+  "G1_N1_N3_nonzero_expected": true
+}

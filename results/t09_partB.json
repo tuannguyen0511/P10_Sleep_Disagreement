@@ -1,0 +1,2018 @@
+{
+  "task": "P10-T09",
+  "source": "frozen T06/T07/T08 epoch prediction artifacts",
+  "seed": 42,
+  "bootstrap": {
+    "B": 10000,
+    "block_lengths": [
+      10,
+      20,
+      40
+    ],
+    "method": "2-stage PSG resampling + circular moving blocks; source epoch order"
+  },
+  "G6_director_amendment": {
+    "G6a": "PASS",
+    "G6b": "FAIL",
+    "Part_B_allowed": true,
+    "model_below_human_range": true,
+    "M3_not_activated": true
+  },
+  "sample": {
+    "epochs": 5111,
+    "psg": 5,
+    "t08_matched": 5111,
+    "t06_matched": 5111,
+    "T07_S7": 494,
+    "T07_majority_ties": 120,
+    "class_order": [
+      "W",
+      "N1",
+      "N2",
+      "N3",
+      "REM"
+    ],
+    "max_probability_sum_error": 2.2180194036991452e-07,
+    "transition_excluded_gap_pairs": 0,
+    "g6a": "PASS",
+    "g6b": "FAIL"
+  },
+  "network_training": false,
+  "checkpoints_unchanged": true,
+  "psgipa_network_training_examples": 0,
+  "models_order": [
+    "M2",
+    "M1",
+    "M0"
+  ],
+  "HB3": {
+    "M2": {
+      "per_psg": [
+        {
+          "psg": "SN1_SleepStages",
+          "rho": 0.11108079506585393,
+          "n": 898
+        },
+        {
+          "psg": "SN2_SleepStages",
+          "rho": 0.24894732051795437,
+          "n": 726
+        },
+        {
+          "psg": "SN3_SleepStages",
+          "rho": 0.10048347682492006,
+          "n": 1637
+        },
+        {
+          "psg": "SN4_SleepStages",
+          "rho": 0.15113798246311552,
+          "n": 962
+        },
+        {
+          "psg": "SN5_SleepStages",
+          "rho": 0.131220329391614,
+          "n": 888
+        }
+      ],
+      "pooled": {
+        "rho_pooled": 0.1459547224713542,
+        "ci95": [
+          0.09659033472241078,
+          0.19460283562427141
+        ],
+        "p_raw": 8.941226318733743e-09,
+        "tau2": 0.002231675425333087,
+        "Q": 12.877916645919846,
+        "method": "DerSimonian-Laird_Fisher_z",
+        "n_psg": 5,
+        "uncertainty_note": "Exploratory; 5 recordings limit random-effects inference.",
+        "I2_percent": 68.93907524034695
+      },
+      "two_stage_bootstrap_CI": {
+        "block10": {
+          "ci95": [
+            0.09412127644720467,
+            0.20895324438454657
+          ],
+          "valid_replicates": 10000
+        },
+        "block20": {
+          "ci95": [
+            0.09149904562874057,
+            0.21292747091694028
+          ],
+          "valid_replicates": 10000
+        },
+        "block40": {
+          "ci95": [
+            0.08929733103499506,
+            0.214470570102409
+          ],
+          "valid_replicates": 10000
+        }
+      }
+    },
+    "M1": {
+      "per_psg": [
+        {
+          "psg": "SN1_SleepStages",
+          "rho": -0.03049862007684593,
+          "n": 898
+        },
+        {
+          "psg": "SN2_SleepStages",
+          "rho": 0.21443049390761978,
+          "n": 726
+        },
+        {
+          "psg": "SN3_SleepStages",
+          "rho": 0.06288875036905237,
+          "n": 1637
+        },
+        {
+          "psg": "SN4_SleepStages",
+          "rho": 0.12451627068715745,
+          "n": 962
+        },
+        {
+          "psg": "SN5_SleepStages",
+          "rho": 0.09337504309788153,
+          "n": 888
+        }
+      ],
+      "pooled": {
+        "rho_pooled": 0.09223395796144392,
+        "ci95": [
+          0.019926357903063106,
+          0.16358172526064696
+        ],
+        "p_raw": 0.012480239174732642,
+        "tau2": 0.005806390406000236,
+        "Q": 27.098632288987517,
+        "method": "DerSimonian-Laird_Fisher_z",
+        "n_psg": 5,
+        "uncertainty_note": "Exploratory; 5 recordings limit random-effects inference.",
+        "I2_percent": 85.23910743043093
+      },
+      "two_stage_bootstrap_CI": {
+        "block10": {
+          "ci95": [
+            0.017054855826092424,
+            0.1673233965348497
+          ],
+          "valid_replicates": 10000
+        },
+        "block20": {
+          "ci95": [
+            0.012585220523167047,
+            0.16995546349924687
+          ],
+          "valid_replicates": 10000
+        },
+        "block40": {
+          "ci95": [
+            0.012865907574245205,
+            0.17407990654377506
+          ],
+          "valid_replicates": 10000
+        }
+      }
+    },
+    "M0": {
+      "per_psg": [
+        {
+          "psg": "SN1_SleepStages",
+          "rho": -0.027825850916704687,
+          "n": 898
+        },
+        {
+          "psg": "SN2_SleepStages",
+          "rho": 0.060657609098828655,
+          "n": 726
+        },
+        {
+          "psg": "SN3_SleepStages",
+          "rho": -0.05627887242281715,
+          "n": 1637
+        },
+        {
+          "psg": "SN4_SleepStages",
+          "rho": 0.015175663761497031,
+          "n": 962
+        },
+        {
+          "psg": "SN5_SleepStages",
+          "rho": 0.024635676146009797,
+          "n": 888
+        }
+      ],
+      "pooled": {
+        "rho_pooled": -0.0008669041830362199,
+        "ci95": [
+          -0.042828170292910014,
+          0.04109741495060702
+        ],
+        "p_raw": 0.9677203363215628,
+        "tau2": 0.0012670156514024695,
+        "Q": 9.04036528544382,
+        "method": "DerSimonian-Laird_Fisher_z",
+        "n_psg": 5,
+        "uncertainty_note": "Exploratory; 5 recordings limit random-effects inference.",
+        "I2_percent": 55.754000267660345
+      },
+      "two_stage_bootstrap_CI": {
+        "block10": {
+          "ci95": [
+            -0.050905536952890795,
+            0.05254642320476761
+          ],
+          "valid_replicates": 10000
+        },
+        "block20": {
+          "ci95": [
+            -0.05259312328202222,
+            0.054692764063674536
+          ],
+          "valid_replicates": 10000
+        },
+        "block40": {
+          "ci95": [
+            -0.05335941069750689,
+            0.05622781644986768
+          ],
+          "valid_replicates": 10000
+        }
+      }
+    }
+  },
+  "S4": {
+    "M2": {
+      "per_psg": [
+        {
+          "psg": "SN1_SleepStages",
+          "rho": -0.08788389512037592,
+          "n": 898
+        },
+        {
+          "psg": "SN2_SleepStages",
+          "rho": -0.11392287815891429,
+          "n": 726
+        },
+        {
+          "psg": "SN3_SleepStages",
+          "rho": -0.08932859046121092,
+          "n": 1637
+        },
+        {
+          "psg": "SN4_SleepStages",
+          "rho": -0.02667248015553758,
+          "n": 962
+        },
+        {
+          "psg": "SN5_SleepStages",
+          "rho": -0.06706929170584634,
+          "n": 888
+        }
+      ],
+      "pooled": {
+        "rho_pooled": -0.07696063562838486,
+        "ci95": [
+          -0.10418989409332484,
+          -0.049616088890651854
+        ],
+        "p_raw": 3.6954897173119174e-08,
+        "tau2": 0.0,
+        "Q": 3.8947803813009427,
+        "method": "DerSimonian-Laird_Fisher_z",
+        "n_psg": 5,
+        "uncertainty_note": "Exploratory; 5 recordings limit random-effects inference.",
+        "I2_percent": 0.0,
+        "method_detail": "Pearson residualized ranks adjusting for H_man rank within each PSG"
+      },
+      "two_stage_bootstrap_CI": {
+        "block10": {
+          "ci95": [
+            -0.11665362524129279,
+            -0.034579881298730214
+          ],
+          "valid_replicates": 10000
+        },
+        "block20": {
+          "ci95": [
+            -0.11926688363228694,
+            -0.030785122702938587
+          ],
+          "valid_replicates": 10000
+        },
+        "block40": {
+          "ci95": [
+            -0.11977948061174075,
+            -0.02753260306645496
+          ],
+          "valid_replicates": 10000
+        }
+      }
+    },
+    "M1": {
+      "per_psg": [
+        {
+          "psg": "SN1_SleepStages",
+          "rho": -0.24951821530689292,
+          "n": 898
+        },
+        {
+          "psg": "SN2_SleepStages",
+          "rho": -0.0902109069149827,
+          "n": 726
+        },
+        {
+          "psg": "SN3_SleepStages",
+          "rho": -0.1308666431333294,
+          "n": 1637
+        },
+        {
+          "psg": "SN4_SleepStages",
+          "rho": -0.04769732644353444,
+          "n": 962
+        },
+        {
+          "psg": "SN5_SleepStages",
+          "rho": -0.08948137508302649,
+          "n": 888
+        }
+      ],
+      "pooled": {
+        "rho_pooled": -0.12253127930178866,
+        "ci95": [
+          -0.18758289255318525,
+          -0.056409504253907734
+        ],
+        "p_raw": 0.0002947692575548269,
+        "tau2": 0.004741187202047965,
+        "Q": 22.861105116216166,
+        "method": "DerSimonian-Laird_Fisher_z",
+        "n_psg": 5,
+        "uncertainty_note": "Exploratory; 5 recordings limit random-effects inference.",
+        "I2_percent": 82.50303307882231,
+        "method_detail": "Pearson residualized ranks adjusting for H_man rank within each PSG"
+      },
+      "two_stage_bootstrap_CI": {
+        "block10": {
+          "ci95": [
+            -0.19403396632555064,
+            -0.061903467796514
+          ],
+          "valid_replicates": 10000
+        },
+        "block20": {
+          "ci95": [
+            -0.19577824828137802,
+            -0.05874105604727089
+          ],
+          "valid_replicates": 10000
+        },
+        "block40": {
+          "ci95": [
+            -0.19587697484007435,
+            -0.05827421051692689
+          ],
+          "valid_replicates": 10000
+        }
+      }
+    },
+    "M0": {
+      "per_psg": [
+        {
+          "psg": "SN1_SleepStages",
+          "rho": -0.1312213507778727,
+          "n": 898
+        },
+        {
+          "psg": "SN2_SleepStages",
+          "rho": -0.03672183365966823,
+          "n": 726
+        },
+        {
+          "psg": "SN3_SleepStages",
+          "rho": -0.0945469891647816,
+          "n": 1637
+        },
+        {
+          "psg": "SN4_SleepStages",
+          "rho": 0.021103353473075043,
+          "n": 962
+        },
+        {
+          "psg": "SN5_SleepStages",
+          "rho": 0.010573576092849436,
+          "n": 888
+        }
+      ],
+      "pooled": {
+        "rho_pooled": -0.04745594559816822,
+        "ci95": [
+          -0.10543958464421607,
+          0.010849291064091436
+        ],
+        "p_raw": 0.1106005779330714,
+        "tau2": 0.0033877610813351157,
+        "Q": 17.47698691080735,
+        "method": "DerSimonian-Laird_Fisher_z",
+        "n_psg": 5,
+        "uncertainty_note": "Exploratory; 5 recordings limit random-effects inference.",
+        "I2_percent": 77.11275965122744,
+        "method_detail": "Pearson residualized ranks adjusting for H_man rank within each PSG"
+      },
+      "two_stage_bootstrap_CI": {
+        "block10": {
+          "ci95": [
+            -0.1098996887937441,
+            0.013832603996320764
+          ],
+          "valid_replicates": 10000
+        },
+        "block20": {
+          "ci95": [
+            -0.11023489635151287,
+            0.017775336988186136
+          ],
+          "valid_replicates": 10000
+        },
+        "block40": {
+          "ci95": [
+            -0.11198150848273877,
+            0.018094961335367886
+          ],
+          "valid_replicates": 10000
+        }
+      }
+    }
+  },
+  "descriptive_H_model_vs_H_man": {
+    "M2": {
+      "per_psg": [
+        {
+          "psg": "SN1_SleepStages",
+          "rho": 0.3412842457345768,
+          "n": 898
+        },
+        {
+          "psg": "SN2_SleepStages",
+          "rho": 0.6656127734841517,
+          "n": 726
+        },
+        {
+          "psg": "SN3_SleepStages",
+          "rho": 0.39449814157501023,
+          "n": 1637
+        },
+        {
+          "psg": "SN4_SleepStages",
+          "rho": 0.36302315735919705,
+          "n": 962
+        },
+        {
+          "psg": "SN5_SleepStages",
+          "rho": 0.43672142614822496,
+          "n": 888
+        }
+      ],
+      "pooled": {
+        "rho_pooled": 0.44931694802645583,
+        "ci95": [
+          0.3293465791049411,
+          0.5550102448224958
+        ],
+        "p_raw": 2.2280586155019723e-11,
+        "tau2": 0.02509694765551398,
+        "Q": 103.83916425454724,
+        "method": "DerSimonian-Laird_Fisher_z",
+        "n_psg": 5,
+        "uncertainty_note": "Exploratory; 5 recordings limit random-effects inference.",
+        "I2_percent": 96.1478888734172
+      }
+    },
+    "M1": {
+      "per_psg": [
+        {
+          "psg": "SN1_SleepStages",
+          "rho": 0.3201119951268981,
+          "n": 898
+        },
+        {
+          "psg": "SN2_SleepStages",
+          "rho": 0.5744239689457726,
+          "n": 726
+        },
+        {
+          "psg": "SN3_SleepStages",
+          "rho": 0.38768905444547036,
+          "n": 1637
+        },
+        {
+          "psg": "SN4_SleepStages",
+          "rho": 0.34393488401227673,
+          "n": 962
+        },
+        {
+          "psg": "SN5_SleepStages",
+          "rho": 0.3943437556231191,
+          "n": 888
+        }
+      ],
+      "pooled": {
+        "rho_pooled": 0.40774582859353387,
+        "ci95": [
+          0.3221738381994545,
+          0.48670872611088095
+        ],
+        "p_raw": 9.079368876985293e-18,
+        "tau2": 0.011661563152541356,
+        "Q": 50.391327544389696,
+        "method": "DerSimonian-Laird_Fisher_z",
+        "n_psg": 5,
+        "uncertainty_note": "Exploratory; 5 recordings limit random-effects inference.",
+        "I2_percent": 92.06212617344443
+      }
+    },
+    "M0": {
+      "per_psg": [
+        {
+          "psg": "SN1_SleepStages",
+          "rho": 0.15464224768203647,
+          "n": 898
+        },
+        {
+          "psg": "SN2_SleepStages",
+          "rho": 0.1897885001195806,
+          "n": 726
+        },
+        {
+          "psg": "SN3_SleepStages",
+          "rho": 0.06429969767939286,
+          "n": 1637
+        },
+        {
+          "psg": "SN4_SleepStages",
+          "rho": -0.007087161124756593,
+          "n": 962
+        },
+        {
+          "psg": "SN5_SleepStages",
+          "rho": 0.03542485614085494,
+          "n": 888
+        }
+      ],
+      "pooled": {
+        "rho_pooled": 0.08643111886736303,
+        "ci95": [
+          0.018797971446480502,
+          0.15327687595053485
+        ],
+        "p_raw": 0.012310772549677397,
+        "tau2": 0.004945040062470388,
+        "Q": 23.672060276773387,
+        "method": "DerSimonian-Laird_Fisher_z",
+        "n_psg": 5,
+        "uncertainty_note": "Exploratory; 5 recordings limit random-effects inference.",
+        "I2_percent": 83.10244248606983
+      }
+    }
+  },
+  "Holm": {
+    "family": [
+      "HA2",
+      "HA3",
+      "HA4",
+      "HB3"
+    ],
+    "p_raw_from_frozen": [
+      0.0,
+      0.0,
+      0.00244140625,
+      8.941226318733743e-09
+    ],
+    "p_used_for_holm": [
+      0.0001,
+      0.0001,
+      0.00244140625,
+      8.941226318733743e-09
+    ],
+    "p_adjusted_holm": [
+      0.00030000000000000003,
+      0.00030000000000000003,
+      0.00244140625,
+      3.576490527493497e-08
+    ],
+    "decisions_alpha_005": {
+      "HA2": true,
+      "HA3": true,
+      "HA4": true,
+      "HB3": true
+    },
+    "zero_bootstrap_p_rule": "0 -> 1/10000",
+    "HB3_p_method": "DL_Fisher_z_normal_approximation_only_5_PSG",
+    "T07_frozen_p_values_not_recomputed": true
+  },
+  "HB1": {
+    "baseline_auroc": 0.8153322497344913,
+    "ambiguous_fraction": 0.17139503032674624,
+    "ambiguous_n": 876,
+    "n_epochs": 5111,
+    "folds": [
+      {
+        "heldout": "SN1_SleepStages",
+        "train_psg": [
+          "SN2_SleepStages",
+          "SN3_SleepStages",
+          "SN4_SleepStages",
+          "SN5_SleepStages"
+        ],
+        "test_epochs": 898,
+        "train_epochs": 4213,
+        "leakage": false
+      },
+      {
+        "heldout": "SN2_SleepStages",
+        "train_psg": [
+          "SN1_SleepStages",
+          "SN3_SleepStages",
+          "SN4_SleepStages",
+          "SN5_SleepStages"
+        ],
+        "test_epochs": 726,
+        "train_epochs": 4385,
+        "leakage": false
+      },
+      {
+        "heldout": "SN3_SleepStages",
+        "train_psg": [
+          "SN1_SleepStages",
+          "SN2_SleepStages",
+          "SN4_SleepStages",
+          "SN5_SleepStages"
+        ],
+        "test_epochs": 1637,
+        "train_epochs": 3474,
+        "leakage": false
+      },
+      {
+        "heldout": "SN4_SleepStages",
+        "train_psg": [
+          "SN1_SleepStages",
+          "SN2_SleepStages",
+          "SN3_SleepStages",
+          "SN5_SleepStages"
+        ],
+        "test_epochs": 962,
+        "train_epochs": 4149,
+        "leakage": false
+      },
+      {
+        "heldout": "SN5_SleepStages",
+        "train_psg": [
+          "SN1_SleepStages",
+          "SN2_SleepStages",
+          "SN3_SleepStages",
+          "SN4_SleepStages"
+        ],
+        "test_epochs": 888,
+        "train_epochs": 4223,
+        "leakage": false
+      }
+    ],
+    "models": {
+      "M2": {
+        "extended_auroc": 0.8569007994910861,
+        "delta_auroc": 0.04156854975659485,
+        "entropy_only_auroc": 0.7075186125621992,
+        "bootstrap_block10": {
+          "ci95": [
+            0.02323638227250534,
+            0.06816262200178147
+          ],
+          "valid_replicates": 10000,
+          "requested_replicates": 10000,
+          "block": 10
+        },
+        "bootstrap_block20": {
+          "ci95": [
+            0.022096977769458258,
+            0.06979433504628386
+          ],
+          "valid_replicates": 10000,
+          "requested_replicates": 10000,
+          "block": 20
+        },
+        "bootstrap_block40": {
+          "ci95": [
+            0.021009010688713196,
+            0.06995946469551538
+          ],
+          "valid_replicates": 10000,
+          "requested_replicates": 10000,
+          "block": 40
+        }
+      },
+      "M1": {
+        "extended_auroc": 0.8552303860523038,
+        "delta_auroc": 0.03989813631781258,
+        "entropy_only_auroc": 0.7038389588825454,
+        "bootstrap_block10": {
+          "ci95": [
+            0.019500542735216477,
+            0.06776133971948756
+          ],
+          "valid_replicates": 10000,
+          "requested_replicates": 10000,
+          "block": 10
+        },
+        "bootstrap_block20": {
+          "ci95": [
+            0.01880703488282068,
+            0.06857984417266562
+          ],
+          "valid_replicates": 10000,
+          "requested_replicates": 10000,
+          "block": 20
+        },
+        "bootstrap_block40": {
+          "ci95": [
+            0.018415271497736432,
+            0.0696747262310551
+          ],
+          "valid_replicates": 10000,
+          "requested_replicates": 10000,
+          "block": 40
+        }
+      }
+    },
+    "transition_definition": "adjacent original 30-second epoch only; excluded gaps not joined",
+    "CI_method": "two_stage bootstrap on FIXED out-of-fold predictions, no refitting"
+  },
+  "HB2": {
+    "models": {
+      "M2": {
+        "source_temperature": {
+          "T": 1.5525492983938718,
+          "val_nll": 0.856922200758408,
+          "n_val": 13038,
+          "train_source": "HMC_validation_only"
+        },
+        "target_lopo_folds": [
+          {
+            "heldout": "SN1_SleepStages",
+            "T": 1.2632945104567084,
+            "b": [
+              0.0,
+              -1.800659958881235,
+              -1.72980350257517,
+              -1.4856763751775646,
+              -2.553211823547689
+            ],
+            "fit_soft_nll": 0.5458046325054887,
+            "n_fit": 4213,
+            "num_free_parameters": 5,
+            "optimizer_success": true,
+            "n_heldout": 898,
+            "fit_psg": [
+              "SN2_SleepStages",
+              "SN3_SleepStages",
+              "SN4_SleepStages",
+              "SN5_SleepStages"
+            ]
+          },
+          {
+            "heldout": "SN2_SleepStages",
+            "T": 1.3966631277913613,
+            "b": [
+              0.0,
+              -0.8803184759646276,
+              -0.2663570281495443,
+              -0.1172379285376342,
+              -1.393834870218409
+            ],
+            "fit_soft_nll": 0.6573387337645801,
+            "n_fit": 4385,
+            "num_free_parameters": 5,
+            "optimizer_success": true,
+            "n_heldout": 726,
+            "fit_psg": [
+              "SN1_SleepStages",
+              "SN3_SleepStages",
+              "SN4_SleepStages",
+              "SN5_SleepStages"
+            ]
+          },
+          {
+            "heldout": "SN3_SleepStages",
+            "T": 1.3485870624561982,
+            "b": [
+              0.0,
+              -0.6495732784122598,
+              -0.11037674124718899,
+              -0.16683970236321063,
+              -1.0179739707469295
+            ],
+            "fit_soft_nll": 0.6256062337663457,
+            "n_fit": 3474,
+            "num_free_parameters": 5,
+            "optimizer_success": true,
+            "n_heldout": 1637,
+            "fit_psg": [
+              "SN1_SleepStages",
+              "SN2_SleepStages",
+              "SN4_SleepStages",
+              "SN5_SleepStages"
+            ]
+          },
+          {
+            "heldout": "SN4_SleepStages",
+            "T": 1.3733619911391237,
+            "b": [
+              0.0,
+              -0.4080806063972333,
+              0.3077309305065991,
+              0.4103589909939596,
+              -0.7954885787275839
+            ],
+            "fit_soft_nll": 0.6375273798734074,
+            "n_fit": 4149,
+            "num_free_parameters": 5,
+            "optimizer_success": true,
+            "n_heldout": 962,
+            "fit_psg": [
+              "SN1_SleepStages",
+              "SN2_SleepStages",
+              "SN3_SleepStages",
+              "SN5_SleepStages"
+            ]
+          },
+          {
+            "heldout": "SN5_SleepStages",
+            "T": 1.457296855025759,
+            "b": [
+              0.0,
+              -0.6353908613511485,
+              -0.019482742481557423,
+              0.016696722458410706,
+              -1.1019967810870215
+            ],
+            "fit_soft_nll": 0.7180879433608695,
+            "n_fit": 4223,
+            "num_free_parameters": 5,
+            "optimizer_success": true,
+            "n_heldout": 888,
+            "fit_psg": [
+              "SN1_SleepStages",
+              "SN2_SleepStages",
+              "SN3_SleepStages",
+              "SN4_SleepStages"
+            ]
+          }
+        ],
+        "overall": {
+          "a_raw": {
+            "soft_nll": 0.7221027853543336,
+            "soft_brier": 0.202045237840901,
+            "kl_q_parallel_p": 0.45758531342459186,
+            "n_epochs": 5111,
+            "soft_ece": 0.03681254046746355
+          },
+          "b_source_temperature": {
+            "soft_nll": 0.6901576757419966,
+            "soft_brier": 0.1986927558061462,
+            "kl_q_parallel_p": 0.42564020381225487,
+            "n_epochs": 5111,
+            "soft_ece": 0.038314874896122494
+          },
+          "c_target_lopo": {
+            "soft_nll": 0.7254213213463675,
+            "soft_brier": 0.21779921577889455,
+            "kl_q_parallel_p": 0.46090384941662577,
+            "n_epochs": 5111,
+            "soft_ece": 0.017004176213271632
+          }
+        },
+        "per_psg": {
+          "SN1_SleepStages": {
+            "a_raw": {
+              "soft_nll": 1.0567645151507887,
+              "soft_brier": 0.33944614289175384,
+              "kl_q_parallel_p": 0.7562555044879344,
+              "n_epochs": 898,
+              "soft_ece": 0.09398012062754389
+            },
+            "b_source_temperature": {
+              "soft_nll": 0.9783790815637284,
+              "soft_brier": 0.323395565164095,
+              "kl_q_parallel_p": 0.6778700709008743,
+              "n_epochs": 898,
+              "soft_ece": 0.09564079083989645
+            },
+            "c_target_lopo": {
+              "soft_nll": 1.3279170673984528,
+              "soft_brier": 0.49875166384808145,
+              "kl_q_parallel_p": 1.027408056735598,
+              "n_epochs": 898,
+              "soft_ece": 0.13795954427476803
+            }
+          },
+          "SN2_SleepStages": {
+            "a_raw": {
+              "soft_nll": 0.5583368846044661,
+              "soft_brier": 0.08977871224610366,
+              "kl_q_parallel_p": 0.20150636552844495,
+              "n_epochs": 726,
+              "soft_ece": 0.025524322131471454
+            },
+            "b_source_temperature": {
+              "soft_nll": 0.5518949863752116,
+              "soft_brier": 0.08507547709475106,
+              "kl_q_parallel_p": 0.1950644672991904,
+              "n_epochs": 726,
+              "soft_ece": 0.022803034024315487
+            },
+            "c_target_lopo": {
+              "soft_nll": 0.5747895438912081,
+              "soft_brier": 0.10064480501302286,
+              "kl_q_parallel_p": 0.21795902481518697,
+              "n_epochs": 726,
+              "soft_ece": 0.026941314899689744
+            }
+          },
+          "SN3_SleepStages": {
+            "a_raw": {
+              "soft_nll": 0.818203290299415,
+              "soft_brier": 0.2294506977960088,
+              "kl_q_parallel_p": 0.5304493146872419,
+              "n_epochs": 1637,
+              "soft_ece": 0.050392492277778735
+            },
+            "b_source_temperature": {
+              "soft_nll": 0.753922151954968,
+              "soft_brier": 0.22054381536432618,
+              "kl_q_parallel_p": 0.46616817634279517,
+              "n_epochs": 1637,
+              "soft_ece": 0.048993916636051404
+            },
+            "c_target_lopo": {
+              "soft_nll": 0.6939957889372401,
+              "soft_brier": 0.19036437399347325,
+              "kl_q_parallel_p": 0.40624181332506726,
+              "n_epochs": 1637,
+              "soft_ece": 0.024982682872853084
+            }
+          },
+          "SN4_SleepStages": {
+            "a_raw": {
+              "soft_nll": 0.7795873861829968,
+              "soft_brier": 0.23957679637471982,
+              "kl_q_parallel_p": 0.5350919013740838,
+              "n_epochs": 962,
+              "soft_ece": 0.06057252988001138
+            },
+            "b_source_temperature": {
+              "soft_nll": 0.7381817015721668,
+              "soft_brier": 0.23427371667999952,
+              "kl_q_parallel_p": 0.4936862167632536,
+              "n_epochs": 962,
+              "soft_ece": 0.06978203974832276
+            },
+            "c_target_lopo": {
+              "soft_nll": 0.713986625215937,
+              "soft_brier": 0.2250990036423325,
+              "kl_q_parallel_p": 0.469491140407024,
+              "n_epochs": 962,
+              "soft_ece": 0.0530847937130294
+            }
+          },
+          "SN5_SleepStages": {
+            "a_raw": {
+              "soft_nll": 0.27812879660986867,
+              "soft_brier": 0.06370220584778379,
+              "kl_q_parallel_p": 0.1466256027526905,
+              "n_epochs": 888,
+              "soft_ece": 0.028056965084981587
+            },
+            "b_source_temperature": {
+              "soft_nll": 0.34215579470946605,
+              "soft_brier": 0.08664765747692035,
+              "kl_q_parallel_p": 0.21065260085228787,
+              "n_epochs": 888,
+              "soft_ece": 0.05511302385297336
+            },
+            "c_target_lopo": {
+              "soft_nll": 0.3096119347572782,
+              "soft_brier": 0.07213169767979603,
+              "kl_q_parallel_p": 0.17810874090010007,
+              "n_epochs": 888,
+              "soft_ece": 0.03605679398945807
+            }
+          }
+        },
+        "improvement_counts": {
+          "c_better_than_a": 2,
+          "c_better_than_b": 3
+        },
+        "comparisons": {
+          "c_minus_a": {
+            "estimate_a_minus_b": {
+              "soft_nll": 0.0033185359920338783,
+              "soft_brier": 0.01575397793799358,
+              "soft_ece": -0.01980836425419192
+            },
+            "CI": {
+              "block10": {
+                "soft_nll": [
+                  -0.09461267734480346,
+                  0.15006293236091364
+                ],
+                "soft_brier": [
+                  -0.02881821993690807,
+                  0.0918698404529396
+                ],
+                "soft_ece": [
+                  -0.025372809527019625,
+                  0.017688284451710876
+                ]
+              },
+              "block20": {
+                "soft_nll": [
+                  -0.0941191126333208,
+                  0.15520180999617234
+                ],
+                "soft_brier": [
+                  -0.028511573333282744,
+                  0.09382558721646451
+                ],
+                "soft_ece": [
+                  -0.0255797193556217,
+                  0.018330328840733153
+                ]
+              },
+              "block40": {
+                "soft_nll": [
+                  -0.0952334078687776,
+                  0.160939570617376
+                ],
+                "soft_brier": [
+                  -0.02902650018723921,
+                  0.09530618501105974
+                ],
+                "soft_ece": [
+                  -0.025904554604153557,
+                  0.02041067032875584
+                ]
+              }
+            },
+            "n_boot": 10000,
+            "bootstrap_recalibration": false
+          },
+          "c_minus_b": {
+            "estimate_a_minus_b": {
+              "soft_nll": 0.03526364560437089,
+              "soft_brier": 0.019106459972748353,
+              "soft_ece": -0.021310698682850862
+            },
+            "CI": {
+              "block10": {
+                "soft_nll": [
+                  -0.049040038383973264,
+                  0.19629547814635667
+                ],
+                "soft_brier": [
+                  -0.024071321996471298,
+                  0.10009841472827269
+                ],
+                "soft_ece": [
+                  -0.027418910365902487,
+                  0.017281731765541236
+                ]
+              },
+              "block20": {
+                "soft_nll": [
+                  -0.049583565478909915,
+                  0.20120169702831797
+                ],
+                "soft_brier": [
+                  -0.02434903279084093,
+                  0.10284458970149897
+                ],
+                "soft_ece": [
+                  -0.0280439096924737,
+                  0.019010051033933027
+                ]
+              },
+              "block40": {
+                "soft_nll": [
+                  -0.050559565558823925,
+                  0.20419963450084652
+                ],
+                "soft_brier": [
+                  -0.024917436288936418,
+                  0.10317473182813393
+                ],
+                "soft_ece": [
+                  -0.0283626528600943,
+                  0.02069038793467047
+                ]
+              }
+            },
+            "n_boot": 10000,
+            "bootstrap_recalibration": false
+          }
+        }
+      },
+      "M1": {
+        "source_temperature": {
+          "T": 1.411402879820779,
+          "val_nll": 0.8434923452600762,
+          "n_val": 13038,
+          "train_source": "HMC_validation_only"
+        },
+        "target_lopo_folds": [
+          {
+            "heldout": "SN1_SleepStages",
+            "T": 1.147986886193377,
+            "b": [
+              0.0,
+              -2.0698280788723333,
+              -2.061322549384988,
+              -2.286715420642763,
+              -3.0533928666165995
+            ],
+            "fit_soft_nll": 0.5602252752773375,
+            "n_fit": 4213,
+            "num_free_parameters": 5,
+            "optimizer_success": true,
+            "n_heldout": 898,
+            "fit_psg": [
+              "SN2_SleepStages",
+              "SN3_SleepStages",
+              "SN4_SleepStages",
+              "SN5_SleepStages"
+            ]
+          },
+          {
+            "heldout": "SN2_SleepStages",
+            "T": 1.3142996061484642,
+            "b": [
+              0.0,
+              -1.1525102523891002,
+              -1.1914497215883515,
+              -1.5273003909046232,
+              -1.690995164756862
+            ],
+            "fit_soft_nll": 0.6705766827740521,
+            "n_fit": 4385,
+            "num_free_parameters": 5,
+            "optimizer_success": true,
+            "n_heldout": 726,
+            "fit_psg": [
+              "SN1_SleepStages",
+              "SN3_SleepStages",
+              "SN4_SleepStages",
+              "SN5_SleepStages"
+            ]
+          },
+          {
+            "heldout": "SN3_SleepStages",
+            "T": 1.311686158006417,
+            "b": [
+              0.0,
+              -0.972506370971751,
+              -1.3234796532364517,
+              -1.7098858650713935,
+              -1.1618095778417779
+            ],
+            "fit_soft_nll": 0.6375017589386391,
+            "n_fit": 3474,
+            "num_free_parameters": 5,
+            "optimizer_success": true,
+            "n_heldout": 1637,
+            "fit_psg": [
+              "SN1_SleepStages",
+              "SN2_SleepStages",
+              "SN4_SleepStages",
+              "SN5_SleepStages"
+            ]
+          },
+          {
+            "heldout": "SN4_SleepStages",
+            "T": 1.2739265045158426,
+            "b": [
+              0.0,
+              -0.6438649069958103,
+              -0.6257777605637882,
+              -1.0680902090824795,
+              -1.0301107245244663
+            ],
+            "fit_soft_nll": 0.6567573465243363,
+            "n_fit": 4149,
+            "num_free_parameters": 5,
+            "optimizer_success": true,
+            "n_heldout": 962,
+            "fit_psg": [
+              "SN1_SleepStages",
+              "SN2_SleepStages",
+              "SN3_SleepStages",
+              "SN5_SleepStages"
+            ]
+          },
+          {
+            "heldout": "SN5_SleepStages",
+            "T": 1.3616499503466108,
+            "b": [
+              0.0,
+              -0.9283466404335531,
+              -0.9190782393286302,
+              -1.3117345130744609,
+              -1.4472227111388103
+            ],
+            "fit_soft_nll": 0.7362668815852834,
+            "n_fit": 4223,
+            "num_free_parameters": 5,
+            "optimizer_success": true,
+            "n_heldout": 888,
+            "fit_psg": [
+              "SN1_SleepStages",
+              "SN2_SleepStages",
+              "SN3_SleepStages",
+              "SN4_SleepStages"
+            ]
+          }
+        ],
+        "overall": {
+          "a_raw": {
+            "soft_nll": 0.732241405164991,
+            "soft_brier": 0.20692523313517275,
+            "kl_q_parallel_p": 0.46772393323524925,
+            "n_epochs": 5111,
+            "soft_ece": 0.03374230907519392
+          },
+          "b_source_temperature": {
+            "soft_nll": 0.7070360165342793,
+            "soft_brier": 0.2036284129542029,
+            "kl_q_parallel_p": 0.44251854460453743,
+            "n_epochs": 5111,
+            "soft_ece": 0.03743294945458686
+          },
+          "c_target_lopo": {
+            "soft_nll": 0.7365162753796645,
+            "soft_brier": 0.21129572411449343,
+            "kl_q_parallel_p": 0.47199880344992273,
+            "n_epochs": 5111,
+            "soft_ece": 0.025562216525335635
+          }
+        },
+        "per_psg": {
+          "SN1_SleepStages": {
+            "a_raw": {
+              "soft_nll": 0.9355230593949044,
+              "soft_brier": 0.27602359231183665,
+              "kl_q_parallel_p": 0.6350140487320499,
+              "n_epochs": 898,
+              "soft_ece": 0.06920958095669798
+            },
+            "b_source_temperature": {
+              "soft_nll": 0.8819532667879807,
+              "soft_brier": 0.26306866158737474,
+              "kl_q_parallel_p": 0.5814442561251264,
+              "n_epochs": 898,
+              "soft_ece": 0.07129855713240954
+            },
+            "c_target_lopo": {
+              "soft_nll": 1.2797561378224256,
+              "soft_brier": 0.4027603703501035,
+              "kl_q_parallel_p": 0.9792471271595712,
+              "n_epochs": 898,
+              "soft_ece": 0.10580794498594057
+            }
+          },
+          "SN2_SleepStages": {
+            "a_raw": {
+              "soft_nll": 0.6329803891221496,
+              "soft_brier": 0.12749806089465054,
+              "kl_q_parallel_p": 0.27614987004612834,
+              "n_epochs": 726,
+              "soft_ece": 0.03621967346704849
+            },
+            "b_source_temperature": {
+              "soft_nll": 0.6081052068605954,
+              "soft_brier": 0.11872703196636335,
+              "kl_q_parallel_p": 0.2512746877845744,
+              "n_epochs": 726,
+              "soft_ece": 0.02993633476994654
+            },
+            "c_target_lopo": {
+              "soft_nll": 0.5992034830653478,
+              "soft_brier": 0.10918210789704252,
+              "kl_q_parallel_p": 0.2423729639893266,
+              "n_epochs": 726,
+              "soft_ece": 0.016793574396256776
+            }
+          },
+          "SN3_SleepStages": {
+            "a_raw": {
+              "soft_nll": 0.7866591381699052,
+              "soft_brier": 0.22812257341683656,
+              "kl_q_parallel_p": 0.4989051625577323,
+              "n_epochs": 1637,
+              "soft_ece": 0.053465360550496444
+            },
+            "b_source_temperature": {
+              "soft_nll": 0.7549894418759139,
+              "soft_brier": 0.22405680125421404,
+              "kl_q_parallel_p": 0.4672354662637409,
+              "n_epochs": 1637,
+              "soft_ece": 0.052130710649996706
+            },
+            "c_target_lopo": {
+              "soft_nll": 0.7454396712315864,
+              "soft_brier": 0.22077713633283727,
+              "kl_q_parallel_p": 0.45768569561941336,
+              "n_epochs": 1637,
+              "soft_ece": 0.04968330290242905
+            }
+          },
+          "SN4_SleepStages": {
+            "a_raw": {
+              "soft_nll": 0.8900661442105251,
+              "soft_brier": 0.2744893164917274,
+              "kl_q_parallel_p": 0.6455706594016121,
+              "n_epochs": 962,
+              "soft_ece": 0.07012414386134239
+            },
+            "b_source_temperature": {
+              "soft_nll": 0.8187565939571054,
+              "soft_brier": 0.26012374328212606,
+              "kl_q_parallel_p": 0.5742611091481922,
+              "n_epochs": 962,
+              "soft_ece": 0.07432006578139677
+            },
+            "c_target_lopo": {
+              "soft_nll": 0.7141307510137285,
+              "soft_brier": 0.22114598060527438,
+              "kl_q_parallel_p": 0.4696352662048154,
+              "n_epochs": 962,
+              "soft_ece": 0.0615973748738667
+            }
+          },
+          "SN5_SleepStages": {
+            "a_raw": {
+              "soft_nll": 0.33652895500484764,
+              "soft_brier": 0.0897147672296385,
+              "kl_q_parallel_p": 0.20502576114766946,
+              "n_epochs": 888,
+              "soft_ece": 0.04039564914174345
+            },
+            "b_source_temperature": {
+              "soft_nll": 0.4016003457350177,
+              "soft_brier": 0.1140690434744765,
+              "kl_q_parallel_p": 0.27009715187783945,
+              "n_epochs": 888,
+              "soft_ece": 0.06611482456078441
+            },
+            "c_target_lopo": {
+              "soft_nll": 0.30722231837181396,
+              "soft_brier": 0.07300992964234436,
+              "kl_q_parallel_p": 0.17571912451463573,
+              "n_epochs": 888,
+              "soft_ece": 0.03088419119073068
+            }
+          }
+        },
+        "improvement_counts": {
+          "c_better_than_a": 4,
+          "c_better_than_b": 4
+        },
+        "comparisons": {
+          "c_minus_a": {
+            "estimate_a_minus_b": {
+              "soft_nll": 0.004274870214673358,
+              "soft_brier": 0.004370490979320733,
+              "soft_ece": -0.008180092549858284
+            },
+            "CI": {
+              "block10": {
+                "soft_nll": [
+                  -0.1101192516994282,
+                  0.17228429121406008
+                ],
+                "soft_brier": [
+                  -0.03554677985076095,
+                  0.06423358468039009
+                ],
+                "soft_ece": [
+                  -0.016553762078450076,
+                  0.02041444718327621
+                ]
+              },
+              "block20": {
+                "soft_nll": [
+                  -0.11220300634167972,
+                  0.180046681948203
+                ],
+                "soft_brier": [
+                  -0.036266697602890564,
+                  0.06656366659444964
+                ],
+                "soft_ece": [
+                  -0.01678307407689129,
+                  0.020588266737653533
+                ]
+              },
+              "block40": {
+                "soft_nll": [
+                  -0.11500146163612361,
+                  0.18509640061815552
+                ],
+                "soft_brier": [
+                  -0.037228450624439705,
+                  0.0673237139330183
+                ],
+                "soft_ece": [
+                  -0.016727291558635417,
+                  0.02094901981153126
+                ]
+              }
+            },
+            "n_boot": 10000,
+            "bootstrap_recalibration": false
+          },
+          "c_minus_b": {
+            "estimate_a_minus_b": {
+              "soft_nll": 0.029480258845385222,
+              "soft_brier": 0.0076673111602905695,
+              "soft_ece": -0.011870732929251226
+            },
+            "CI": {
+              "block10": {
+                "soft_nll": [
+                  -0.08353957116093573,
+                  0.2091125028205327
+                ],
+                "soft_brier": [
+                  -0.03450493370013267,
+                  0.07162502188259498
+                ],
+                "soft_ece": [
+                  -0.02729569957167471,
+                  0.0213818193267036
+                ]
+              },
+              "block20": {
+                "soft_nll": [
+                  -0.08407187891217523,
+                  0.21638482913284138
+                ],
+                "soft_brier": [
+                  -0.03509435037149137,
+                  0.07394066549992345
+                ],
+                "soft_ece": [
+                  -0.027350563668924174,
+                  0.0216338027812642
+                ]
+              },
+              "block40": {
+                "soft_nll": [
+                  -0.08654155973743795,
+                  0.2227924968937466
+                ],
+                "soft_brier": [
+                  -0.03566379490800301,
+                  0.07637091444904612
+                ],
+                "soft_ece": [
+                  -0.02752904764886727,
+                  0.02219082055422897
+                ]
+              }
+            },
+            "n_boot": 10000,
+            "bootstrap_recalibration": false
+          }
+        }
+      }
+    },
+    "protocol": {
+      "source_temp_bounds": [
+        0.05,
+        20.0
+      ],
+      "HMC_temp_fit": "hard_NLL_HMC_validation",
+      "PSGIPA_LOPO_params": 5,
+      "PSGIPA_LOPO_fit": "4 PSG soft_NLL; heldout PSG never used",
+      "network_weights_frozen": true,
+      "bootstrap_does_not_refit_calibration": true
+    }
+  },
+  "HB4": {
+    "n_S7": 494,
+    "models": {
+      "M2": {
+        "estimate": 0.13360323886639677,
+        "p_argmax_manual": 0.4716599190283401,
+        "p_argmax_auto": 0.33805668016194335,
+        "p_neither": 0.1902834008097166,
+        "per_psg": {
+          "SN1_SleepStages": {
+            "n_S7": 125,
+            "estimate": 0.28
+          },
+          "SN2_SleepStages": {
+            "n_S7": 87,
+            "estimate": 0.10344827586206896
+          },
+          "SN3_SleepStages": {
+            "n_S7": 158,
+            "estimate": -0.13291139240506328
+          },
+          "SN4_SleepStages": {
+            "n_S7": 65,
+            "estimate": 0.2153846153846154
+          },
+          "SN5_SleepStages": {
+            "n_S7": 59,
+            "estimate": 0.4915254237288136
+          }
+        },
+        "bootstrap_block10": {
+          "ci95": [
+            -0.06678747826001993,
+            0.3725584985375364
+          ],
+          "valid_replicates": 10000,
+          "requested_replicates": 10000,
+          "block": 10
+        },
+        "bootstrap_block20": {
+          "ci95": [
+            -0.06571161589220077,
+            0.3697333424265156
+          ],
+          "valid_replicates": 10000,
+          "requested_replicates": 10000,
+          "block": 20
+        },
+        "bootstrap_block40": {
+          "ci95": [
+            -0.06657029215147897,
+            0.37096956648664425
+          ],
+          "valid_replicates": 10000,
+          "requested_replicates": 10000,
+          "block": 40
+        }
+      },
+      "M1": {
+        "estimate": 0.08502024291497975,
+        "p_argmax_manual": 0.46963562753036436,
+        "p_argmax_auto": 0.38461538461538464,
+        "p_neither": 0.145748987854251,
+        "per_psg": {
+          "SN1_SleepStages": {
+            "n_S7": 125,
+            "estimate": 0.032
+          },
+          "SN2_SleepStages": {
+            "n_S7": 87,
+            "estimate": 0.06896551724137931
+          },
+          "SN3_SleepStages": {
+            "n_S7": 158,
+            "estimate": -0.056962025316455694
+          },
+          "SN4_SleepStages": {
+            "n_S7": 65,
+            "estimate": 0.16923076923076924
+          },
+          "SN5_SleepStages": {
+            "n_S7": 59,
+            "estimate": 0.5084745762711864
+          }
+        },
+        "bootstrap_block10": {
+          "ci95": [
+            -0.059964858840421055,
+            0.30841301684165
+          ],
+          "valid_replicates": 10000,
+          "requested_replicates": 10000,
+          "block": 10
+        },
+        "bootstrap_block20": {
+          "ci95": [
+            -0.06250257413509061,
+            0.3119627381285194
+          ],
+          "valid_replicates": 10000,
+          "requested_replicates": 10000,
+          "block": 20
+        },
+        "bootstrap_block40": {
+          "ci95": [
+            -0.06379874037227214,
+            0.3051929438625434
+          ],
+          "valid_replicates": 10000,
+          "requested_replicates": 10000,
+          "block": 40
+        }
+      }
+    },
+    "def": "P(predicted_manual_majority)-P(predicted_auto) on S7"
+  },
+  "model_descriptive_from_T08": {
+    "HMC_test": {
+      "M1": {
+        "n_epochs": 13838,
+        "accuracy": 0.7239485474779592,
+        "kappa": 0.6344698765739871,
+        "macro_f1": 0.6795742030806377,
+        "per_class_f1": {
+          "W": 0.7731481481481481,
+          "N1": 0.36436884512085943,
+          "N2": 0.7341069126252108,
+          "N3": 0.7967249252086286,
+          "REM": 0.7295221843003413
+        },
+        "confusion_matrix": [
+          [
+            1670,
+            229,
+            136,
+            "<10",
+            69
+          ],
+          [
+            305,
+            407,
+            270,
+            13,
+            244
+          ],
+          [
+            156,
+            198,
+            3701,
+            559,
+            419
+          ],
+          [
+            "<10",
+            "<10",
+            672,
+            2530,
+            14
+          ],
+          [
+            76,
+            156,
+            271,
+            19,
+            1710
+          ]
+        ],
+        "confusion_matrix_order": [
+          "W",
+          "N1",
+          "N2",
+          "N3",
+          "REM"
+        ]
+      },
+      "M2": {
+        "n_epochs": 13838,
+        "accuracy": 0.7316086139615552,
+        "kappa": 0.644473335516766,
+        "macro_f1": 0.6965024636847026,
+        "per_class_f1": {
+          "W": 0.8272949544343188,
+          "N1": 0.4016096579476861,
+          "N2": 0.7357339630066903,
+          "N3": 0.7841314117464745,
+          "REM": 0.7337423312883435
+        },
+        "confusion_matrix": [
+          [
+            1861,
+            169,
+            37,
+            0,
+            40
+          ],
+          [
+            307,
+            499,
+            303,
+            15,
+            115
+          ],
+          [
+            158,
+            291,
+            3739,
+            656,
+            189
+          ],
+          [
+            10,
+            18,
+            665,
+            2530,
+            "<10"
+          ],
+          [
+            56,
+            269,
+            387,
+            25,
+            1495
+          ]
+        ],
+        "confusion_matrix_order": [
+          "W",
+          "N1",
+          "N2",
+          "N3",
+          "REM"
+        ]
+      }
+    },
+    "PSGIPA": {
+      "M1": {
+        "overall": {
+          "n_epochs": 5006,
+          "accuracy": 0.783859368757491,
+          "kappa": 0.713307697804219,
+          "macro_f1": 0.7066466802816318,
+          "per_class_f1": {
+            "W": 0.8576419213973799,
+            "N1": 0.3202725724020443,
+            "N2": 0.8301781737193764,
+            "N3": 0.8767123287671232,
+            "REM": 0.6484284051222352
+          },
+          "confusion_matrix": [
+            [
+              982,
+              102,
+              42,
+              "<10",
+              102
+            ],
+            [
+              35,
+              94,
+              73,
+              "<10",
+              141
+            ],
+            [
+              "<10",
+              15,
+              1491,
+              115,
+              177
+            ],
+            [
+              0,
+              0,
+              87,
+              800,
+              "<10"
+            ],
+            [
+              42,
+              27,
+              99,
+              "<10",
+              557
+            ]
+          ],
+          "confusion_matrix_order": [
+            "W",
+            "N1",
+            "N2",
+            "N3",
+            "REM"
+          ]
+        },
+        "per_psg": {
+          "SN1_SleepStages": {
+            "n_epochs": 884,
+            "kappa": 0.5867227676484339
+          },
+          "SN2_SleepStages": {
+            "n_epochs": 703,
+            "kappa": 0.7384133635593415
+          },
+          "SN3_SleepStages": {
+            "n_epochs": 1592,
+            "kappa": 0.6918548635628823
+          },
+          "SN4_SleepStages": {
+            "n_epochs": 947,
+            "kappa": 0.6148765020887741
+          },
+          "SN5_SleepStages": {
+            "n_epochs": 880,
+            "kappa": 0.7896066158665547
+          }
+        },
+        "manual_majority_ties_excluded": 120,
+        "mean_kappa_vs_11_human_consensus": 0.7064597950144552,
+        "per_scorer_loo_kappa": [
+          0.7026647890425601,
+          0.7100449425853901,
+          0.706550433310474,
+          0.7063698838991788,
+          0.702577910983283,
+          0.705864235449942,
+          0.7083913462471112,
+          0.702146555991123,
+          0.7109373017426414,
+          0.7058350917037998,
+          0.7083702409009665,
+          0.7077648083169923
+        ],
+        "position_vs_T06_human_range": "below"
+      },
+      "M2": {
+        "overall": {
+          "n_epochs": 5006,
+          "accuracy": 0.781662005593288,
+          "kappa": 0.7124062321011373,
+          "macro_f1": 0.7215290785529985,
+          "per_class_f1": {
+            "W": 0.8598290598290599,
+            "N1": 0.3694083694083694,
+            "N2": 0.8113045960605195,
+            "N3": 0.8682811577082102,
+            "REM": 0.6988222097588335
+          },
+          "confusion_matrix": [
+            [
+              1006,
+              85,
+              24,
+              "<10",
+              113
+            ],
+            [
+              50,
+              128,
+              49,
+              "<10",
+              120
+            ],
+            [
+              29,
+              102,
+              1421,
+              59,
+              189
+            ],
+            [
+              "<10",
+              0,
+              153,
+              735,
+              "<10"
+            ],
+            [
+              24,
+              29,
+              56,
+              "<10",
+              623
+            ]
+          ],
+          "confusion_matrix_order": [
+            "W",
+            "N1",
+            "N2",
+            "N3",
+            "REM"
+          ]
+        },
+        "per_psg": {
+          "SN1_SleepStages": {
+            "n_epochs": 884,
+            "kappa": 0.5266902671936602
+          },
+          "SN2_SleepStages": {
+            "n_epochs": 703,
+            "kappa": 0.7723478507261587
+          },
+          "SN3_SleepStages": {
+            "n_epochs": 1592,
+            "kappa": 0.678815055228194
+          },
+          "SN4_SleepStages": {
+            "n_epochs": 947,
+            "kappa": 0.6563078607589485
+          },
+          "SN5_SleepStages": {
+            "n_epochs": 880,
+            "kappa": 0.8427508392152858
+          }
+        },
+        "manual_majority_ties_excluded": 120,
+        "mean_kappa_vs_11_human_consensus": 0.7067758832339833,
+        "per_scorer_loo_kappa": [
+          0.7061893886245973,
+          0.7077075970482336,
+          0.7088924881509034,
+          0.7087736921965229,
+          0.7030850318891213,
+          0.7060536816920704,
+          0.709124443833782,
+          0.7034238687292533,
+          0.7065142942762346,
+          0.7087070205998474,
+          0.7049091556380445,
+          0.7079299361291895
+        ],
+        "position_vs_T06_human_range": "below"
+      }
+    },
+    "training": {
+      "M1": {
+        "n_params": 84837,
+        "in_channels": 1,
+        "best_epoch": 8,
+        "best_val_kappa": 0.598589725774556,
+        "epochs_run": 18,
+        "train_wall_s": 636.7006144000043
+      },
+      "M2": {
+        "n_params": 88037,
+        "in_channels": 3,
+        "best_epoch": 8,
+        "best_val_kappa": 0.5926699026633342,
+        "epochs_run": 18,
+        "train_wall_s": 822.1954566000204
+      }
+    },
+    "HMC_split": {
+      "train": {
+        "recordings": 121,
+        "epochs": 110367,
+        "stages": {
+          "W": 19394,
+          "N1": 12636,
+          "N2": 40109,
+          "N3": 21279,
+          "REM": 16949
+        }
+      },
+      "val": {
+        "recordings": 15,
+        "epochs": 13038,
+        "stages": {
+          "W": 2185,
+          "N1": 1673,
+          "N2": 4941,
+          "N3": 2165,
+          "REM": 2074
+        }
+      },
+      "test": {
+        "recordings": 15,
+        "epochs": 13838,
+        "stages": {
+          "W": 2107,
+          "N1": 1239,
+          "N2": 5033,
+          "N3": 3227,
+          "REM": 2232
+        }
+      }
+    },
+    "check_f4_integrity": "T08_FROZEN_EXTRACT_CHECKED_MAX_ABS_DIFF_LE_1E_6",
+    "extended_patient_header_overlap": "CHECK_T08_REAL_PREFLIGHT_LOG_NOT_AVAILABLE_IN_METRICS_JSON"
+  },
+  "frozen_artifact_sha256": {
+    "votes": "f66610b12ce0ef4613baccbac1c4161918b4de5f65910be3675b65fd694d0be4",
+    "t07_report": "ee57b3d8969b207676ed05f6ab0484792eaaaf6d2ce1ddaeadb105c069d7db83",
+    "t08_pred": "f82ed8e020b3fa8a3c590e39403e31ef664bdf80522c424d9d186d573b79dc69",
+    "val": "2f64dbfc3bc018e49dc642241119582b79f0df747155f9f1ed299d0c427e6648",
+    "t06_pred": "0adc93ac426f865150b178d042c72f905b4e92793c63c916fdff87a94f16ef51",
+    "t08_report": "e4c2b46defefd26fd4265106f998f6312aecb125116d93c3538f76019327f297"
+  },
+  "wall_s": 873.6560689999897,
+  "limitations": [
+    "Five PSG only; DL random-effects normal CI and p rely on asymptotic approximation.",
+    "G6a PASS, G6b FAIL: M2 model kappa below human LOO range, report for all Part B claims.",
+    "Model entropy is not a ground-truth measure of intrinsic physiological ambiguity.",
+    "Partial rank adjustment for manual entropy reduces mathematical coupling but does not establish causality.",
+    "LOPO calibration uses manual PSG-IPA soft labels on other PSGs only, never the held-out PSG.",
+    "Block bootstrap CIs resample fixed out-of-fold predictions, NOT model re-fitting.",
+    "Temporal neighbors missing from T07 eligible set are not imputed.",
+    "Unweighted CNN and one seed limit model variability assessment."
+  ]
+}
