@@ -1,6 +1,6 @@
 # Computer-assisted sleep staging pulls scorers toward the algorithm: an epoch-level reanalysis of twelve technologists on a public multi-scorer dataset
 
-Version: `v1.0.0-submission`. This repository contains analysis code, trained model weights,
+Version: `v1.1.0-submission`. This repository contains analysis code, trained model weights,
 protocol snapshots and **aggregate** results for P10 Sleep Disagreement.
 Paper DOI: **to be inserted after publication**. Do not cite a provisional DOI.
 
@@ -71,9 +71,7 @@ shipped here; they are provenance, not necessarily self-checkable in this clone.
 
 ## Citation
 
-Citation metadata are in `CITATION.cff`. Four authors are listed in the
-submitted manuscript order. Please verify title and author spellings before
-publication. Link the future article DOI when available.
+Citation metadata are in `CITATION.cff`. Three authors are listed in the revised manuscript order. Link the future article DOI when available.
 
 ## Reproducibility and limitations
 
@@ -86,3 +84,55 @@ modification times do not establish prospective preregistration.
 ## Public plan snapshot and redaction provenance
 
 Machine-specific file paths in the **public copies only** of the analysis plan were replaced with neutral placeholders. The original frozen files remain untouched. `analysis_plan/preregistration_hashes.txt` records original-source SHA256 and timestamps; `analysis_plan/PUBLIC_REDACTION_PROVENANCE.json` records both original and redacted-copy SHA256. Therefore, hashes of redacted public plans intentionally differ from their original-source hashes. This is a retrospective public deposit and is not evidence of prospective preregistration.
+
+
+## Authors and software citation (v1.1.0-submission)
+
+1. Quoc Tuan Nguyen Diep (ORCID: 0000-0002-5878-6152)
+2. Hoang Nhut Huynh (ORCID: 0000-0003-3056-3341)
+3. Congo Tak Shing Ching (ORCID: 0000-0001-9796-9827)
+
+All three authors are affiliated with the Graduate Institute of Biomedical
+Engineering, National Chung Hsing University, Taichung, Taiwan.
+Cite the version-specific Zenodo record for `v1.1.0-submission` after its DOI
+has been issued. The prior v1.0.0 DOI must not be reused for this version.
+
+## T12 (post hoc analyses X1–X6)
+
+**Status:** Post hoc analyses conducted for second-round manuscript review;
+these do not replace the T01–T11 preregistered or frozen analyses. No additional
+models were trained. The `results/t12/` directory contains only aggregate
+JSON and CSV reports. The 2,000 X2 null draws are simulated summaries,
+not clinical epoch-level records. Small counts originally suppressed as `<10`
+remain suppressed.
+
+**Execution sequence with separately acquired raw/derived inputs:**
+
+1. Reconstruct the original T01–T11 workspace and protected intermediates.
+2. Run `python -I runners/test_t12_synthetic.py --root <workspace>`.
+3. Run `python -I runners/run_t12.py --root <workspace> --preflight-only`.
+4. After reviewing preflight, run `python -I runners/run_t12.py --root
+   <workspace> --run --preflight-reviewed`. This runner refuses to overwrite
+   existing T12 outputs. Do not rerun it against the archived source workspace.
+5. Verify the frozen T12 output manifest against the original workspace. The
+   archived `manifests/t12_manifest.sha256` references protected files that are
+   **not** present in this public release and is therefore provenance only.
+
+| Script / output | Manuscript or supplementary result |
+|---|---|
+| `src/analysis_t12.py`, `results/t12/t12_X1.json` | X1: E7 sensitivity intervals and analytic HB3/S4 p-values |
+| `runners/run_t12.py`, `results/t12/t12_X2.json`, `X2_null_draws.csv` | X2: scorer-preserving RTM null, S7 and S10 |
+| `results/t12/t12_X3.json`, `TableX3_per_recording.csv`, `TableX3_summary.csv` | X3: hypnogram dispersion and Supplementary Table S2 |
+| `results/t12/t12_X4.json`, `TableX4_scorers.csv` | X4: scorer acceptance, exact Spearman p-values |
+| `results/t12/t12_X5.json`, `TableX5_threshold.csv` | X5: majority threshold sensitivity (k = 7–12) |
+| `results/t12/t12_X6.json` | X6: within-scorer Cohen's kappa summaries |
+| `src/figures_director_v2.py` | Figure generation for the revised manuscript submission |
+
+The script `figures_director_v2.py` generates the figures for this submission
+version. The previous `figures_director.py` remains archived as an earlier
+reference and is not modified.
+
+## Changelog
+
+- v1.1.0-submission: adds T12 post hoc analyses; author list updated.
+- v1.0.0-submission: original frozen public release with T01–T11 analyses.

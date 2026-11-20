@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "metrics": 14,
+  "n_PSG": 5,
+  "latency_SD_pairs": {
+    "sleep_latency_min": [
+      {
+        "PSG": "PSG_1",
+        "SD_manual": 1.7768502946779086,
+        "SD_semi": 3.016055521553094
+      },
+      {
+        "PSG": "PSG_2",
+        "SD_manual": 1.2792042981336627,
+        "SD_semi": 0.5773502691896257
+      },
+      {
+        "PSG": "PSG_3",
+        "SD_manual": 2.947456530637899,
+        "SD_semi": 2.335496832484569
+      },
+      {
+        "PSG": "PSG_4",
+        "SD_manual": 47.35240226218729,
+        "SD_semi": 46.55859374503435
+      },
+      {
+        "PSG": "PSG_5",
+        "SD_manual": 31.287129457605566,
+        "SD_semi": 30.808671545917758
+      }
+    ],
+    "REM_latency_min": [
+      {
+        "PSG": "PSG_1",
+        "SD_manual": 3.8631907051351253,
+        "SD_semi": 19.360759673925898
+      },
+      {
+        "PSG": "PSG_2",
+        "SD_manual": 1.3898986228564232,
+        "SD_semi": 0.6556860852757532
+      },
+      {
+        "PSG": "PSG_3",
+        "SD_manual": 3.5054070787682834,
+        "SD_semi": 3.413431580025467
+      },
+      {
+        "PSG": "PSG_4",
+        "SD_manual": 47.74522029068523,
+        "SD_semi": 46.74665763453041
+      },
+      {
+        "PSG": "PSG_5",
+        "SD_manual": 31.131289677263563,
+        "SD_semi": 30.808671545917758
+      }
+    ]
+  },
+  "REM_latency_median_SD_manual": 3.8631907051351253,
+  "REM_latency_median_SD_semi": 19.360759673925898,
+  "reported_3p9_to_19p4_median_verified": true,
+  "warning": "E6 valid-annotation denominator; 5 PSG only; SD IQR MAD are descriptive"
+}

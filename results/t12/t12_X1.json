@@ -1,0 +1,774 @@
+{
+  "status": "PASS",
+  "point_replay": [
+    [
+      "M1",
+      "Hman_positive",
+      -0.14795358446859977
+    ],
+    [
+      "M1",
+      "deltaH_over_Hman",
+      -0.15118499126386414
+    ],
+    [
+      "M2",
+      "Hman_positive",
+      -0.06053454125302041
+    ],
+    [
+      "M2",
+      "deltaH_over_Hman",
+      -0.0657396255823976
+    ],
+    [
+      "M3-main",
+      "Hman_positive",
+      0.09956436877382863
+    ],
+    [
+      "M3-main",
+      "deltaH_over_Hman",
+      0.1031617255808152
+    ],
+    [
+      "M3-F4",
+      "Hman_positive",
+      0.08068298692629101
+    ],
+    [
+      "M3-F4",
+      "deltaH_over_Hman",
+      0.08040487471098823
+    ]
+  ],
+  "E7": {
+    "M1": {
+      "variants": {
+        "Hman_positive": {
+          "per_psg": [
+            {
+              "psg": "PSG_1",
+              "n": 521,
+              "rho": -0.2903868738157992
+            },
+            {
+              "psg": "PSG_2",
+              "n": 449,
+              "rho": -0.1846645760922668
+            },
+            {
+              "psg": "PSG_3",
+              "n": 832,
+              "rho": -0.11016374158369782
+            },
+            {
+              "psg": "PSG_4",
+              "n": 449,
+              "rho": -0.051017263753807954
+            },
+            {
+              "psg": "PSG_5",
+              "n": 254,
+              "rho": -0.08806530181077475
+            }
+          ],
+          "pooled": {
+            "rho_pooled": -0.14795358446859977,
+            "ci95": [
+              -0.23195874311867054,
+              -0.06175784303150584
+            ],
+            "p_raw": 0.0008089094130492855,
+            "tau2": 0.007656558183939343,
+            "Q": 18.709515139609238,
+            "method": "DerSimonian-Laird_Fisher_z",
+            "n_psg": 5,
+            "uncertainty_note": "Exploratory; 5 recordings limit random-effects inference.",
+            "I2_percent": 78.6205042185634
+          },
+          "t11_point_replay_absolute_error": 0.0
+        },
+        "deltaH_over_Hman": {
+          "per_psg": [
+            {
+              "psg": "PSG_1",
+              "n": 521,
+              "rho": -0.2979119906352935
+            },
+            {
+              "psg": "PSG_2",
+              "n": 449,
+              "rho": -0.1689794449513524
+            },
+            {
+              "psg": "PSG_3",
+              "n": 832,
+              "rho": -0.1042537131985324
+            },
+            {
+              "psg": "PSG_4",
+              "n": 449,
+              "rho": -0.06481982274192195
+            },
+            {
+              "psg": "PSG_5",
+              "n": 254,
+              "rho": -0.10781173394424107
+            }
+          ],
+          "pooled": {
+            "rho_pooled": -0.15118499126386414,
+            "ci95": [
+              -0.23431575709773275,
+              -0.06585928790022373
+            ],
+            "p_raw": 0.0005477925522714616,
+            "tau2": 0.00747426092661248,
+            "Q": 18.359291945043363,
+            "method": "DerSimonian-Laird_Fisher_z",
+            "n_psg": 5,
+            "uncertainty_note": "Exploratory; 5 recordings limit random-effects inference.",
+            "I2_percent": 78.2126673949432
+          },
+          "t11_point_replay_absolute_error": 0.0
+        }
+      }
+    },
+    "M2": {
+      "variants": {
+        "Hman_positive": {
+          "per_psg": [
+            {
+              "psg": "PSG_1",
+              "n": 521,
+              "rho": -0.052659322018330915
+            },
+            {
+              "psg": "PSG_2",
+              "n": 449,
+              "rho": -0.1602386958205599
+            },
+            {
+              "psg": "PSG_3",
+              "n": 832,
+              "rho": -0.07679078636704857
+            },
+            {
+              "psg": "PSG_4",
+              "n": 449,
+              "rho": 0.04232056343635875
+            },
+            {
+              "psg": "PSG_5",
+              "n": 254,
+              "rho": -0.04703265678992595
+            }
+          ],
+          "pooled": {
+            "rho_pooled": -0.06053454125302041,
+            "ci95": [
+              -0.12243835933849083,
+              0.0018384592068030083
+            ],
+            "p_raw": 0.0571323349223414,
+            "tau2": 0.0028981737995937436,
+            "Q": 9.567871406210518,
+            "method": "DerSimonian-Laird_Fisher_z",
+            "n_psg": 5,
+            "uncertainty_note": "Exploratory; 5 recordings limit random-effects inference.",
+            "I2_percent": 58.19341805321929
+          },
+          "t11_point_replay_absolute_error": 0.0
+        },
+        "deltaH_over_Hman": {
+          "per_psg": [
+            {
+              "psg": "PSG_1",
+              "n": 521,
+              "rho": -0.07022726860659795
+            },
+            {
+              "psg": "PSG_2",
+              "n": 449,
+              "rho": -0.17355433875184212
+            },
+            {
+              "psg": "PSG_3",
+              "n": 832,
+              "rho": -0.06536575989926538
+            },
+            {
+              "psg": "PSG_4",
+              "n": 449,
+              "rho": 0.025392912881874317
+            },
+            {
+              "psg": "PSG_5",
+              "n": 254,
+              "rho": -0.03535343279055099
+            }
+          ],
+          "pooled": {
+            "rho_pooled": -0.0657396255823976,
+            "ci95": [
+              -0.1267118435376451,
+              -0.004272512717166866
+            ],
+            "p_raw": 0.03607968510488765,
+            "tau2": 0.002758973241557752,
+            "Q": 9.300444101841888,
+            "method": "DerSimonian-Laird_Fisher_z",
+            "n_psg": 5,
+            "uncertainty_note": "Exploratory; 5 recordings limit random-effects inference.",
+            "I2_percent": 56.991301101333136
+          },
+          "t11_point_replay_absolute_error": 0.0
+        }
+      }
+    },
+    "M3-main": {
+      "variants": {
+        "Hman_positive": {
+          "per_psg": [
+            {
+              "psg": "PSG_1",
+              "n": 521,
+              "rho": -0.10397242424641065
+            },
+            {
+              "psg": "PSG_2",
+              "n": 449,
+              "rho": 0.07124960401618666
+            },
+            {
+              "psg": "PSG_3",
+              "n": 832,
+              "rho": 0.20848932739711645
+            },
+            {
+              "psg": "PSG_4",
+              "n": 449,
+              "rho": 0.12184490357374517
+            },
+            {
+              "psg": "PSG_5",
+              "n": 254,
+              "rho": 0.20147274955591135
+            }
+          ],
+          "pooled": {
+            "rho_pooled": 0.09956436877382863,
+            "ci95": [
+              -0.019436880716562303,
+              0.21578403693514017
+            ],
+            "p_raw": 0.10085540011525415,
+            "tau2": 0.01625717713468171,
+            "Q": 35.23272721828561,
+            "method": "DerSimonian-Laird_Fisher_z",
+            "n_psg": 5,
+            "uncertainty_note": "Exploratory; 5 recordings limit random-effects inference.",
+            "I2_percent": 88.64691916916378
+          },
+          "t11_point_replay_absolute_error": 0.0
+        },
+        "deltaH_over_Hman": {
+          "per_psg": [
+            {
+              "psg": "PSG_1",
+              "n": 521,
+              "rho": -0.08616651909205134
+            },
+            {
+              "psg": "PSG_2",
+              "n": 449,
+              "rho": 0.07454283079081801
+            },
+            {
+              "psg": "PSG_3",
+              "n": 832,
+              "rho": 0.20617089597909147
+            },
+            {
+              "psg": "PSG_4",
+              "n": 449,
+              "rho": 0.11700818577995029
+            },
+            {
+              "psg": "PSG_5",
+              "n": 254,
+              "rho": 0.2063505050327296
+            }
+          ],
+          "pooled": {
+            "rho_pooled": 0.1031617255808152,
+            "ci95": [
+              -0.008771859311413695,
+              0.2125420513098635
+            ],
+            "p_raw": 0.07077763626932106,
+            "tau2": 0.014142317991545864,
+            "Q": 31.169732875820856,
+            "method": "DerSimonian-Laird_Fisher_z",
+            "n_psg": 5,
+            "uncertainty_note": "Exploratory; 5 recordings limit random-effects inference.",
+            "I2_percent": 87.16703792125566
+          },
+          "t11_point_replay_absolute_error": 0.0
+        }
+      }
+    },
+    "M3-F4": {
+      "variants": {
+        "Hman_positive": {
+          "per_psg": [
+            {
+              "psg": "PSG_1",
+              "n": 521,
+              "rho": -0.053798383163289935
+            },
+            {
+              "psg": "PSG_2",
+              "n": 449,
+              "rho": 0.02337560865074481
+            },
+            {
+              "psg": "PSG_3",
+              "n": 832,
+              "rho": 0.21790728816084304
+            },
+            {
+              "psg": "PSG_4",
+              "n": 449,
+              "rho": 0.04161621130330498
+            },
+            {
+              "psg": "PSG_5",
+              "n": 254,
+              "rho": 0.1720113131418994
+            }
+          ],
+          "pooled": {
+            "rho_pooled": 0.08068298692629101,
+            "ci95": [
+              -0.028999341015733003,
+              0.188445528790619
+            ],
+            "p_raw": 0.14915849500876113,
+            "tau2": 0.01344002989078568,
+            "Q": 29.82052123237399,
+            "method": "DerSimonian-Laird_Fisher_z",
+            "n_psg": 5,
+            "uncertainty_note": "Exploratory; 5 recordings limit random-effects inference.",
+            "I2_percent": 86.58641822914387
+          },
+          "t11_point_replay_absolute_error": 0.0
+        },
+        "deltaH_over_Hman": {
+          "per_psg": [
+            {
+              "psg": "PSG_1",
+              "n": 521,
+              "rho": -0.03327705500531665
+            },
+            {
+              "psg": "PSG_2",
+              "n": 449,
+              "rho": 0.02883448986211106
+            },
+            {
+              "psg": "PSG_3",
+              "n": 832,
+              "rho": 0.21420231056836928
+            },
+            {
+              "psg": "PSG_4",
+              "n": 449,
+              "rho": 0.026753264444718653
+            },
+            {
+              "psg": "PSG_5",
+              "n": 254,
+              "rho": 0.16240443935794194
+            }
+          ],
+          "pooled": {
+            "rho_pooled": 0.08040487471098823,
+            "ci95": [
+              -0.022413230341073762,
+              0.1815399165268893
+            ],
+            "p_raw": 0.12517560538281822,
+            "tau2": 0.011543219229961939,
+            "Q": 26.176434103135495,
+            "method": "DerSimonian-Laird_Fisher_z",
+            "n_psg": 5,
+            "uncertainty_note": "Exploratory; 5 recordings limit random-effects inference.",
+            "I2_percent": 84.71907982485335
+          },
+          "t11_point_replay_absolute_error": 0.0
+        }
+      }
+    }
+  },
+  "HB3_S4_analytic": {
+    "M1": {
+      "HB3": {
+        "per_psg": [
+          {
+            "psg": "SN1_SleepStages",
+            "rho": -0.03049862007684593,
+            "n": 898
+          },
+          {
+            "psg": "SN2_SleepStages",
+            "rho": 0.21443049390761978,
+            "n": 726
+          },
+          {
+            "psg": "SN3_SleepStages",
+            "rho": 0.06288875036905237,
+            "n": 1637
+          },
+          {
+            "psg": "SN4_SleepStages",
+            "rho": 0.12451627068715745,
+            "n": 962
+          },
+          {
+            "psg": "SN5_SleepStages",
+            "rho": 0.09337504309788153,
+            "n": 888
+          }
+        ],
+        "pooled": {
+          "rho_pooled": 0.09223395796144392,
+          "ci95": [
+            0.019926357903063106,
+            0.16358172526064696
+          ],
+          "p_raw": 0.012480239174732642,
+          "tau2": 0.005806390406000236,
+          "Q": 27.098632288987517,
+          "method": "DerSimonian-Laird_Fisher_z",
+          "n_psg": 5,
+          "uncertainty_note": "Exploratory; 5 recordings limit random-effects inference.",
+          "I2_percent": 85.23910743043093
+        }
+      },
+      "S4": {
+        "per_psg": [
+          {
+            "psg": "SN1_SleepStages",
+            "rho": -0.24951821530689292,
+            "n": 898
+          },
+          {
+            "psg": "SN2_SleepStages",
+            "rho": -0.0902109069149827,
+            "n": 726
+          },
+          {
+            "psg": "SN3_SleepStages",
+            "rho": -0.1308666431333294,
+            "n": 1637
+          },
+          {
+            "psg": "SN4_SleepStages",
+            "rho": -0.04769732644353444,
+            "n": 962
+          },
+          {
+            "psg": "SN5_SleepStages",
+            "rho": -0.08948137508302649,
+            "n": 888
+          }
+        ],
+        "pooled": {
+          "rho_pooled": -0.12253127930178866,
+          "ci95": [
+            -0.18758289255318525,
+            -0.056409504253907734
+          ],
+          "p_raw": 0.0002947692575548269,
+          "tau2": 0.004741187202047965,
+          "Q": 22.861105116216166,
+          "method": "DerSimonian-Laird_Fisher_z",
+          "n_psg": 5,
+          "uncertainty_note": "Exploratory; 5 recordings limit random-effects inference.",
+          "I2_percent": 82.50303307882231,
+          "method_detail": "Pearson residualized ranks adjusting for H_man rank within each PSG"
+        }
+      }
+    },
+    "M2": {
+      "HB3": {
+        "per_psg": [
+          {
+            "psg": "SN1_SleepStages",
+            "rho": 0.11108079506585393,
+            "n": 898
+          },
+          {
+            "psg": "SN2_SleepStages",
+            "rho": 0.24894732051795437,
+            "n": 726
+          },
+          {
+            "psg": "SN3_SleepStages",
+            "rho": 0.10048347682492006,
+            "n": 1637
+          },
+          {
+            "psg": "SN4_SleepStages",
+            "rho": 0.15113798246311552,
+            "n": 962
+          },
+          {
+            "psg": "SN5_SleepStages",
+            "rho": 0.131220329391614,
+            "n": 888
+          }
+        ],
+        "pooled": {
+          "rho_pooled": 0.1459547224713542,
+          "ci95": [
+            0.09659033472241078,
+            0.19460283562427141
+          ],
+          "p_raw": 8.941226318733743e-09,
+          "tau2": 0.002231675425333087,
+          "Q": 12.877916645919846,
+          "method": "DerSimonian-Laird_Fisher_z",
+          "n_psg": 5,
+          "uncertainty_note": "Exploratory; 5 recordings limit random-effects inference.",
+          "I2_percent": 68.93907524034695
+        }
+      },
+      "S4": {
+        "per_psg": [
+          {
+            "psg": "SN1_SleepStages",
+            "rho": -0.08788389512037592,
+            "n": 898
+          },
+          {
+            "psg": "SN2_SleepStages",
+            "rho": -0.11392287815891429,
+            "n": 726
+          },
+          {
+            "psg": "SN3_SleepStages",
+            "rho": -0.08932859046121092,
+            "n": 1637
+          },
+          {
+            "psg": "SN4_SleepStages",
+            "rho": -0.02667248015553758,
+            "n": 962
+          },
+          {
+            "psg": "SN5_SleepStages",
+            "rho": -0.06706929170584634,
+            "n": 888
+          }
+        ],
+        "pooled": {
+          "rho_pooled": -0.07696063562838486,
+          "ci95": [
+            -0.10418989409332484,
+            -0.049616088890651854
+          ],
+          "p_raw": 3.6954897173119174e-08,
+          "tau2": 0.0,
+          "Q": 3.8947803813009427,
+          "method": "DerSimonian-Laird_Fisher_z",
+          "n_psg": 5,
+          "uncertainty_note": "Exploratory; 5 recordings limit random-effects inference.",
+          "I2_percent": 0.0,
+          "method_detail": "Pearson residualized ranks adjusting for H_man rank within each PSG"
+        }
+      }
+    },
+    "M3-main": {
+      "HB3": {
+        "per_psg": [
+          {
+            "psg": "SN1_SleepStages",
+            "rho": 0.2001415422680572,
+            "n": 898
+          },
+          {
+            "psg": "SN2_SleepStages",
+            "rho": 0.15874615535050213,
+            "n": 726
+          },
+          {
+            "psg": "SN3_SleepStages",
+            "rho": 0.2517844490803289,
+            "n": 1637
+          },
+          {
+            "psg": "SN4_SleepStages",
+            "rho": 0.2501545386587644,
+            "n": 962
+          },
+          {
+            "psg": "SN5_SleepStages",
+            "rho": 0.19694622149283245,
+            "n": 888
+          }
+        ],
+        "pooled": {
+          "rho_pooled": 0.21645510644822788,
+          "ci95": [
+            0.18194031499468982,
+            0.2504371851943885
+          ],
+          "p_raw": 3.893567904108534e-33,
+          "tau2": 0.0006660213722786147,
+          "Q": 6.649526073715746,
+          "method": "DerSimonian-Laird_Fisher_z",
+          "n_psg": 5,
+          "uncertainty_note": "Exploratory; 5 recordings limit random-effects inference.",
+          "I2_percent": 39.845337011141226
+        }
+      },
+      "S4": {
+        "per_psg": [
+          {
+            "psg": "SN1_SleepStages",
+            "rho": -0.05916461045983158,
+            "n": 898
+          },
+          {
+            "psg": "SN2_SleepStages",
+            "rho": 0.008894011528064578,
+            "n": 726
+          },
+          {
+            "psg": "SN3_SleepStages",
+            "rho": 0.09162356729683477,
+            "n": 1637
+          },
+          {
+            "psg": "SN4_SleepStages",
+            "rho": -0.0041733934086478795,
+            "n": 962
+          },
+          {
+            "psg": "SN5_SleepStages",
+            "rho": 0.001439060641203588,
+            "n": 888
+          }
+        ],
+        "pooled": {
+          "rho_pooled": 0.010169454468717486,
+          "ci95": [
+            -0.04389847188662858,
+            0.06417798244109894
+          ],
+          "p_raw": 0.7125244980130783,
+          "tau2": 0.0027690744964765854,
+          "Q": 15.015765234943332,
+          "method": "DerSimonian-Laird_Fisher_z",
+          "n_psg": 5,
+          "uncertainty_note": "Exploratory; 5 recordings limit random-effects inference.",
+          "I2_percent": 73.36133099169957,
+          "method_detail": "Pearson residualized ranks adjusting for H_man rank within each PSG"
+        }
+      }
+    },
+    "M3-F4": {
+      "HB3": {
+        "per_psg": [
+          {
+            "psg": "SN1_SleepStages",
+            "rho": 0.14813952634066174,
+            "n": 898
+          },
+          {
+            "psg": "SN2_SleepStages",
+            "rho": 0.20187517235987137,
+            "n": 726
+          },
+          {
+            "psg": "SN3_SleepStages",
+            "rho": 0.2443008906505943,
+            "n": 1637
+          },
+          {
+            "psg": "SN4_SleepStages",
+            "rho": 0.2351230125189601,
+            "n": 962
+          },
+          {
+            "psg": "SN5_SleepStages",
+            "rho": 0.1748435738646074,
+            "n": 888
+          }
+        ],
+        "pooled": {
+          "rho_pooled": 0.20412179328463245,
+          "ci95": [
+            0.16679746925779357,
+            0.24086195258775836
+          ],
+          "p_raw": 8.982159816966447e-26,
+          "tau2": 0.0009234378046884505,
+          "Q": 7.673564607403273,
+          "method": "DerSimonian-Laird_Fisher_z",
+          "n_psg": 5,
+          "uncertainty_note": "Exploratory; 5 recordings limit random-effects inference.",
+          "I2_percent": 47.872987266688355
+        }
+      },
+      "S4": {
+        "per_psg": [
+          {
+            "psg": "SN1_SleepStages",
+            "rho": -0.023999306216940564,
+            "n": 898
+          },
+          {
+            "psg": "SN2_SleepStages",
+            "rho": -0.015311412411917885,
+            "n": 726
+          },
+          {
+            "psg": "SN3_SleepStages",
+            "rho": 0.09106617461572852,
+            "n": 1637
+          },
+          {
+            "psg": "SN4_SleepStages",
+            "rho": -0.05949098426467507,
+            "n": 962
+          },
+          {
+            "psg": "SN5_SleepStages",
+            "rho": -0.014467688318816448,
+            "n": 888
+          }
+        ],
+        "pooled": {
+          "rho_pooled": -0.0020835453873093916,
+          "ci95": [
+            -0.060340192675822926,
+            0.05618724782334702
+          ],
+          "p_raw": 0.9441847584425447,
+          "tau2": 0.0033860512404871555,
+          "Q": 17.470184925019606,
+          "method": "DerSimonian-Laird_Fisher_z",
+          "n_psg": 5,
+          "uncertainty_note": "Exploratory; 5 recordings limit random-effects inference.",
+          "I2_percent": 77.1038485444337,
+          "method_detail": "Pearson residualized ranks adjusting for H_man rank within each PSG"
+        }
+      }
+    }
+  },
+  "uncertainty_warning": "Five independent PSGs; DL CI descriptive, not proof of model mechanism."
+}

@@ -1,0 +1,20 @@
+{
+  "n_scorers": 12,
+  "method": "exact 12! scorer-label permutations, midrank ties",
+  "spearman": {
+    "man_auto": {
+      "rho": -0.6153846153846154,
+      "p_exact": 0.03727666462909519,
+      "permutations": 479001600,
+      "tail_permutations": 17855582,
+      "status": "EXACT_TWO_SIDED_ABSOLUTE_RANK_COVARIANCE"
+    },
+    "man_LOO": {
+      "rho": -0.16083916083916086,
+      "p_exact": 0.6191828294519267,
+      "permutations": 479001600,
+      "tail_permutations": 296589566,
+      "status": "EXACT_TWO_SIDED_ABSOLUTE_RANK_COVARIANCE"
+    }
+  }
+}

@@ -2,15 +2,19 @@ cff-version: 1.2.0
 message: 'If you use this code, please cite this repository and the article.'
 type: software
 title: "Computer-assisted sleep staging pulls scorers toward the algorithm: an epoch-level reanalysis of twelve technologists on a public multi-scorer dataset"
-version: "v1.0.0-submission"
-authors:
-  - given-names: 'Quoc Tuan'
-    family-names: 'Nguyen Diep'
-  - given-names: 'Hoang Nhut'
-    family-names: 'Huynh'
-  - given-names: 'Trung Nghia'
-    family-names: 'Tran'
-  - given-names: 'Congo Tak Shing'
-    family-names: 'Ching'
-date-released: '2026-11-16'
+version: "v1.1.0-submission"
+date-released: "2026-11-20"
 license: MIT
+authors:
+  - family-names: "Nguyen Diep"
+    given-names: "Quoc Tuan"
+    orcid: "https://orcid.org/0000-0002-5878-6152"
+    affiliation: "Graduate Institute of Biomedical Engineering, National Chung Hsing University, Taichung, Taiwan"
+  - family-names: "Huynh"
+    given-names: "Hoang Nhut"
+    orcid: "https://orcid.org/0000-0003-3056-3341"
+    affiliation: "Graduate Institute of Biomedical Engineering, National Chung Hsing University, Taichung, Taiwan"
+  - family-names: "Ching"
+    given-names: "Congo Tak Shing"
+    orcid: "https://orcid.org/0000-0001-9796-9827"
+    affiliation: "Graduate Institute of Biomedical Engineering, National Chung Hsing University, Taichung, Taiwan"

@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "kappa_manual_semi": {
+      "median": 0.8251416669422453,
+      "min": 0.7755247274228833,
+      "max": 0.894656628567684
+    },
+    "kappa_manual_auto": {
+      "median": 0.7914060380847057,
+      "min": 0.6657665293961108,
+      "max": 0.8271619303262776
+    },
+    "kappa_semi_auto": {
+      "median": 0.8416905274650697,
+      "min": 0.7913420082122697,
+      "max": 0.9400215652730521
+    }
+  },
+  "scorers": [
+    {
+      "scorer": 1,
+      "kappa_manual_semi": 0.8629180604526414,
+      "kappa_manual_auto": 0.791634634950497,
+      "kappa_semi_auto": 0.7977657426443087
+    },
+    {
+      "scorer": 2,
+      "kappa_manual_semi": 0.821728843982066,
+      "kappa_manual_auto": 0.7911774412189143,
+      "kappa_semi_auto": 0.9400215652730521
+    },
+    {
+      "scorer": 3,
+      "kappa_manual_semi": 0.8706452067491124,
+      "kappa_manual_auto": 0.8086182908390682,
+      "kappa_semi_auto": 0.829316717984082
+    },
+    {
+      "scorer": 4,
+      "kappa_manual_semi": 0.7892827429449754,
+      "kappa_manual_auto": 0.7696430826494316,
+      "kappa_semi_auto": 0.7913420082122697
+    },
+    {
+      "scorer": 5,
+      "kappa_manual_semi": 0.8182581092532379,
+      "kappa_manual_auto": 0.7979023147860883,
+      "kappa_semi_auto": 0.8381456213584491
+    },
+    {
+      "scorer": 6,
+      "kappa_manual_semi": 0.838976762741414,
+      "kappa_manual_auto": 0.7846293496009752,
+      "kappa_semi_auto": 0.7982556887517048
+    },
+    {
+      "scorer": 7,
+      "kappa_manual_semi": 0.7944429384389875,
+      "kappa_manual_auto": 0.7343891823394562,
+      "kappa_semi_auto": 0.9146330201991434
+    },
+    {
+      "scorer": 8,
+      "kappa_manual_semi": 0.894656628567684,
+      "kappa_manual_auto": 0.8271619303262776,
+      "kappa_semi_auto": 0.8452354335716902
+    },
+    {
+      "scorer": 9,
+      "kappa_manual_semi": 0.7755247274228833,
+      "kappa_manual_auto": 0.6657665293961108,
+      "kappa_semi_auto": 0.8343675541820387
+    },
+    {
+      "scorer": 10,
+      "kappa_manual_semi": 0.7915758544092525,
+      "kappa_manual_auto": 0.7579740860517337,
+      "kappa_semi_auto": 0.8524985616624096
+    },
+    {
+      "scorer": 11,
+      "kappa_manual_semi": 0.87252622079623,
+      "kappa_manual_auto": 0.8048840145381503,
+      "kappa_semi_auto": 0.8548421909344529
+    },
+    {
+      "scorer": 12,
+      "kappa_manual_semi": 0.8285544899024246,
+      "kappa_manual_auto": 0.7942002911731373,
+      "kappa_semi_auto": 0.8530354826628495
+    }
+  ],
+  "n_scorers": 12,
+  "kappa_reference": "T07 paired scorer-mask for auto κ; manual-vs-semi same paired epochs"
+}
