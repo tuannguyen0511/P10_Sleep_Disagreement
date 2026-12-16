@@ -1,0 +1,42 @@
+{
+  "analysis_plan/P10-T13_DIRECTIVE.md": {
+    "public_sha256": "f7d1b84ad41f59e8432b35ef9758e60c9f689addbf9ff22929f1a6bd9b69dcb6",
+    "source_machine_path_redacted": false,
+    "source_sha256": "f7d1b84ad41f59e8432b35ef9758e60c9f689addbf9ff22929f1a6bd9b69dcb6"
+  },
+  "analysis_plan/P10-T13_DIRECTOR_DECISION.md": {
+    "public_sha256": "797363fb6fe5b6f517908acb71e922e160e59d2a0ca39525996875bdf8ec3ce5",
+    "source_machine_path_redacted": false,
+    "source_sha256": "797363fb6fe5b6f517908acb71e922e160e59d2a0ca39525996875bdf8ec3ce5"
+  },
+  "analysis_plan/P10-T14B_DIRECTIVE.md": {
+    "public_sha256": "7bc930ee6b01b067d2318e74ff1ed8727455549f6717759d12584b30e6e6fe7d",
+    "source_machine_path_redacted": true,
+    "source_sha256": "f208f41488e1426eb7a956b94c9823a3aeec63221153db3ad0457102ab2675ee"
+  },
+  "analysis_plan/P10-T14B_DIRECTOR_DECISION.md": {
+    "public_sha256": "3572f037bef119ebc009a5a8a3d8c78fdd626f1af052c5d436e964787782e505",
+    "source_machine_path_redacted": false,
+    "source_sha256": "3572f037bef119ebc009a5a8a3d8c78fdd626f1af052c5d436e964787782e505"
+  },
+  "analysis_plan/P10-T14_DIRECTIVE.md": {
+    "public_sha256": "250e74a4981e0c8aa4e75d6a3d5d9cc99b335c1a1bbf349b62116e7321541749",
+    "source_machine_path_redacted": true,
+    "source_sha256": "615aed2dec0d9a60ce1b4ab2219115fe564bd91223d788b49b0f6d6d48bda674"
+  },
+  "analysis_plan/P10-T14_DIRECTOR_DECISION.md": {
+    "public_sha256": "aaa97964004633d4d533b7aad398adc165d3c90e39c7d708e779f1e875c848c5",
+    "source_machine_path_redacted": false,
+    "source_sha256": "aaa97964004633d4d533b7aad398adc165d3c90e39c7d708e779f1e875c848c5"
+  },
+  "analysis_plan/P10-T15_DIRECTIVE.md": {
+    "public_sha256": "fcca36333303c64e819faa77c4ff9daf1f48f85e808f2caee47366809ffc5318",
+    "source_machine_path_redacted": true,
+    "source_sha256": "4678a6b0983b29d7f81625cd6bd9d092d5cc184230fdc5a189a8294a7f6c0d11"
+  },
+  "analysis_plan/P10-T15_DIRECTOR_DECISION.md": {
+    "public_sha256": "69cf1229f4f920ddda6f9490510968258249e78af6a6ea921a5322ff3e94fcc7",
+    "source_machine_path_redacted": false,
+    "source_sha256": "69cf1229f4f920ddda6f9490510968258249e78af6a6ea921a5322ff3e94fcc7"
+  }
+}

@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: 'If you use this code, please cite this repository and the article.'
 type: software
-title: "Computer-assisted sleep staging pulls scorers toward the algorithm: an epoch-level reanalysis of twelve technologists on a public multi-scorer dataset"
-version: "v1.1.0-submission"
-date-released: "2026-11-20"
+title: "Scorer votes move toward the algorithm in computer-assisted sleep staging: an epoch-level reanalysis of twelve technologists on a public multi-scorer dataset"
+version: "v1.2.0"
+date-released: "2026-12-16"
 license: MIT
 authors:
   - family-names: "Nguyen Diep"

@@ -1,0 +1,170 @@
+{
+  "H1_original": {
+    "positive_count": 11,
+    "HL": 0.04424431274548826,
+    "CI95": [
+      0.015483684144284748,
+      0.08029100830693253
+    ],
+    "p_exact_two_sided": 0.00244140625
+  },
+  "H2_mask_scorer": {
+    "positive_count": 11,
+    "HL": 0.04220194688980067,
+    "CI95": [
+      0.013080016782226922,
+      0.07749333453875829
+    ],
+    "p_exact_two_sided": 0.00341796875,
+    "max_abs_delta_from_original": 0.0069098597781598325,
+    "sign_flip_count": 0,
+    "sign_flip_scorer_ids": [],
+    "ci_method": "exact_signed_rank_Walsh_inversion",
+    "p_method": "exhaustive_sign_flips_of_absolute_rank_ties",
+    "ci_warning": "Walsh inversion nominal coverage assumes continuous symmetric paired differences; ties/zeros require caution."
+  },
+  "H3_mask_global": {
+    "positive_count": 11,
+    "HL": 0.04394284478899124,
+    "CI95": [
+      0.015604584194856663,
+      0.07953079111043959
+    ],
+    "p_exact_two_sided": 0.00244140625,
+    "max_abs_delta_from_original": 0.006015949198512227,
+    "sign_flip_count": 0,
+    "sign_flip_scorer_ids": [],
+    "ci_method": "exact_signed_rank_Walsh_inversion",
+    "p_method": "exhaustive_sign_flips_of_absolute_rank_ties",
+    "ci_warning": "Walsh inversion nominal coverage assumes continuous symmetric paired differences; ties/zeros require caution.",
+    "n_global_epochs": 5000
+  },
+  "H4_raw_agreement": {
+    "positive_count": 10,
+    "HL": 0.032213135216836,
+    "CI95": [
+      0.009834177416626733,
+      0.05927682276229984
+    ],
+    "p_exact_two_sided": 0.0048828125,
+    "max_abs_delta_from_original": 0.0408457693542269,
+    "sign_flip_count": "<10",
+    "sign_flip_scorer_ids": [
+      6
+    ],
+    "ci_method": "exact_signed_rank_Walsh_inversion",
+    "p_method": "exhaustive_sign_flips_of_absolute_rank_ties",
+    "ci_warning": "Walsh inversion nominal coverage assumes continuous symmetric paired differences; ties/zeros require caution."
+  },
+  "H5_ceiling_descriptive": {
+    "manual_vs_LOO": {
+      "rho": 0.04895104895104895,
+      "p_descriptive_approximate": 0.8799185788786748,
+      "n_scorers": 12
+    },
+    "manual_vs_auto": {
+      "rho": -0.46153846153846156,
+      "p_descriptive_approximate": 0.13094806950717272,
+      "n_scorers": 12
+    }
+  },
+  "rows": [
+    {
+      "scorer": 1,
+      "n_mask_scorer": 5069,
+      "D_original": -0.01815908921538234,
+      "D_mask_scorer": -0.017556319862466307,
+      "D_mask_global": -0.016204842554255694,
+      "D_raw_agreement": -0.01361215229828372
+    },
+    {
+      "scorer": 2,
+      "n_mask_scorer": 5061,
+      "D_original": 0.14418503036983654,
+      "D_mask_scorer": 0.1372751705916767,
+      "D_mask_global": 0.13816908117132431,
+      "D_raw_agreement": 0.10333926101560964
+    },
+    {
+      "scorer": 3,
+      "n_mask_scorer": 5059,
+      "D_original": 0.02440642399257853,
+      "D_mask_scorer": 0.021268601077725546,
+      "D_mask_global": 0.02472751701445486,
+      "D_raw_agreement": 0.016011069381300702
+    },
+    {
+      "scorer": 4,
+      "n_mask_scorer": 5053,
+      "D_original": 0.0705052806467138,
+      "D_mask_scorer": 0.06758888218312786,
+      "D_mask_global": 0.07207093074172222,
+      "D_raw_agreement": 0.051454581436770175
+    },
+    {
+      "scorer": 5,
+      "n_mask_scorer": 5072,
+      "D_original": 0.039168265185148377,
+      "D_mask_scorer": 0.03857811176668424,
+      "D_mask_global": 0.03974715068206314,
+      "D_raw_agreement": 0.02878548895899047
+    },
+    {
+      "scorer": 6,
+      "n_mask_scorer": 5062,
+      "D_original": 0.0009717788115443105,
+      "D_mask_scorer": 0.00018413231373748395,
+      "D_mask_global": 0.002583696529554591,
+      "D_raw_agreement": -0.0005926511260370138
+    },
+    {
+      "scorer": 7,
+      "n_mask_scorer": 5063,
+      "D_original": 0.11717693931143314,
+      "D_mask_scorer": 0.11269481903329803,
+      "D_mask_global": 0.11247935038823031,
+      "D_raw_agreement": 0.08670748568042663
+    },
+    {
+      "scorer": 8,
+      "n_mask_scorer": 5071,
+      "D_original": 0.011305552558194099,
+      "D_mask_scorer": 0.008862703138650785,
+      "D_mask_global": 0.010045972270476211,
+      "D_raw_agreement": 0.006704791954249556
+    },
+    {
+      "scorer": 9,
+      "n_mask_scorer": 5066,
+      "D_original": 0.04340507730243193,
+      "D_mask_scorer": 0.04248784032431685,
+      "D_mask_global": 0.042859764808604095,
+      "D_raw_agreement": 0.03257007500986975
+    },
+    {
+      "scorer": 10,
+      "n_mask_scorer": 5061,
+      "D_original": 0.080066394397312,
+      "D_mask_scorer": 0.07749333453875829,
+      "D_mask_global": 0.08321816557359984,
+      "D_raw_agreement": 0.05927682276229984
+    },
+    {
+      "scorer": 11,
+      "n_mask_scorer": 5048,
+      "D_original": 0.047558401135437856,
+      "D_mask_scorer": 0.04371635342692015,
+      "D_mask_global": 0.04658223183264887,
+      "D_raw_agreement": 0.033280507131537185
+    },
+    {
+      "scorer": 12,
+      "n_mask_scorer": 5058,
+      "D_original": 0.019661815730375398,
+      "D_mask_scorer": 0.016243224727441108,
+      "D_mask_global": 0.021163196119237115,
+      "D_raw_agreement": 0.01225780941083432
+    }
+  ],
+  "n_global": 5000
+}

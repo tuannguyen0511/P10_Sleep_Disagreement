@@ -1,0 +1,419 @@
+{
+  "convention_H4": "Recompute T07 S7 mask under T14b Y2 paired exclusion; n=479",
+  "models": {
+    "H1": {
+      "GLMM": {
+        "MAP": {
+          "CI95": [
+            null,
+            null
+          ],
+          "converged": false,
+          "estimate": null,
+          "marginal_effect": null,
+          "n_epochs": 494,
+          "n_long_rows": 11856,
+          "post_hoc": true,
+          "reason": "RuntimeError:T15_GLMM_BAD_ESTIMATE",
+          "scale": "log_odds",
+          "status": "NOT_RUN",
+          "wall_time_s": 26.349
+        },
+        "VB": {
+          "CI95": [
+            1.0304200800458336,
+            1.1432597199938048
+          ],
+          "OR_CI95": [
+            2.802242753746099,
+            3.1369773847748914
+          ],
+          "converged": true,
+          "estimate": 1.0868399000198192,
+          "fit_method": "vb",
+          "marginal_effect": 0.21291105974381047,
+          "marginal_method": "empirical paired standardization; posterior mean fixed and random effects",
+          "n_ame_pairs": 5928,
+          "n_epochs": 494,
+          "n_long_rows": 11856,
+          "odds_ratio": 2.964889904389508,
+          "optimizer_iterations": 133,
+          "optimizer_message": "Optimization terminated successfully.",
+          "post_hoc": true,
+          "posterior_SD": 0.028785622435706967,
+          "scale": "log_odds",
+          "status": "PASS",
+          "variance_component_SDs": {
+            "epoch_intercept": 0.7272980507963235,
+            "scorer_intercept": 0.3010086366600611,
+            "scorer_session": 0.7889479871796639
+          },
+          "wall_time_s": 22.405
+        },
+        "post_hoc": true,
+        "scenario": "H1",
+        "wall_time_s": 48.764
+      },
+      "LMM": {
+        "CI95": [
+          0.12841044663587747,
+          0.31473682863642644
+        ],
+        "converged": true,
+        "estimate": 0.22157363763615195,
+        "marginal_effect": 0.22157363763615195,
+        "n_cells": 60,
+        "n_epochs": 494,
+        "n_long_rows": 11856,
+        "post_hoc": true,
+        "recording_means": {
+          "SN1_SleepStages": 0.18666666666666662,
+          "SN2_SleepStages": 0.20114942528735627,
+          "SN3_SleepStages": 0.18565400843881852,
+          "SN4_SleepStages": 0.25897435897435894,
+          "SN5_SleepStages": 0.27542372881355937
+        },
+        "residual_scale": 3.6222585152153983,
+        "scale": "probability_difference",
+        "scorer_random_intercept_SD": 0.1366944013605482,
+        "status": "PASS",
+        "wald_CI_caveat": "Wald normal CI; inspect convergence",
+        "wall_time_s": 0.228,
+        "warnings": [],
+        "weighting": "sqrt(n_paired) applied to y,X,Z at construction"
+      }
+    },
+    "H3": {
+      "GLMM": {
+        "MAP": {
+          "CI95": [
+            -2.825688390668276,
+            4.7388477570094345
+          ],
+          "OR_CI95": [
+            0.059267843352949275,
+            114.3024216093032
+          ],
+          "converged": false,
+          "estimate": 0.9565796831705795,
+          "fit_method": "map",
+          "marginal_effect": -0.059024029823828685,
+          "marginal_method": "empirical paired standardization; posterior mean fixed and random effects",
+          "n_ame_pairs": 7116,
+          "n_epochs": 593,
+          "n_long_rows": 14232,
+          "odds_ratio": 2.602778903173097,
+          "optimizer_iterations": 692,
+          "optimizer_message": "Desired error not necessarily achieved due to precision loss.",
+          "post_hoc": true,
+          "posterior_SD": 1.9297286091014567,
+          "scale": "log_odds",
+          "status": "NONCONVERGED",
+          "variance_component_SDs": {
+            "epoch_intercept": 9.225936998498153e-09,
+            "scorer_intercept": 89.14741655736314,
+            "scorer_session": 22.163956493995315
+          },
+          "wall_time_s": 30.458
+        },
+        "VB": {
+          "CI95": [
+            -1.072111018561284,
+            -0.8775858079209422
+          ],
+          "OR_CI95": [
+            0.34228518382569956,
+            0.4157854870192666
+          ],
+          "converged": true,
+          "estimate": -0.9748484132411132,
+          "fit_method": "vb",
+          "marginal_effect": -0.07087872603617563,
+          "marginal_method": "empirical paired standardization; posterior mean fixed and random effects",
+          "n_ame_pairs": 7116,
+          "n_epochs": 593,
+          "n_long_rows": 14232,
+          "odds_ratio": 0.3772495352633953,
+          "optimizer_iterations": 165,
+          "optimizer_message": "Optimization terminated successfully.",
+          "post_hoc": true,
+          "posterior_SD": 0.049623778224577045,
+          "scale": "log_odds",
+          "status": "PASS",
+          "variance_component_SDs": {
+            "epoch_intercept": 1.1481260989900588,
+            "scorer_intercept": 0.7572323997512056,
+            "scorer_session": 0.7823279265060428
+          },
+          "wall_time_s": 42.291
+        },
+        "post_hoc": true,
+        "scenario": "H3",
+        "wall_time_s": 72.764
+      },
+      "LMM": {
+        "CI95": [
+          -0.11145763481951086,
+          -0.037487825802009836
+        ],
+        "converged": true,
+        "estimate": -0.07447273031076035,
+        "marginal_effect": -0.07447273031076035,
+        "n_cells": 60,
+        "n_epochs": 593,
+        "n_long_rows": 14232,
+        "post_hoc": true,
+        "recording_means": {
+          "SN1_SleepStages": -0.038961038961039,
+          "SN2_SleepStages": -0.10091743119266054,
+          "SN3_SleepStages": -0.056634304207119734,
+          "SN4_SleepStages": -0.098,
+          "SN5_SleepStages": -0.07785087719298243
+        },
+        "residual_scale": 0.5676759138760122,
+        "scale": "probability_difference",
+        "scorer_random_intercept_SD": 0.0563824005055879,
+        "status": "PASS",
+        "wald_CI_caveat": "Wald normal CI; inspect convergence",
+        "wall_time_s": 0.269,
+        "warnings": [
+          "The MLE may be on the boundary of the parameter space."
+        ],
+        "weighting": "sqrt(n_paired) applied to y,X,Z at construction"
+      }
+    },
+    "H4": {
+      "GLMM": {
+        "MAP": {
+          "CI95": [
+            0.5506863466205183,
+            1.306599711047669
+          ],
+          "OR_CI95": [
+            1.734443038555335,
+            3.6935930517429783
+          ],
+          "converged": false,
+          "estimate": 0.9286430288340937,
+          "fit_method": "map",
+          "marginal_effect": 0.14501022556428214,
+          "marginal_method": "empirical paired standardization; posterior mean fixed and random effects",
+          "n_ame_pairs": 5638,
+          "n_epochs": 479,
+          "n_long_rows": 11276,
+          "odds_ratio": 2.5310722541744957,
+          "optimizer_iterations": 698,
+          "optimizer_message": "Desired error not necessarily achieved due to precision loss.",
+          "post_hoc": true,
+          "posterior_SD": 0.19283504194570172,
+          "scale": "log_odds",
+          "status": "NONCONVERGED",
+          "variance_component_SDs": {
+            "epoch_intercept": 8.989540704979553e-09,
+            "scorer_intercept": 20512.368826503032,
+            "scorer_session": 0.6271827785981448
+          },
+          "wall_time_s": 20.642
+        },
+        "VB": {
+          "CI95": [
+            0.9681724647086913,
+            1.084730979777395
+          ],
+          "OR_CI95": [
+            2.633127925291717,
+            2.9586437766611775
+          ],
+          "converged": true,
+          "estimate": 1.0264517222430432,
+          "fit_method": "vb",
+          "marginal_effect": 0.20041640550575243,
+          "marginal_method": "empirical paired standardization; posterior mean fixed and random effects",
+          "n_ame_pairs": 5638,
+          "n_epochs": 479,
+          "n_long_rows": 11276,
+          "odds_ratio": 2.7911444873594586,
+          "optimizer_iterations": 121,
+          "optimizer_message": "Optimization terminated successfully.",
+          "post_hoc": true,
+          "posterior_SD": 0.02973431506854685,
+          "scale": "log_odds",
+          "status": "PASS",
+          "variance_component_SDs": {
+            "epoch_intercept": 0.7376872655427007,
+            "scorer_intercept": 0.2858282359136505,
+            "scorer_session": 0.8046449847135516
+          },
+          "wall_time_s": 20.093
+        },
+        "post_hoc": true,
+        "scenario": "H4",
+        "wall_time_s": 40.748
+      },
+      "LMM": {
+        "CI95": [
+          0.11342077464723034,
+          0.30140877470968974
+        ],
+        "converged": true,
+        "estimate": 0.20741477467846003,
+        "marginal_effect": 0.20741477467846003,
+        "n_cells": 59,
+        "n_epochs": 479,
+        "n_long_rows": 11276,
+        "post_hoc": true,
+        "recording_means": {
+          "SN1_SleepStages": 0.11587235187820742,
+          "SN2_SleepStages": 0.20114942528735621,
+          "SN3_SleepStages": 0.18565400843881844,
+          "SN4_SleepStages": 0.25897435897435883,
+          "SN5_SleepStages": 0.2754237288135592
+        },
+        "residual_scale": 2.0169732279725,
+        "scale": "probability_difference",
+        "scorer_random_intercept_SD": 0.1507787939693606,
+        "status": "PASS",
+        "wald_CI_caveat": "Wald normal CI; inspect convergence",
+        "wall_time_s": 0.193,
+        "warnings": [],
+        "weighting": "sqrt(n_paired) applied to y,X,Z at construction"
+      }
+    }
+  },
+  "post_hoc": true,
+  "rows": [
+    {
+      "ci_high": 1.1432597199938048,
+      "ci_low": 1.0304200800458336,
+      "converged": true,
+      "epoch_intercept_SD": 0.7272980507963235,
+      "estimate": 1.0868399000198192,
+      "fit_map_ci_high": null,
+      "fit_map_ci_low": null,
+      "fit_map_converged": false,
+      "fit_map_estimate": null,
+      "fit_map_status": "NOT_RUN",
+      "fit_vb_status": "PASS",
+      "marginal_effect": 0.21291105974381047,
+      "model": "H1",
+      "n_epochs": 494,
+      "n_rows": 11856,
+      "odds_ratio": 2.964889904389508,
+      "post_hoc": true,
+      "reason": "MAP_NOT_RUN_RAW_DIAGNOSTICS_IN_DETAILS",
+      "scale": "log_odds",
+      "scenario": "H1",
+      "scorer_intercept_SD": 0.3010086366600611,
+      "scorer_session_SD": 0.7889479871796639,
+      "status": "PASS",
+      "wall_time_sec": 48.764
+    },
+    {
+      "ci_high": 0.31473682863642644,
+      "ci_low": 0.12841044663587747,
+      "converged": true,
+      "estimate": 0.22157363763615195,
+      "marginal_effect": 0.22157363763615195,
+      "model": "H2",
+      "n_cells": 60,
+      "n_epochs": 494,
+      "n_rows": 11856,
+      "post_hoc": true,
+      "reason": "",
+      "scale": "probability_difference",
+      "scenario": "H1",
+      "scorer_intercept_SD": 0.1366944013605482,
+      "status": "PASS",
+      "wall_time_sec": 0.228
+    },
+    {
+      "ci_high": -0.8775858079209422,
+      "ci_low": -1.072111018561284,
+      "converged": true,
+      "epoch_intercept_SD": 1.1481260989900588,
+      "estimate": -0.9748484132411132,
+      "fit_map_ci_high": null,
+      "fit_map_ci_low": null,
+      "fit_map_converged": false,
+      "fit_map_estimate": null,
+      "fit_map_status": "NONCONVERGED",
+      "fit_vb_status": "PASS",
+      "marginal_effect": -0.07087872603617563,
+      "model": "H3-GLMM",
+      "n_epochs": 593,
+      "n_rows": 14232,
+      "odds_ratio": 0.3772495352633953,
+      "post_hoc": true,
+      "reason": "MAP_NONCONVERGED_RAW_DIAGNOSTICS_IN_DETAILS",
+      "scale": "log_odds",
+      "scenario": "H3",
+      "scorer_intercept_SD": 0.7572323997512056,
+      "scorer_session_SD": 0.7823279265060428,
+      "status": "PASS",
+      "wall_time_sec": 72.764
+    },
+    {
+      "ci_high": -0.037487825802009836,
+      "ci_low": -0.11145763481951086,
+      "converged": true,
+      "estimate": -0.07447273031076035,
+      "marginal_effect": -0.07447273031076035,
+      "model": "H3-LMM",
+      "n_cells": 60,
+      "n_epochs": 593,
+      "n_rows": 14232,
+      "post_hoc": true,
+      "reason": "",
+      "scale": "probability_difference",
+      "scenario": "H3",
+      "scorer_intercept_SD": 0.0563824005055879,
+      "status": "PASS",
+      "wall_time_sec": 0.269
+    },
+    {
+      "ci_high": 1.084730979777395,
+      "ci_low": 0.9681724647086913,
+      "converged": true,
+      "epoch_intercept_SD": 0.7376872655427007,
+      "estimate": 1.0264517222430432,
+      "fit_map_ci_high": null,
+      "fit_map_ci_low": null,
+      "fit_map_converged": false,
+      "fit_map_estimate": null,
+      "fit_map_status": "NONCONVERGED",
+      "fit_vb_status": "PASS",
+      "marginal_effect": 0.20041640550575243,
+      "model": "H4-GLMM",
+      "n_epochs": 479,
+      "n_rows": 11276,
+      "odds_ratio": 2.7911444873594586,
+      "post_hoc": true,
+      "reason": "MAP_NONCONVERGED_RAW_DIAGNOSTICS_IN_DETAILS",
+      "scale": "log_odds",
+      "scenario": "H4",
+      "scorer_intercept_SD": 0.2858282359136505,
+      "scorer_session_SD": 0.8046449847135516,
+      "status": "PASS",
+      "wall_time_sec": 40.748
+    },
+    {
+      "ci_high": 0.30140877470968974,
+      "ci_low": 0.11342077464723034,
+      "converged": true,
+      "estimate": 0.20741477467846003,
+      "marginal_effect": 0.20741477467846003,
+      "model": "H4-LMM",
+      "n_cells": 59,
+      "n_epochs": 479,
+      "n_rows": 11276,
+      "post_hoc": true,
+      "reason": "",
+      "scale": "probability_difference",
+      "scenario": "H4",
+      "scorer_intercept_SD": 0.1507787939693606,
+      "status": "PASS",
+      "wall_time_sec": 0.193
+    }
+  ],
+  "task": "P10-T15"
+}

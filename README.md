@@ -1,6 +1,6 @@
-# Computer-assisted sleep staging pulls scorers toward the algorithm: an epoch-level reanalysis of twelve technologists on a public multi-scorer dataset
+# Scorer votes move toward the algorithm in computer-assisted sleep staging: an epoch-level reanalysis of twelve technologists on a public multi-scorer dataset
 
-Version: `v1.1.0-submission`. This repository contains analysis code, trained model weights,
+Version: `v1.2.0`. This repository contains analysis code, trained model weights,
 protocol snapshots and **aggregate** results for P10 Sleep Disagreement.
 Paper DOI: **to be inserted after publication**. Do not cite a provisional DOI.
 
@@ -86,7 +86,7 @@ modification times do not establish prospective preregistration.
 Machine-specific file paths in the **public copies only** of the analysis plan were replaced with neutral placeholders. The original frozen files remain untouched. `analysis_plan/preregistration_hashes.txt` records original-source SHA256 and timestamps; `analysis_plan/PUBLIC_REDACTION_PROVENANCE.json` records both original and redacted-copy SHA256. Therefore, hashes of redacted public plans intentionally differ from their original-source hashes. This is a retrospective public deposit and is not evidence of prospective preregistration.
 
 
-## Authors and software citation (v1.1.0-submission)
+## Authors and software citation (v1.2.0)
 
 1. Quoc Tuan Nguyen Diep (ORCID: 0000-0002-5878-6152)
 2. Hoang Nhut Huynh (ORCID: 0000-0003-3056-3341)
@@ -94,8 +94,8 @@ Machine-specific file paths in the **public copies only** of the analysis plan w
 
 All three authors are affiliated with the Graduate Institute of Biomedical
 Engineering, National Chung Hsing University, Taichung, Taiwan.
-Cite the version-specific Zenodo record for `v1.1.0-submission` after its DOI
-has been issued. The prior v1.0.0 DOI must not be reused for this version.
+The manuscript cites the Zenodo concept DOI `10.5281/zenodo.24274546`.
+The v1.2.0 version DOI is recorded separately after publication.
 
 ## T12 (post hoc analyses X1–X6)
 
@@ -136,3 +136,47 @@ reference and is not modified.
 
 - v1.1.0-submission: adds T12 post hoc analyses; author list updated.
 - v1.0.0-submission: original frozen public release with T01–T11 analyses.
+
+## Post hoc analyses T13–T15 (v1.2.0)
+
+All analyses are **POST HOC**. The archive provides code, plans and aggregate
+outputs. It does **not** redistribute EDF, annotation TXT, cached per-epoch
+NPZ or other subject-level data. Independent recalculation requires lawful
+access to the source datasets and re-creation of the frozen local workspace.
+The 12-scorer setting, exclusion masks, and original frozen source definitions
+are preserved in the archived source modules.
+
+Run order on a reconstructed private workspace (`<workspace>`):
+
+1. Recreate the earlier frozen T01–T12 inputs from the providers.
+2. `python -B -I runners/run_t13.py --root <workspace> --preflight-only`,
+   followed by `--run --preflight-reviewed` only when T13 outputs do not exist.
+3. T14: `python -B -I runners/run_t14.py --root <workspace> --raw <PSG-IPA-Sleep_stages> --preflight-only`;
+   then the reviewed `--run` mode.
+4. T14b: `python -B -I runners/run_t14b.py --root <workspace> --raw <PSG-IPA-Sleep_stages> --preflight-only`;
+   then reviewed `--run`.
+5. T15: `python -B -I runners/run_t15.py --root <workspace> --preflight-only`;
+   then reviewed `--run`. For already-released frozen workspaces, do not
+   overwrite completed T13–T15 reports.
+
+| Release script | Manuscript v1.7 item |
+|---|---|
+| T13 (`run_t13.py`) | Supplementary Table S4 |
+| T14 X1 (`run_t14.py`) | Table S5; Table 1 row Plac. |
+| T14 X2 | Table 1 HA3 recording/scorer rows; Supplementary Table S4 scorer columns |
+| T14 X3 | Supplementary Table S6 |
+| T14 X4 | Table 3 and Supplementary Table S2, lights-off/on time in bed |
+| T14 X5 | Clinical-classification flip counts |
+| T14 X6 | Table 1 HB4 sensitivity (F4-M1) |
+| T14b (`run_t14b.py`) | Supplementary Table S7 and Table 1 unedited-scoring exclusion row |
+| T15 (`run_t15.py`) | Hierarchical GLMM/LMM models |
+
+T14 X4 recomputes sleep efficiency with a lights-off/on time-in-bed
+denominator. This supersedes the initial T11 E6 descriptive SE denominator.
+T15 VB converged for GLMMs; MAP optimizations were unsuccessful and must not
+be reported as converged evidence. The recorded G4 criterion uses registry
+reporting-precision agreement plus raw numerical tolerance, not byte equality
+of optimizer diagnostics. The public release can regenerate the manuscript
+results only after independently rebuilding protected inputs.
+
+**Changelog:** v1.2.0: adds post hoc analyses T13–T15 (mask sensitivity, placebo, recording/scorer inference, vote flow, time-in-bed hypnogram parameters, unedited-scoring sensitivity, hierarchical models).

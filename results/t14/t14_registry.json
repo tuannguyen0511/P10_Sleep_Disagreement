@@ -1,0 +1,920 @@
+{
+  "B": 10000,
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "R": 2000,
+  "T11_E6_replayed": true,
+  "X1_headline": {
+    "L7": {
+      "CI95": [
+        -0.0891964725588728,
+        -0.021901483050847454
+      ],
+      "CI95_block20": null,
+      "CI95_block40": null,
+      "delta_share_auto": 0.17250530785562634,
+      "delta_share_label": -0.05467091295116773,
+      "delta_share_majority": -0.11518046709129513,
+      "f_man_label": 0.15764331210191082,
+      "n_epochs": 157,
+      "same_sign_recordings": "<10"
+    },
+    "M1_P": {
+      "CI95": [
+        -0.04137131615421089,
+        -0.010688915790956622
+      ],
+      "CI95_block20": null,
+      "CI95_block40": null,
+      "delta_share_auto": 0.07005813953488373,
+      "delta_share_label": -0.021608527131782948,
+      "delta_share_majority": 0.02965116279069767,
+      "f_man_label": 0.08139534883720931,
+      "n_epochs": 860,
+      "same_sign_recordings": "<10"
+    },
+    "M1_P7": {
+      "CI95": [
+        -0.03976198131362484,
+        -0.009290038525041278
+      ],
+      "CI95_block20": [
+        -0.041203359431537794,
+        -0.009045139474404086
+      ],
+      "CI95_block40": [
+        -0.04206409331409332,
+        -0.008727590224595426
+      ],
+      "delta_share_auto": 0.06224406224406225,
+      "delta_share_label": -0.020679770679770684,
+      "delta_share_majority": 0.032043407043407045,
+      "f_man_label": 0.07391482391482392,
+      "n_epochs": 814,
+      "same_sign_recordings": "<10"
+    },
+    "M1_Q7": {
+      "CI95": [
+        -0.04155559930008749,
+        -0.011072693535054738
+      ],
+      "CI95_block20": null,
+      "CI95_block40": null,
+      "delta_share_auto": 0.05098831985624438,
+      "delta_share_label": -0.0224618149146451,
+      "delta_share_majority": 0.05098831985624438,
+      "f_man_label": 0.07726864330637914,
+      "n_epochs": 742,
+      "same_sign_recordings": "<10"
+    },
+    "M2_P": {
+      "CI95": [
+        -0.057403118676871645,
+        -0.02276745274473096
+      ],
+      "CI95_block20": null,
+      "CI95_block40": null,
+      "delta_share_auto": 0.08240431066518024,
+      "delta_share_label": -0.03335191378669639,
+      "delta_share_majority": 0.03409513192121888,
+      "f_man_label": 0.09002229654403568,
+      "n_epochs": 897,
+      "same_sign_recordings": "<10"
+    },
+    "M2_P7": {
+      "CI95": [
+        -0.053838005847923594,
+        -0.019675813337656726
+      ],
+      "CI95_block20": [
+        -0.054317052562550434,
+        -0.01939016573627497
+      ],
+      "CI95_block40": [
+        -0.055935452758019616,
+        -0.019106239661198485
+      ],
+      "delta_share_auto": 0.07326224328593998,
+      "delta_share_label": -0.030312006319115327,
+      "delta_share_majority": 0.03347156398104265,
+      "f_man_label": 0.08244470774091626,
+      "n_epochs": 844,
+      "same_sign_recordings": "<10"
+    },
+    "M2_Q7": {
+      "CI95": [
+        -0.0565966714718021,
+        -0.023326237980625473
+      ],
+      "CI95_block20": null,
+      "CI95_block40": null,
+      "delta_share_auto": 0.059,
+      "delta_share_label": -0.034111111111111106,
+      "delta_share_majority": 0.059,
+      "f_man_label": 0.08555555555555554,
+      "n_epochs": 750,
+      "same_sign_recordings": "<10"
+    },
+    "M3_F4_P": {
+      "CI95": [
+        -0.09253714364035089,
+        -0.04932795523798604
+      ],
+      "CI95_block20": null,
+      "CI95_block40": null,
+      "delta_share_auto": 0.09663442160419186,
+      "delta_share_label": -0.06519548569125354,
+      "delta_share_majority": 0.07043530834340991,
+      "f_man_label": 0.13119709794437726,
+      "n_epochs": 827,
+      "same_sign_recordings": "<10"
+    },
+    "M3_F4_P7": {
+      "CI95": [
+        -0.09068139166036092,
+        -0.04805346666274233
+      ],
+      "CI95_block20": [
+        -0.09201055882453413,
+        -0.047594844079130075
+      ],
+      "CI95_block40": [
+        -0.09144404928702177,
+        -0.04761842039239301
+      ],
+      "delta_share_auto": 0.09242618741976893,
+      "delta_share_label": -0.06343602909713308,
+      "delta_share_majority": 0.07156611039794608,
+      "f_man_label": 0.1235558408215661,
+      "n_epochs": 779,
+      "same_sign_recordings": "<10"
+    },
+    "M3_F4_Q7": {
+      "CI95": [
+        -0.09402600882225702,
+        -0.051466887207866595
+      ],
+      "CI95_block20": null,
+      "CI95_block40": null,
+      "delta_share_auto": 0.0863013698630137,
+      "delta_share_label": -0.06700913242009132,
+      "delta_share_majority": 0.0863013698630137,
+      "f_man_label": 0.12511415525114156,
+      "n_epochs": 730,
+      "same_sign_recordings": "<10"
+    },
+    "M3_main_P": {
+      "CI95": [
+        -0.09981346738529574,
+        -0.05314623959855175
+      ],
+      "CI95_block20": null,
+      "CI95_block40": null,
+      "delta_share_auto": 0.11037441497659907,
+      "delta_share_label": -0.07514300572022882,
+      "delta_share_majority": 0.08086323452938117,
+      "f_man_label": 0.15327613104524182,
+      "n_epochs": 641,
+      "same_sign_recordings": "<10"
+    },
+    "M3_main_P7": {
+      "CI95": [
+        -0.09943244499475405,
+        -0.05223393693437124
+      ],
+      "CI95_block20": [
+        -0.10088694979961305,
+        -0.05173875562218891
+      ],
+      "CI95_block40": [
+        -0.101043544906969,
+        -0.051811080270457374
+      ],
+      "delta_share_auto": 0.10567734682405847,
+      "delta_share_label": -0.07391793142214728,
+      "delta_share_majority": 0.08403597526700393,
+      "f_man_label": 0.1447442383361439,
+      "n_epochs": 593,
+      "same_sign_recordings": "<10"
+    },
+    "M3_main_Q7": {
+      "CI95": [
+        -0.10439332759800928,
+        -0.057447550249644645
+      ],
+      "CI95_block20": null,
+      "CI95_block40": null,
+      "delta_share_auto": 0.10057471264367816,
+      "delta_share_label": -0.07879612825166366,
+      "delta_share_majority": 0.10057471264367816,
+      "f_man_label": 0.1482153660012099,
+      "n_epochs": 551,
+      "same_sign_recordings": "<10"
+    }
+  },
+  "X1_primary_null": {
+    "R": 2000,
+    "mean": 0.025185318705966048,
+    "mean_null_set_n": 596.1065,
+    "method": "two_independent_manual_scorer_column_bootstraps",
+    "observed": -0.07391793142214728,
+    "position_cdf": 0.0004997501249375312,
+    "post_hoc": true,
+    "q2p5": -0.036913292141568924,
+    "q97p5": 0.10036329684320788,
+    "seed": 42,
+    "valid_null_draws": 2000
+  },
+  "X2_glmm_headline": {
+    "reason": "TIMEOUT_OVER_1800_SECONDS",
+    "status": "NOT_RUN",
+    "time_limit_seconds": 1800
+  },
+  "X2_mixed_headline": {
+    "SE": 0.12906307006056883,
+    "converged": false,
+    "intercept": 0.22102867688653635,
+    "method": "MixedLM crossed scorer/recording VC; REML; post hoc",
+    "n_cells": 60,
+    "residual_scale": 3.1895674254699022,
+    "status": "NONCONVERGED",
+    "variance_components": {
+      "recording": 0.0695514454814372,
+      "scorer": 0.025584920672099658
+    },
+    "wald_CI95": [
+      -0.031934940432178566,
+      0.47399229420525124
+    ],
+    "weight": "sqrt(n) applied at construction to y, X and variance-component design"
+  },
+  "X2_recording_headline": {
+    "HA1": {
+      "CI95_t_df4": [
+        -0.15492891241328594,
+        -0.023612164031130187
+      ],
+      "mean": -0.08927053822220805,
+      "sign_test": {
+        "negative": "<10",
+        "p_negative": 0.03125,
+        "p_positive": 1.0,
+        "p_two_sided": 0.0625,
+        "positive": 0,
+        "zero": 0
+      }
+    },
+    "HA2": {
+      "CI95_t_df4": [
+        0.15001254794014904,
+        0.18361003757940345
+      ],
+      "mean": 0.16681129275977624,
+      "sign_test": {
+        "negative": 0,
+        "p_negative": 1.0,
+        "p_positive": 0.03125,
+        "p_two_sided": 0.0625,
+        "positive": "<10",
+        "zero": 0
+      }
+    },
+    "delta_f_S7": {
+      "CI95_t_df4": [
+        0.1688047031443584,
+        0.27434257212794555
+      ],
+      "mean": 0.22157363763615195,
+      "sign_test": {
+        "negative": 0,
+        "p_negative": 1.0,
+        "p_positive": 0.03125,
+        "p_two_sided": 0.0625,
+        "positive": "<10",
+        "zero": 0
+      }
+    },
+    "delta_g_S7": {
+      "CI95_t_df4": [
+        -0.2757551300169669,
+        -0.14225669581195904
+      ],
+      "mean": -0.20900591291446297,
+      "sign_test": {
+        "negative": "<10",
+        "p_negative": 0.03125,
+        "p_positive": 1.0,
+        "p_two_sided": 0.0625,
+        "positive": 0,
+        "zero": 0
+      }
+    }
+  },
+  "X2_scorer_headline": {
+    "delta_f": {
+      "CI95": [
+        0.09514170040485831,
+        0.3157894736842105
+      ],
+      "HL": 0.1882591093117409,
+      "median": 0.1791497975708502,
+      "p_exact_two_sided": 0.0009765625,
+      "sign_test": {
+        "negative": "<10",
+        "p_negative": 0.999755859375,
+        "p_positive": 0.003173828125,
+        "p_two_sided": 0.00634765625,
+        "positive": 11,
+        "zero": 0
+      }
+    },
+    "delta_g": {
+      "CI95": [
+        -0.305668016194332,
+        -0.08704453441295545
+      ],
+      "HL": -0.18319838056680163,
+      "median": -0.15789473684210525,
+      "p_exact_two_sided": 0.00244140625,
+      "sign_test": {
+        "negative": 11,
+        "p_negative": 0.003173828125,
+        "p_positive": 0.999755859375,
+        "p_two_sided": 0.00634765625,
+        "positive": "<10",
+        "zero": 0
+      }
+    }
+  },
+  "X3_M3split_headline": {
+    "M3_F4_M3_eq_auto": {
+      "acceptance_rate": 0.34986474301172227,
+      "delta_f": 0.15664160401002508,
+      "delta_f_bootstrap": {
+        "B": 10000,
+        "CI95": [
+          0.11374938725490197,
+          0.2263382163257785
+        ],
+        "seed": 42,
+        "status": "PASS",
+        "valid_replicates": 10000
+      },
+      "departure_rate": 0.28336755646817247,
+      "f_man_auto": 0.30513784461152876,
+      "n_epochs": 133,
+      "normalised_gain": 0.22542831379621278,
+      "post_hoc": true
+    },
+    "M3_F4_M3_eq_majority": {
+      "acceptance_rate": 0.3638474295190713,
+      "delta_f": 0.23530982905982903,
+      "delta_f_bootstrap": {
+        "B": 10000,
+        "CI95": [
+          0.19421601986777307,
+          0.28322712418300655
+        ],
+        "seed": 42,
+        "status": "PASS",
+        "valid_replicates": 10000
+      },
+      "departure_rate": 0.2962962962962963,
+      "f_man_auto": 0.19471153846153846,
+      "n_epochs": 312,
+      "normalised_gain": 0.29220563847429515,
+      "post_hoc": true
+    },
+    "M3_F4_M3_other": {
+      "acceptance_rate": 0.29006085192697767,
+      "delta_f": 0.1836734693877551,
+      "delta_f_bootstrap": {
+        "B": 10000,
+        "CI95": [
+          0.12096584885658034,
+          0.2361111111111111
+        ],
+        "seed": 42,
+        "status": "PASS",
+        "valid_replicates": 10000
+      },
+      "departure_rate": 0.3684210526315789,
+      "f_man_auto": 0.16156462585034015,
+      "n_epochs": 49,
+      "normalised_gain": 0.21906693711967548,
+      "post_hoc": true
+    },
+    "M3_main_M3_eq_auto": {
+      "acceptance_rate": 0.3344917463075586,
+      "delta_f": 0.15441176470588236,
+      "delta_f_bootstrap": {
+        "B": 10000,
+        "CI95": [
+          0.11076588175171005,
+          0.21651785714285715
+        ],
+        "seed": 42,
+        "status": "PASS",
+        "valid_replicates": 10000
+      },
+      "departure_rate": 0.2765072765072765,
+      "f_man_auto": 0.29473039215686275,
+      "n_epochs": 136,
+      "normalised_gain": 0.21894005212858383,
+      "post_hoc": true
+    },
+    "M3_main_M3_eq_majority": {
+      "acceptance_rate": 0.3727810650887574,
+      "delta_f": 0.23734177215189872,
+      "delta_f_bootstrap": {
+        "B": 10000,
+        "CI95": [
+          0.19735753223118002,
+          0.28372419370487245
+        ],
+        "seed": 42,
+        "status": "PASS",
+        "valid_replicates": 10000
+      },
+      "departure_rate": 0.312,
+      "f_man_auto": 0.19778481012658228,
+      "n_epochs": 316,
+      "normalised_gain": 0.29585798816568043,
+      "post_hoc": true
+    },
+    "M3_main_M3_other": {
+      "acceptance_rate": 0.25707547169811323,
+      "delta_f": 0.17261904761904762,
+      "delta_f_bootstrap": {
+        "B": 10000,
+        "CI95": [
+          0.1111111111111111,
+          0.22530864197530867
+        ],
+        "seed": 42,
+        "status": "PASS",
+        "valid_replicates": 10000
+      },
+      "departure_rate": 0.275,
+      "f_man_auto": 0.15873015873015872,
+      "n_epochs": 42,
+      "normalised_gain": 0.205188679245283,
+      "post_hoc": true
+    }
+  },
+  "X3_pooled": {
+    "counts": [
+      [
+        922,
+        376,
+        13
+      ],
+      [
+        1580,
+        2617,
+        106
+      ],
+      [
+        48,
+        165,
+        101
+      ]
+    ],
+    "epoch_weighted_frozen_denominators": {
+      "df": 0.2090080971659919,
+      "dg": -0.1931511470985155,
+      "other": -0.015856950067476384
+    },
+    "n_epochs": 494,
+    "n_valid_pairs": 5928,
+    "pair_weighted": {
+      "df": 0.2090080971659919,
+      "dg": -0.19315114709851552,
+      "other": -0.015856950067476384
+    },
+    "row_proportions": [
+      [
+        0.7032799389778794,
+        0.28680396643783374,
+        0.009916094584286803
+      ],
+      [
+        0.36718568440622823,
+        0.6081803392981641,
+        0.024633976295607717
+      ],
+      [
+        0.15286624203821655,
+        0.5254777070063694,
+        0.321656050955414
+      ]
+    ]
+  },
+  "X4_lights": {
+    "SN1_SleepStages": {
+      "TIB_min": 448.28816666666665,
+      "lights_off_s": 83.21,
+      "lights_on_s": 26980.5
+    },
+    "SN2_SleepStages": {
+      "TIB_min": 362.65816666666666,
+      "lights_off_s": 90.81,
+      "lights_on_s": 21850.3
+    },
+    "SN3_SleepStages": {
+      "TIB_min": 817.7646666666666,
+      "lights_off_s": 78.32,
+      "lights_on_s": 49144.2
+    },
+    "SN4_SleepStages": {
+      "TIB_min": 480.54866666666663,
+      "lights_off_s": 66.58,
+      "lights_on_s": 28899.5
+    },
+    "SN5_SleepStages": {
+      "TIB_min": 443.21083333333337,
+      "lights_off_s": 79.25,
+      "lights_on_s": 26671.9
+    }
+  },
+  "X4_max_abs_change": {
+    "N1_min": {
+      "largest_abs_change": 0.5,
+      "n_psg_mean_closer_to_auto": "<10"
+    },
+    "N1_pct_TST": {
+      "largest_abs_change": 0.1237741795036591,
+      "n_psg_mean_closer_to_auto": "<10"
+    },
+    "N2_min": {
+      "largest_abs_change": 0.0,
+      "n_psg_mean_closer_to_auto": "<10"
+    },
+    "N2_pct_TST": {
+      "largest_abs_change": 0.09820128643241333,
+      "n_psg_mean_closer_to_auto": "<10"
+    },
+    "N3_min": {
+      "largest_abs_change": 0.0,
+      "n_psg_mean_closer_to_auto": "<10"
+    },
+    "N3_pct_TST": {
+      "largest_abs_change": 0.04037312047356778,
+      "n_psg_mean_closer_to_auto": "<10"
+    },
+    "REM_latency_min": {
+      "largest_abs_change": 2.2500000000000004,
+      "n_psg_mean_closer_to_auto": "<10"
+    },
+    "REM_min": {
+      "largest_abs_change": 1.5,
+      "n_psg_mean_closer_to_auto": "<10"
+    },
+    "REM_pct_TST": {
+      "largest_abs_change": 0.1498852020986874,
+      "n_psg_mean_closer_to_auto": "<10"
+    },
+    "SE_percent": {
+      "largest_abs_change": 0.6253959656349508,
+      "n_psg_mean_closer_to_auto": "<10"
+    },
+    "TST_min": {
+      "largest_abs_change": 1.5,
+      "n_psg_mean_closer_to_auto": "<10"
+    },
+    "WASO_min": {
+      "largest_abs_change": 3.125,
+      "n_psg_mean_closer_to_auto": "<10"
+    },
+    "W_min": {
+      "largest_abs_change": 2.5,
+      "n_psg_mean_closer_to_auto": "<10"
+    },
+    "sleep_latency_min": {
+      "largest_abs_change": 3.25,
+      "n_psg_mean_closer_to_auto": "<10"
+    }
+  },
+  "X5_flips": {
+    "SE_LT85": {
+      "changed": 0,
+      "moved_to_auto": 0,
+      "per_psg": {
+        "SN1_SleepStages": {
+          "changed": 0,
+          "moved_to_auto": 0
+        },
+        "SN2_SleepStages": {
+          "changed": 0,
+          "moved_to_auto": 0
+        },
+        "SN3_SleepStages": {
+          "changed": 0,
+          "moved_to_auto": 0
+        },
+        "SN4_SleepStages": {
+          "changed": 0,
+          "moved_to_auto": 0
+        },
+        "SN5_SleepStages": {
+          "changed": 0,
+          "moved_to_auto": 0
+        }
+      }
+    },
+    "SN1_REM_latencies": [
+      {
+        "manual": 72.0,
+        "scorer": 1,
+        "semi": 73.5
+      },
+      {
+        "manual": 67.0,
+        "scorer": 2,
+        "semi": 75.0
+      },
+      {
+        "manual": 76.5,
+        "scorer": 3,
+        "semi": 76.5
+      },
+      {
+        "manual": 76.0,
+        "scorer": 4,
+        "semi": 9.0
+      },
+      {
+        "manual": 78.0,
+        "scorer": 5,
+        "semi": 77.5
+      },
+      {
+        "manual": 76.5,
+        "scorer": 6,
+        "semi": 76.5
+      },
+      {
+        "manual": 74.0,
+        "scorer": 7,
+        "semi": 75.0
+      },
+      {
+        "manual": 71.5,
+        "scorer": 8,
+        "semi": 66.0
+      },
+      {
+        "manual": 81.5,
+        "scorer": 9,
+        "semi": 79.0
+      },
+      {
+        "manual": 79.5,
+        "scorer": 10,
+        "semi": 78.5
+      },
+      {
+        "manual": 75.5,
+        "scorer": 11,
+        "semi": 74.5
+      },
+      {
+        "manual": 74.0,
+        "scorer": 12,
+        "semi": 73.5
+      }
+    ],
+    "SOREMP_REM_LT15": {
+      "changed": "<10",
+      "moved_to_auto": "<10",
+      "per_psg": {
+        "SN1_SleepStages": {
+          "changed": "<10",
+          "moved_to_auto": "<10"
+        },
+        "SN2_SleepStages": {
+          "changed": 0,
+          "moved_to_auto": 0
+        },
+        "SN3_SleepStages": {
+          "changed": 0,
+          "moved_to_auto": 0
+        },
+        "SN4_SleepStages": {
+          "changed": 0,
+          "moved_to_auto": 0
+        },
+        "SN5_SleepStages": {
+          "changed": 0,
+          "moved_to_auto": 0
+        }
+      }
+    }
+  },
+  "X6_HB4_headline": {
+    "M2": {
+      "CI95": [
+        -0.06678747826001993,
+        0.3725584985375364
+      ],
+      "estimate": 0.13360323886639677,
+      "p_argmax_auto": 0.33805668016194335,
+      "p_argmax_manual": 0.4716599190283401
+    },
+    "M3_F4": {
+      "CI95": [
+        0.19703370140507845,
+        0.5753409677086553
+      ],
+      "estimate": 0.3623481781376518,
+      "p_argmax_auto": 0.2692307692307692,
+      "p_argmax_manual": 0.631578947368421
+    },
+    "M3_main": {
+      "CI95": [
+        0.17964044133954313,
+        0.6276309432460851
+      ],
+      "estimate": 0.3643724696356275,
+      "p_argmax_auto": 0.27530364372469635,
+      "p_argmax_manual": 0.6396761133603239
+    }
+  },
+  "X7_agreement": {
+    "fleiss_kappa_manual": "0.7647",
+    "fleiss_kappa_semi": "0.8150",
+    "mean_66_pairwise_cohen_manual": "0.7650",
+    "mean_66_pairwise_cohen_semi": "0.8152"
+  },
+  "alignment_assertions": true,
+  "delta_f_S7": 0.2090080971659919,
+  "delta_g_S7": -0.1931511470985155,
+  "inputs_sha256": {
+    "M12": "f82ed8e020b3fa8a3c590e39403e31ef664bdf80522c424d9d186d573b79dc69",
+    "M3": "c0eb4279c0c80b5615c0ece54bfdfe65744acfcaf7e01f5afabe39ceec79a7e9",
+    "T07": "ee57b3d8969b207676ed05f6ab0484792eaaaf6d2ce1ddaeadb105c069d7db83",
+    "T09": "33c911a8a622306f5d8b50c67235f13e525cd691ba4d95d98cca9d8263a4a1d6",
+    "T11_B1": "eb600c728903a7b66e43c10d72c79a64198d8bf77469771dbd3f7e4012eeab1b",
+    "T11_B2D": "9d9fd9322f80c6474401b71a65328a70dcb0fa7d628d8e0ffbff9b122a83496a",
+    "T12_X2": "778228c5d34d33df6b65478f930b74bf3e6b34a6782fb7ae6ef95492566bf6f5",
+    "runner": "69263fade05aeb62ad003a208ae54a863db256ac725519a68cfc50b401fa11e1",
+    "source": "ff66047f933409195535bae73a8d81b9ec2cbc1333fb495b49785692d3706c15",
+    "tests": "a5445598047b7b2914dff42179f82a08001cb73ba3cc7b519d47896c8b8d6c98",
+    "txt/Annotations/auto/SN1_SleepStages_auto.txt": "e0c7d709ed42001be518b37615f89e4b48df53da80108af984053825ea4a6d7b",
+    "txt/Annotations/auto/SN2_SleepStages_auto.txt": "037abbba553799bed019f72dce07e91adad5bf827c9e6e7a776371447de7b5c9",
+    "txt/Annotations/auto/SN3_SleepStages_auto.txt": "c55ce0c751c4c4db9ab4e4cd0d2d82360a1fc23b82422b52430e3a7f21e2fb49",
+    "txt/Annotations/auto/SN4_SleepStages_auto.txt": "80e31279b3dc3bb508da6e6b89b2191121eafd751d36141762fb63365495b915",
+    "txt/Annotations/auto/SN5_SleepStages_auto.txt": "880bb51783b7153101b2d2c24da4e11ea1b4916e5aa832cac892792838e1db60",
+    "txt/Annotations/manual/SN1_SleepStages_manual_scorer1.txt": "a63fa50f175e95f4125e05dd8e49496f2cc49db166baf542757cf1942144b964",
+    "txt/Annotations/manual/SN1_SleepStages_manual_scorer10.txt": "585cc927ab384648825bccdf3b4d44e291f215514b4722dce48fc7edba85ffa1",
+    "txt/Annotations/manual/SN1_SleepStages_manual_scorer11.txt": "88c8ab546643c74736ad5fcc6aa5bbc7cdd6a93126fbadf182fac52630ea0f0d",
+    "txt/Annotations/manual/SN1_SleepStages_manual_scorer12.txt": "e9ebeef6163565312cc13c050d94420fe2a3a52c18fee0c179f9fa7052a6b37a",
+    "txt/Annotations/manual/SN1_SleepStages_manual_scorer2.txt": "01a3737a71bef287d2c1f4a80321619126977f564fda65f8bd389938cd2a3595",
+    "txt/Annotations/manual/SN1_SleepStages_manual_scorer3.txt": "42c3b4ac5c32e95175888ba2a7f9e7654e2b2e9a631932a15da2670799f6a429",
+    "txt/Annotations/manual/SN1_SleepStages_manual_scorer4.txt": "8e3b76927ac21c3815919a4209dda61c6c6ff12c066f2546ac1b1f8fcc8e0ec7",
+    "txt/Annotations/manual/SN1_SleepStages_manual_scorer5.txt": "639a54372a1ba5315a9035f99270de759d7051d873f8fe629268cf986142b68c",
+    "txt/Annotations/manual/SN1_SleepStages_manual_scorer6.txt": "404d5deedf66ac91c7c9f64a4f130600ed8e234ec359d6ebbf4f7084c01ebcf5",
+    "txt/Annotations/manual/SN1_SleepStages_manual_scorer7.txt": "2b05b59c313a630b13878303a7dd86199bef075e68bf17ed033f1793d5719a19",
+    "txt/Annotations/manual/SN1_SleepStages_manual_scorer8.txt": "eb357f7239997ddcb883ae90dec6b8fa690f6b512dc7cb9653b62de979a94e31",
+    "txt/Annotations/manual/SN1_SleepStages_manual_scorer9.txt": "8c7b22a502c603a9b368b55ad9a733b9f1bbd179bc4c08b78eea35a178e4671e",
+    "txt/Annotations/manual/SN2_SleepStages_manual_scorer1.txt": "b159d13bd19c205798fa26f9ff71841c265acb77e2d4c63643f336a5ea505d30",
+    "txt/Annotations/manual/SN2_SleepStages_manual_scorer10.txt": "f76273b3593753c5a04ec6cdc23043fc03fa460ab317e2d4a2d4cceef480d213",
+    "txt/Annotations/manual/SN2_SleepStages_manual_scorer11.txt": "4a541c766114a88b03855ca9928fbfb7866e9eed68b2a43ad84377afbf7c1c6f",
+    "txt/Annotations/manual/SN2_SleepStages_manual_scorer12.txt": "52327bfcfacf7c8ae86ec6995ec66df7c582369695dfcdcf47e09f446db1755f",
+    "txt/Annotations/manual/SN2_SleepStages_manual_scorer2.txt": "807e6bcee31f7ff01c6d4c94fe322705ec723b5e96189ddf715756f4a50c797b",
+    "txt/Annotations/manual/SN2_SleepStages_manual_scorer3.txt": "467f95dc18c08a50c53e56984dcc640eecaae6989b3ff792bbc2eb6edb261f71",
+    "txt/Annotations/manual/SN2_SleepStages_manual_scorer4.txt": "857935b05e740aa19cc71994814a485548cdd38f6a719cde00165a735ec1ce55",
+    "txt/Annotations/manual/SN2_SleepStages_manual_scorer5.txt": "866f935ee179bee2c434a591aade28d1834ca5f9ce613db2e282834995528f25",
+    "txt/Annotations/manual/SN2_SleepStages_manual_scorer6.txt": "e23d799fe060e0e56d527ec6efd166a752c7e324fb635b88ce5c5cf266378b4a",
+    "txt/Annotations/manual/SN2_SleepStages_manual_scorer7.txt": "7220edf35bb5f0ae53995ef78ede70f3988cdb250bf902a830261f04d0d57cd7",
+    "txt/Annotations/manual/SN2_SleepStages_manual_scorer8.txt": "33f2ecad02e1bb85d69139981c8e2ef8a2162b30ed47086d49cfdbf1d6fe8957",
+    "txt/Annotations/manual/SN2_SleepStages_manual_scorer9.txt": "c762669eda5c116771652dfbdb4dc61d0edeb1f6e6b9777efec252a1802b1b45",
+    "txt/Annotations/manual/SN3_SleepStages_manual_scorer1.txt": "3174b20c0bfb55842af11c448504b8bc8c85169eb3b746a42dea7f472ccc30dc",
+    "txt/Annotations/manual/SN3_SleepStages_manual_scorer10.txt": "ce3da16bb38cc848d3522f590b0dd2a3bd444091dc809e063575a2ee402587c4",
+    "txt/Annotations/manual/SN3_SleepStages_manual_scorer11.txt": "fd6297491e7cc9eed3ce3133811e22947a9a881ead58eeac1b347e8eba65ab98",
+    "txt/Annotations/manual/SN3_SleepStages_manual_scorer12.txt": "8ce213eeacfd27dc75322f1de6a8db699003e89246cd62a162002b9861c010dc",
+    "txt/Annotations/manual/SN3_SleepStages_manual_scorer2.txt": "80f1b15ae98bc6382884fddfc1768caac346e10ca21961dc3e925d10696aa3c8",
+    "txt/Annotations/manual/SN3_SleepStages_manual_scorer3.txt": "93b43f253ab01d58b9c09d178d1d8be3f6c95770de3a0cbbd3614f265688d2ca",
+    "txt/Annotations/manual/SN3_SleepStages_manual_scorer4.txt": "eecea308008efb6dac046f1372990e86641c7a42f824a0c5ad8569c9e82f23df",
+    "txt/Annotations/manual/SN3_SleepStages_manual_scorer5.txt": "e9402a6a67ab9caabd422454b49ca1dc45bf9b5d48b5796ee8f0e79ead6ba041",
+    "txt/Annotations/manual/SN3_SleepStages_manual_scorer6.txt": "616ec26e56c0166132553e3f322dc83f94a2a5a53582f82b6dcf93441a033b77",
+    "txt/Annotations/manual/SN3_SleepStages_manual_scorer7.txt": "fc6db64061321f9e92f3ea4373c7ea4dd9e3fc23cc6cb6075d9bf0af36751516",
+    "txt/Annotations/manual/SN3_SleepStages_manual_scorer8.txt": "36c85c488842d74947cdfe894c1381881fbc90773aa60818ea973209b7368d41",
+    "txt/Annotations/manual/SN3_SleepStages_manual_scorer9.txt": "b2f087132df887819bde12c02e61c42f04f9824de0d8158ff99d1623f30849c3",
+    "txt/Annotations/manual/SN4_SleepStages_manual_scorer1.txt": "204c5eba9a307dba32cf1b54b649dd49664c8fb8663f14f49dc3aeed8c39b7e9",
+    "txt/Annotations/manual/SN4_SleepStages_manual_scorer10.txt": "3254894e9d9809ad9689a23b1b6890091576ae03b451f4ba5a5c10055cdbda26",
+    "txt/Annotations/manual/SN4_SleepStages_manual_scorer11.txt": "d464d6aa64994577a357395c37a277ec1ceb1b0e06fd06941b788a12ec864823",
+    "txt/Annotations/manual/SN4_SleepStages_manual_scorer12.txt": "96a9d75520538bb4340eed075629996ac793f4e924b3b557ef4b57ab2d95b7cd",
+    "txt/Annotations/manual/SN4_SleepStages_manual_scorer2.txt": "7166ed4f65e42ce3b09d83e73238d9a3183db6854c6ec1214836d229a37b20eb",
+    "txt/Annotations/manual/SN4_SleepStages_manual_scorer3.txt": "afab6f11337d3c55f5a471b6d84a888593ca46a9d6f9681ed909606425ad8075",
+    "txt/Annotations/manual/SN4_SleepStages_manual_scorer4.txt": "e233b19ca18b053c06698375de4df730d08885ce78be7f543b9c7fc50e511877",
+    "txt/Annotations/manual/SN4_SleepStages_manual_scorer5.txt": "63398247c979e42fbc0ed34379046a1e5dddfaeee2422af60ff38bebf1fcf2cb",
+    "txt/Annotations/manual/SN4_SleepStages_manual_scorer6.txt": "73369b14ddfeb583c8d04929c87537c169eb4fd68ea0384b0e799918928b16c7",
+    "txt/Annotations/manual/SN4_SleepStages_manual_scorer7.txt": "118c864aa25ab30b5f387505109f41300b94ae65c6ea65096bcf14737d81f934",
+    "txt/Annotations/manual/SN4_SleepStages_manual_scorer8.txt": "964abbe91c75e0982539c4ac1051514bf2eed2898c5d844b88ffc37ddd0395ee",
+    "txt/Annotations/manual/SN4_SleepStages_manual_scorer9.txt": "713e7ce50d3d6b67f3d64917f7828b7f4e671921c47b62df6e96f2e260d877b6",
+    "txt/Annotations/manual/SN5_SleepStages_manual_scorer1.txt": "2af8c4feccb06b5c2b9b3c857c3875a6ffb21f77ac562e186b3e43f19e1284ba",
+    "txt/Annotations/manual/SN5_SleepStages_manual_scorer10.txt": "af49933201f045138dace97ff5568811a36b2399a6c9ba96ae7e7a34b045f89a",
+    "txt/Annotations/manual/SN5_SleepStages_manual_scorer11.txt": "9bf57e33e404bbeed4b03b8ce644b10903d16e7bb041715d0184dca0eea3bec3",
+    "txt/Annotations/manual/SN5_SleepStages_manual_scorer12.txt": "3e4ab6a9809622a1b0599666bbab3d22a1c3793e96822ee6b6309adffb264404",
+    "txt/Annotations/manual/SN5_SleepStages_manual_scorer2.txt": "0ccb4591a8a9072e7b26dd86d02714e4a3cb646dbeb15222f298cb74a6a81949",
+    "txt/Annotations/manual/SN5_SleepStages_manual_scorer3.txt": "9a12717ed88c6028870224ff7aa83d2a90cd9a728d481b544b7cf50aeee3d063",
+    "txt/Annotations/manual/SN5_SleepStages_manual_scorer4.txt": "ef770123b8c38ab2584843277586530de0477c283ef225f4fcb5575cce86b2ba",
+    "txt/Annotations/manual/SN5_SleepStages_manual_scorer5.txt": "98206d3fe59ce36f946cbc770ac9d14132cdcd9b2266f8afafa4be3be873817b",
+    "txt/Annotations/manual/SN5_SleepStages_manual_scorer6.txt": "3ef7fee2d2295d776c2d8c4de1ab74b9aab504a3ac23a995327653d68901467f",
+    "txt/Annotations/manual/SN5_SleepStages_manual_scorer7.txt": "b6e0cf54922bb16397dd75a356ed56e15ea2fd8fd1e662f2426fa04957499fdb",
+    "txt/Annotations/manual/SN5_SleepStages_manual_scorer8.txt": "04e56e2b2205ab847a485697ed6ecd3b947066b23d92fa6304aa38db081eb320",
+    "txt/Annotations/manual/SN5_SleepStages_manual_scorer9.txt": "295eab52f3f322c7d414a3b52addc25d51d7f8e2937dd9cf89f8c2568a81d255",
+    "txt/Annotations/semiauto/SN1_SleepStages_semiauto_scorer1.txt": "39ed276f52210d526174a553f2ab5f8d69355cb0fa57acd37807d30fb9a933ed",
+    "txt/Annotations/semiauto/SN1_SleepStages_semiauto_scorer10.txt": "b0e632b774e64082353fbe27ae59de8f4a6ac7730eaef2d81fe721feb7acb211",
+    "txt/Annotations/semiauto/SN1_SleepStages_semiauto_scorer11.txt": "d964d8a75c4c79085b438007489b20da514ecb88db7c9330d802c295c9c6d5e6",
+    "txt/Annotations/semiauto/SN1_SleepStages_semiauto_scorer12.txt": "c024b6695dec15fba0735577e07dc8b7b50066c3b329488da6945c025fd79cc5",
+    "txt/Annotations/semiauto/SN1_SleepStages_semiauto_scorer2.txt": "a26b9982ff7acd537e18310bb1c13b9b8043e2d2e41ab81a90b67c05e65d6c2f",
+    "txt/Annotations/semiauto/SN1_SleepStages_semiauto_scorer3.txt": "9ab2b22b60b40bb73a7667faa753ef98d28252a29725edfcf2541a2a2ce3934b",
+    "txt/Annotations/semiauto/SN1_SleepStages_semiauto_scorer4.txt": "e0c7d709ed42001be518b37615f89e4b48df53da80108af984053825ea4a6d7b",
+    "txt/Annotations/semiauto/SN1_SleepStages_semiauto_scorer5.txt": "c8c993307fd4d1e1ee445c0cc0b9762b00f09b60c64f6d8989cbaaf56d5af89c",
+    "txt/Annotations/semiauto/SN1_SleepStages_semiauto_scorer6.txt": "8dad7af59a400ade06eb45756c38bef9c60e6d3735c5902c9413c5c140c11fca",
+    "txt/Annotations/semiauto/SN1_SleepStages_semiauto_scorer7.txt": "f1a28437174cf74f407748f6f30d9692933db7e10a3f9f92dc74815a389fb9a7",
+    "txt/Annotations/semiauto/SN1_SleepStages_semiauto_scorer8.txt": "0ba328484d5546c12dc875456e18340ec8f56a14af7aeecdd57d5e92d1f48ebf",
+    "txt/Annotations/semiauto/SN1_SleepStages_semiauto_scorer9.txt": "c3a2721d844aa7e04f27fe7e893fb06573e0c3dcf16bc3c1f13c67f9f10f68ad",
+    "txt/Annotations/semiauto/SN2_SleepStages_semiauto_scorer1.txt": "9379b6019d13399bf4f3ac6d7a8feb575092b14f4dc67dbb30fad2e70fbd020a",
+    "txt/Annotations/semiauto/SN2_SleepStages_semiauto_scorer10.txt": "2c2df3f648d0fd0252bfe49fddd0f50c8df2f4c1701cda770311047bcf661f8c",
+    "txt/Annotations/semiauto/SN2_SleepStages_semiauto_scorer11.txt": "b1577caf80d8e0905558c686dfbc97780f9a3117afdb9d89d834d972bb030cfb",
+    "txt/Annotations/semiauto/SN2_SleepStages_semiauto_scorer12.txt": "d1a2d7a255d50493c457e981b748ebc67566d0da41fad6b1a25512316badda5f",
+    "txt/Annotations/semiauto/SN2_SleepStages_semiauto_scorer2.txt": "c70e4a85809ab16ca120f1568705c8f95ee1ae4df41d699e8413f3236a8a78b9",
+    "txt/Annotations/semiauto/SN2_SleepStages_semiauto_scorer3.txt": "2f81cb4c9991ac53bc48a7b79dd0f9f1322b90e3ad45b97d063143fc6a5fd7f3",
+    "txt/Annotations/semiauto/SN2_SleepStages_semiauto_scorer4.txt": "ea9dda085d884f24671a37de715440c3ddfaffdf455580a6d4f9bea7424bc31f",
+    "txt/Annotations/semiauto/SN2_SleepStages_semiauto_scorer5.txt": "28b509125d6a582e89bf4a16e23d2d04e7dd4255505e468a5b5ca23efb8e750e",
+    "txt/Annotations/semiauto/SN2_SleepStages_semiauto_scorer6.txt": "69b47b206365c2bd50b57685135d87723615665101c8a61d3b595b4b992e7134",
+    "txt/Annotations/semiauto/SN2_SleepStages_semiauto_scorer7.txt": "6e504cae40ee2e9b48ee9cbdfbf8135cafc55dfbe90b5a32471943cd56e95a9b",
+    "txt/Annotations/semiauto/SN2_SleepStages_semiauto_scorer8.txt": "eb3b25921eb0eb9d4590433e3f060ea3f4e4e4c7426a2f3303e503c0f28033aa",
+    "txt/Annotations/semiauto/SN2_SleepStages_semiauto_scorer9.txt": "f8411b8d630308d86dde71b2496804e317ab423afc41bfc0fbeef6a8784f3424",
+    "txt/Annotations/semiauto/SN3_SleepStages_semiauto_scorer1.txt": "667850e2af43f4583cef3c28e43b5a4622fb3333ec6d5640166448cc194d531d",
+    "txt/Annotations/semiauto/SN3_SleepStages_semiauto_scorer10.txt": "0ce3d537de36d801fda1aff8a53f4aa0bfd4a961e6f1fa989e4569bfda60c63a",
+    "txt/Annotations/semiauto/SN3_SleepStages_semiauto_scorer11.txt": "466afbad67d5df31e6e0eba9b89e92e7cacf29437dbb5ac46206ee0aafff6e8b",
+    "txt/Annotations/semiauto/SN3_SleepStages_semiauto_scorer12.txt": "76542f8d7daa8f59b529b08b528641b7880b2af99518e4d6fcd30358ba73ab7d",
+    "txt/Annotations/semiauto/SN3_SleepStages_semiauto_scorer2.txt": "653825227646f5693edf1ac4aea0279ba0fecb2ee09a8fb830ed92258f8b1d59",
+    "txt/Annotations/semiauto/SN3_SleepStages_semiauto_scorer3.txt": "da0d601d62e236d21262f1396ea14e3535fe5fb5b751762c7690539e89854ca0",
+    "txt/Annotations/semiauto/SN3_SleepStages_semiauto_scorer4.txt": "c4f7edaf2a6e1a11a7fbe031dafdf065985379cb718d2dd3caf6305821e58372",
+    "txt/Annotations/semiauto/SN3_SleepStages_semiauto_scorer5.txt": "fa677580e27305148cef08ccd3ae8d54b19b28b1701d4ca62f8b03c87763fba5",
+    "txt/Annotations/semiauto/SN3_SleepStages_semiauto_scorer6.txt": "97deb10e8ef90681427f18c195ca5203bd93fa5f788983a6d7e295c2b9bcb67b",
+    "txt/Annotations/semiauto/SN3_SleepStages_semiauto_scorer7.txt": "00298f2ba8da5d5dd6b195ffbce5d65b8787ff68b9590d452bcf9cacab1256a2",
+    "txt/Annotations/semiauto/SN3_SleepStages_semiauto_scorer8.txt": "665aca959c80d3929e58a64e9cc8d6584d6812ff088992a1fc4b9d6845791cc5",
+    "txt/Annotations/semiauto/SN3_SleepStages_semiauto_scorer9.txt": "c26f61168a35c23390b34ad55d1676a8ed5eafb96f3c41ac1d05d82384ea3213",
+    "txt/Annotations/semiauto/SN4_SleepStages_semiauto_scorer1.txt": "b14f6af33883b5457e241557354bc563caa1db056755179759a36228646bb8bb",
+    "txt/Annotations/semiauto/SN4_SleepStages_semiauto_scorer10.txt": "30453b7d10c56c1ac8e771a3d8021fae2f5ce15d3007ebf24fb469dec8beabd6",
+    "txt/Annotations/semiauto/SN4_SleepStages_semiauto_scorer11.txt": "2302bf7325ad380119acc704595f0ef83e7a80ce462fa4197acaa9aae28ec220",
+    "txt/Annotations/semiauto/SN4_SleepStages_semiauto_scorer12.txt": "322abc12d344dd932d687091bb39baa76dab60c76e0b0b97cb5874529d22e6dc",
+    "txt/Annotations/semiauto/SN4_SleepStages_semiauto_scorer2.txt": "11df1ab558515d1db951af39207f55b3694955db756e6bbbca33946b6252b3e5",
+    "txt/Annotations/semiauto/SN4_SleepStages_semiauto_scorer3.txt": "86e8c22a06f38aa805b550ce2760a2d67f9747e8c7365e08169dafdbe163fe6d",
+    "txt/Annotations/semiauto/SN4_SleepStages_semiauto_scorer4.txt": "e69da96b158451bacd9bd0180f59cb86a668fc5e3be5436852d0df5a230b52fb",
+    "txt/Annotations/semiauto/SN4_SleepStages_semiauto_scorer5.txt": "d92dfbef02a799920ab978816452c9854ffeb10228312660c16473608f2ca57b",
+    "txt/Annotations/semiauto/SN4_SleepStages_semiauto_scorer6.txt": "8ebb4f3711f0bca2100a4debf774dd2d513392b63db987b3be4bb6fd5e82fd11",
+    "txt/Annotations/semiauto/SN4_SleepStages_semiauto_scorer7.txt": "dcb856b7528247f58a5f2822292f63f454db2383b32d0cfb277b85195d0390ac",
+    "txt/Annotations/semiauto/SN4_SleepStages_semiauto_scorer8.txt": "0836bc12593b083867b15517b06a770b003ac6153536568a94141b421ac488c3",
+    "txt/Annotations/semiauto/SN4_SleepStages_semiauto_scorer9.txt": "a4863d8cb1475a6005141ef3e346490881b24dd2486e7b9ba38ec5f211fd2a03",
+    "txt/Annotations/semiauto/SN5_SleepStages_semiauto_scorer1.txt": "a2dd6c1147103afcfbf8c50d7a683cf1d878e9992e78b1383e31aa07203ccd53",
+    "txt/Annotations/semiauto/SN5_SleepStages_semiauto_scorer10.txt": "3d31027014a66187e2998be2ee2184de77b636bc3ec35f1bb17fab4c85a29518",
+    "txt/Annotations/semiauto/SN5_SleepStages_semiauto_scorer11.txt": "c8349fd8e222362664b7f75d9993ac9c862d1b69fc05d316131b8e3392290e0c",
+    "txt/Annotations/semiauto/SN5_SleepStages_semiauto_scorer12.txt": "0d0b4fb54c30ae162d4a74665a40f7a06c161fbf8f6f195a1c0fdd2c410f99b1",
+    "txt/Annotations/semiauto/SN5_SleepStages_semiauto_scorer2.txt": "9c976a786f1fc661d0f47a26fd15a354fbc9a42cb07e33c1c3af576b669bc6bd",
+    "txt/Annotations/semiauto/SN5_SleepStages_semiauto_scorer3.txt": "4188c1e3be9978737a378401dcf17c97dcc9da4fa80365db736ea8664a4bca61",
+    "txt/Annotations/semiauto/SN5_SleepStages_semiauto_scorer4.txt": "2e0998cb9bb27f7e4c8bb1b1a5eb35582e3f62a419e44c2887c459742e69d835",
+    "txt/Annotations/semiauto/SN5_SleepStages_semiauto_scorer5.txt": "38cc9a109f5b8a3982104f6b68f4754d00745fdde7417cadb4ae9cf3158e05c6",
+    "txt/Annotations/semiauto/SN5_SleepStages_semiauto_scorer6.txt": "e17d99313fc7ebd61f6e5b3507526d10b7c4ea762a2bc4ddb4b36037fa09b9ee",
+    "txt/Annotations/semiauto/SN5_SleepStages_semiauto_scorer7.txt": "4081b38c302a15b07d31dcc774e7ce4f0f741d3d27e3647c7b096a7f774716e6",
+    "txt/Annotations/semiauto/SN5_SleepStages_semiauto_scorer8.txt": "9d295d6e37ff2b92a4bc1d0b126eccd84265902f5e0fc5a3f537c888cbc2d8c0",
+    "txt/Annotations/semiauto/SN5_SleepStages_semiauto_scorer9.txt": "80dc0bbadaa73fe07f6e3b2049bf2c3cd5cc4fe05e7308a2e1fe41610a0b29f7",
+    "votes": "f66610b12ce0ef4613baccbac1c4161918b4de5f65910be3675b65fd694d0be4"
+  },
+  "n_S7": 494,
+  "n_epochs": 5111,
+  "no_model_checkpoint_opened": true,
+  "no_new_inference": true,
+  "no_training": true,
+  "output_sha256_except_registry": {
+    "cache/t14/t14_details.json": "7248faca6d8454ffd2e97be7829bd8a1f3fe7c3e0511587b3d0bc41885661c1a",
+    "paper/tables/t14/T14_X1_placebo.csv": "805af1d1dac366eb25e28551d0d4d3a5b073769a9d23b6c562de207544c11d81",
+    "paper/tables/t14/T14_X2_inference.csv": "86075998cec76f0004edcefac220619796982c4aef30fe5c68a709de2f341547",
+    "paper/tables/t14/T14_X3_m3split.csv": "4c23245bdbb24d27b734a5cd91a92679c4663b50d72da55fe061d19fe4377d47",
+    "paper/tables/t14/T14_X3_transitions.csv": "b80b793165141bfec32cbabdcb9908c265c9b35b8226a671bc0474d5e79d3107",
+    "paper/tables/t14/T14_X4_Table2_TIB.csv": "4f172e8e4d5864d3f2447e9fb2d71a6f525b6c94e462dbb7aabf0d89e9acd18a",
+    "paper/tables/t14/T14_X4_TableS2_TIB.csv": "9c78bb3778142d787997330bab20de43b6da2e01b0e7f2e25d68f79b3bd8a480",
+    "paper/tables/t14/T14_X4_diff.csv": "eb69df8ead75d63302f1561bd582bf1cc4b28c75619b7cb2cd3f9e312ae0dc85",
+    "paper/tables/t14/T14_X5_flips.csv": "4c772b71edf238f89ddb3154a62af561317a7898dca3eefed505dacdb5797f6c",
+    "paper/tables/t14/T14_X6_hb4.csv": "258b4a70983c839e5fd159a065b4a88413abf974b1413a6d7964ab357de374e2"
+  },
+  "post_hoc": true,
+  "seed": 42,
+  "status": "POST_HOC",
+  "task": "P10-T14",
+  "versions": {
+    "numpy": "2.5.4",
+    "python": "3.14.4",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0"
+  }
+}
