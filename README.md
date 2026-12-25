@@ -1,6 +1,6 @@
 # Scorer votes move toward the algorithm in computer-assisted sleep staging: an epoch-level reanalysis of twelve technologists on a public multi-scorer dataset
 
-Version: `v1.2.0`. This repository contains analysis code, trained model weights,
+Version: `v1.3.0`. This repository contains analysis code, trained model weights,
 protocol snapshots and **aggregate** results for P10 Sleep Disagreement.
 Paper DOI: **to be inserted after publication**. Do not cite a provisional DOI.
 
@@ -179,4 +179,27 @@ reporting-precision agreement plus raw numerical tolerance, not byte equality
 of optimizer diagnostics. The public release can regenerate the manuscript
 results only after independently rebuilding protected inputs.
 
-**Changelog:** v1.2.0: adds post hoc analyses T13–T15 (mask sensitivity, placebo, recording/scorer inference, vote flow, time-in-bed hypnogram parameters, unedited-scoring sensitivity, hierarchical models).
+## Post hoc analyses T16 to T19 (v1.3.0)
+
+`python -B src/analysis_t16.py --root <workspace> --raw <PSG-IPA-Sleep_stages> --out <new folder>`
+`python -B src/analysis_t17.py --root <workspace> --raw <PSG-IPA-Sleep_stages> --out <new folder>`
+`python -B src/analysis_t18.py --root <workspace> --raw <PSG-IPA-Sleep_stages> --out <new folder>`
+`python -B src/analysis_t19.py --root <workspace> --raw <PSG-IPA-Sleep_stages> --out <new folder>`
+`python src/figure_shift.py results <figure.png>` (Figure 4)
+
+They take between one and three minutes each, run no model, share `src/t16_core.py` and need the cached M1, M2 and M3
+probabilities. Aggregate results: `results/t16/`, `results/t17/`, `results/t18/` and `results/t19/`. T16 gives the estimate with the scorer's own
+vote left out of epoch selection, stage pairs and expected edit rates (manuscript Tables 1, 2 and 4, Supplementary
+Tables S3, S5 and S7). T17 gives the matched contrast between displayed and undisplayed stages (Tables 1 and 2,
+Supplementary Table S4). T18 gives the validation measures of Rault et al. 2023 and the agreement of scorers with
+the displayed algorithm and with undisplayed models (Tables 1 and 3, Supplementary Table S10). T19 gives the share of labels each scorer changed, the
+estimates without barely edited scorings and the matching on slow waves, and reads the F4-M1 signal from the PSG files (Supplementary Table S11).
+Table numbers here refer to manuscript v2.3; the T13 to T15 section above uses v1.7 numbers.
+An English summary of the plan is in `analysis_plan/ANALYSIS_PLAN_EN.md`.
+
+**Correction to T14b.** `edit_stats` in `src/analysis_t14b.py` requires valid votes from all other
+scorers, so masking scorer 4 in SN1 removed every unanimous epoch of SN1. The acceptance rate in
+unanimous epochs without that file is 0.166 (70 of 421 pairs), not 0.202. T16 (X4) gives the
+corrected value; the T14b files are kept as released.
+
+**Changelog:** v1.3.0: adds T16 (scorer's own vote left out of epoch selection, stage pairs, expected edit rates, placebo subsets), T17 (matched contrast), T18 (displayed and undisplayed algorithms) and T19 (barely edited scorings, slow waves), the T14b correction and an English summary of the plan. v1.2.0: adds post hoc analyses T13–T15 (mask sensitivity, placebo, recording/scorer inference, vote flow, time-in-bed hypnogram parameters, unedited-scoring sensitivity, hierarchical models).
